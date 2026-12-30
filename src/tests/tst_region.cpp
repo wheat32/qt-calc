@@ -53,17 +53,19 @@ private slots:
 
     void region_thinnerThanACell_isFoundAlongItsEdges()
     {
-        // A band half a pixel high, which touches no corner of a cell.
-        const double top = 1.05;
-        const double bottom = 1.03;
+        // A band about half a pixel high, which touches no corner of a cell. Its
+        // edges are not at 1.05 and 1.03, where pixels are looked at: rounding,
+        // which differs between processors, would decide whether those are in it.
+        const double top = 1.054;
+        const double bottom = 1.032;
         const QList<GraphMath::Polyline> edges = {{QPointF(-4.0, top), QPointF(4.0, top)},
                                                   {QPointF(-4.0, bottom), QPointF(4.0, bottom)}};
         const QImage image = GraphMath::region([top, bottom](const double, const double y)
         {
             return y < top && y > bottom;
         }, VIEW, SIZE, edges);
-        QVERIFY(areaOf(image, VIEW) > 0.05);
-        QVERIFY(areaOf(image, VIEW) < 0.4);
+        // Half of a row of pixels, 0.04 high and 8 wide.
+        QVERIFY(std::abs(areaOf(image, VIEW) - 0.16) < 0.005);
     }
 
     void region_withEdgesFarOutside_staysFast()
