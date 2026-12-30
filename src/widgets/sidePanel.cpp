@@ -58,9 +58,10 @@ SidePanel::SidePanel(QWidget* parent)
         m_page->restoreHistory(index);
         emit chosen();
     });
-    connect(m_history, &RecordList::actionTriggered, this, [](const int index, int)
+    connect(m_history, &RecordList::actionTriggered, this, [this](const int index, int)
     {
-        HistoryStore::instance().remove(index);
+        if (m_page == nullptr) return;
+        m_page->removeHistory(index);
     });
     connect(m_memory, &RecordList::chosen, this, [this](const int index)
     {
@@ -150,11 +151,7 @@ void SidePanel::refreshHistory()
 {
     // Not worth the work while nobody sees it; showEvent() catches up.
     if (isVisible() == false || m_page == nullptr || m_tab != Tab::History) return;
-    QList<RecordList::Record> records;
-    for (const HistoryStore::Entry& entry : HistoryStore::instance().entries())
-    {
-        records.append({entry.expression, m_page->formatted(entry.result)});
-    }
+    const QList<RecordList::Record> records = m_page->historyRecords();
     m_history->setRecords(records);
     m_clear->setVisible(records.isEmpty() == false);
 }
@@ -173,11 +170,12 @@ void SidePanel::refreshMemory()
 
 void SidePanel::clearCurrent()
 {
+    if (m_page == nullptr) return;
     if (m_tab == Tab::History)
     {
-        HistoryStore::instance().clear();
+        m_page->clearHistory();
     }
-    else if (m_page != nullptr)
+    else
     {
         m_page->clearMemory();
     }

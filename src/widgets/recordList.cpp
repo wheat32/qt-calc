@@ -5,6 +5,7 @@
 #include <QKeyEvent>
 #include <QLabel>
 #include <QPainter>
+#include <QResizeEvent>
 #include <QVBoxLayout>
 
 #include "../themeManager.h"
@@ -126,8 +127,12 @@ protected:
         return QAbstractButton::event(event);
     }
 
-    void resizeEvent(QResizeEvent*) override
+    void resizeEvent(QResizeEvent* event) override
     {
+        if (event->oldSize().width() != width())
+        {
+            updateGeometry(); // the texts need fewer lines, or more
+        }
         // At the left, where a right-aligned result rarely reaches.
         const QSize size = m_buttons->sizeHint();
         m_buttons->setGeometry(ROW_SPACING, height() - size.height() - ROW_SPACING, size.width(), size.height());

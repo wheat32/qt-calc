@@ -9,6 +9,7 @@ A clean, simple calculator for Linux with a familiar layout, written in Qt and C
 | ![The scientific calculator](screenshots/scientific.png) | ![The programmer calculator](screenshots/programmer.png) | ![A graph](screenshots/graphing.png) |
 
 - **Calculators:** Standard, Scientific, Programmer, Expression (type a whole calculation at once), Graphing, Statistics and Date
+- **Graphs** of equations and inequalities, with sliders for letters such as the a in `y = a*x^2`, the exact zeros, intersections, highest and lowest points, and pictures to copy or save
 - **Converters:** volume, length, weight, temperature, energy, area, speed, time, power, data, pressure and angle
 - History, memory, undo and redo, a library of constants, and six keys for constants of your own
 - Runs natively on Wayland, and on X11
@@ -97,7 +98,7 @@ The keys are those of the Windows calculator, on any keyboard layout and with th
 | Calculators | `Enter` or `=`, `Esc` clear, `Delete` clear the entry, `F9` change the sign, `%`, `@` square root, `Q` square, `R` one divided by x, `Ctrl+Z` and `Ctrl+Y` undo and redo |
 | Scientific | `S` `O` `T` sin, cos and tan (`U` `I` `J` sec, csc and cot), with `Shift` the inverse and with `Ctrl` the hyperbolic one, `^` power, `#` cube, `B` cube root, `!` factorial, `L` log, `Shift+L` log to base y, `N` ln, `Ctrl+N` e to the x, `G` 2 to the x, `Ctrl+G` 10 to the x, `P` π, `E` e, `X` exponent, `D` Mod, `\|` absolute value, `[` and `]` round down and up, `M` to degrees, minutes and seconds, `Ctrl+D` back to degrees, `Shift+R` random number, `V` scientific notation, `F3` `F4` `F5` gradians, degrees and radians |
 | Programmer | `A` to `F`, `&` AND, `\|` OR, `^` XOR, `~` NOT, `.` NAND, `\` NOR, `<` and `>` shift, `%` remainder, `F5` to `F8` hexadecimal, decimal, octal and binary, `F2` `F3` `F4` `F12` 64, 32, 16 and 8 bits |
-| Graphing | `Ctrl++` and `Ctrl+-` zoom, `Ctrl+0` reset the view, and the arrow keys move a graph that was clicked |
+| Graphing | `Ctrl++` and `Ctrl+-` zoom, `Ctrl+0` reset the view, `Ctrl+S` save a picture. In a graph that was clicked, the arrow keys move it and `Ctrl+C` copies a picture |
 
 ## Build
 

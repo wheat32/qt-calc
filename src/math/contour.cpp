@@ -90,7 +90,10 @@ std::optional<double> rootBetween(const Function& function, Sample a, Sample b)
     {
         const double at = (a.at + b.at) / 2.0;
         const Sample middle{at, function(at)};
-        if (std::isfinite(middle.value) == false) return std::nullopt;
+        if (std::isfinite(middle.value) == false)
+        {
+            return std::nullopt;
+        }
         if (sameSign(middle.value, a.value) == true)
         {
             a = middle;
@@ -100,7 +103,10 @@ std::optional<double> rootBetween(const Function& function, Sample a, Sample b)
             b = middle;
         }
     }
-    if (std::max(std::abs(a.value), std::abs(b.value)) > before * JUMP_REMAINS) return std::nullopt;
+    if (std::max(std::abs(a.value), std::abs(b.value)) > before * JUMP_REMAINS)
+    {
+        return std::nullopt;
+    }
     return zeroBetween(a, b);
 }
 
@@ -120,12 +126,18 @@ std::optional<Sample> bottomOfDip(const Function& function, Sample left, Sample 
     const double width = right.at - left.at;
     for (int i = 0; i < DIP_STEPS && right.at - left.at > width * DIP_WIDTH; ++i)
     {
-        if (std::max(std::abs(left.value), std::abs(right.value)) < std::abs(middle.value) * FLAT) return std::nullopt;
+        if (std::max(std::abs(left.value), std::abs(right.value)) < std::abs(middle.value) * FLAT)
+        {
+            return std::nullopt;
+        }
         const bool toTheLeft = middle.at - left.at > right.at - middle.at;
         const double side = toTheLeft == true ? left.at - middle.at : right.at - middle.at;
         const double at = middle.at + side * GOLDEN_PART;
         const Sample sample{at, function(at)};
-        if (std::isfinite(sample.value) == false) return std::nullopt;
+        if (std::isfinite(sample.value) == false)
+        {
+            return std::nullopt;
+        }
         if (sameSign(sample.value, middle.value) == false)
         {
             return sample;
@@ -146,7 +158,10 @@ std::optional<Sample> bottomOfDip(const Function& function, Sample left, Sample 
             middle = sample;
         }
     }
-    if (std::abs(middle.value) > around * DIP_REMAINS) return std::nullopt;
+    if (std::abs(middle.value) > around * DIP_REMAINS)
+    {
+        return std::nullopt;
+    }
     return middle;
 }
 

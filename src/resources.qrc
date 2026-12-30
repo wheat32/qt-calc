@@ -5,6 +5,7 @@
         <file alias="arrow-clockwise.svg">assets/arrow-clockwise.svg</file>
         <file alias="arrow-up-circle.svg">assets/arrow-up-circle.svg</file>
         <file alias="arrows-collapse.svg">assets/arrows-collapse.svg</file>
+        <file alias="aspect-ratio.svg">assets/aspect-ratio.svg</file>
         <file alias="backspace.svg">assets/backspace.svg</file>
         <file alias="bar-chart.svg">assets/bar-chart.svg</file>
         <file alias="bounding-box.svg">assets/bounding-box.svg</file>
@@ -26,6 +27,7 @@
         <file alias="gear.svg">assets/gear.svg</file>
         <file alias="graph-up.svg">assets/graph-up.svg</file>
         <file alias="grid-3x3-gap.svg">assets/grid-3x3-gap.svg</file>
+        <file alias="image.svg">assets/image.svg</file>
         <file alias="input-cursor-text.svg">assets/input-cursor-text.svg</file>
         <file alias="lightning-charge.svg">assets/lightning-charge.svg</file>
         <file alias="list.svg">assets/list.svg</file>

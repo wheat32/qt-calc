@@ -75,10 +75,16 @@ set(LOGIC_SOURCES
         math/expression.cpp
         math/graphMath.h
         math/graphMath.cpp
+        math/graphParameter.h
+        math/graphParameter.cpp
+        math/keyPoints.h
+        math/keyPoints.cpp
         math/number.h
         math/number.cpp
         math/numberFormat.h
         math/numberFormat.cpp
+        math/region.h
+        math/region.cpp
         math/statistics.h
         math/statistics.cpp
         math/unitConversion.h
@@ -133,14 +139,20 @@ set(APP_SOURCES
         widgets/displayLabel.cpp
         widgets/flyout.h
         widgets/flyout.cpp
+        widgets/graphPanels.h
+        widgets/graphPanels.cpp
         widgets/graphView.h
         widgets/graphView.cpp
         widgets/keypad.h
         widgets/keypad.cpp
         widgets/navigationPane.h
         widgets/navigationPane.cpp
+        widgets/numberField.h
+        widgets/numberField.cpp
         widgets/numpadPoint.h
         widgets/numpadPoint.cpp
+        widgets/parameterRow.h
+        widgets/parameterRow.cpp
         widgets/recordList.h
         widgets/recordList.cpp
         widgets/sidePanel.h

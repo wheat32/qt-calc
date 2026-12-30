@@ -53,6 +53,8 @@ public:
     [[nodiscard]] AngleUnit graphAngleUnit() const { return m_graphAngleUnit; }
     // Whether the numbers of a graph's axes are in front of its lines.
     [[nodiscard]] bool graphNumbersOnTop() const { return m_graphNumbersOnTop; }
+    // Whether a graph's zeros, intersections, highest and lowest points are marked.
+    [[nodiscard]] bool graphKeyPoints() const { return m_graphKeyPoints; }
     // Decimal places results are rounded to when shown.
     [[nodiscard]] int decimals() const { return m_decimals; }
     [[nodiscard]] bool showConstantKeys() const { return m_showConstantKeys; }
@@ -79,6 +81,7 @@ public:
     void setAngleUnit(AngleUnit value);
     void setGraphAngleUnit(AngleUnit value);
     void setGraphNumbersOnTop(bool value);
+    void setGraphKeyPoints(bool value);
     // Anything outside 0 to DECIMALS_MAX is DECIMALS_AUTO.
     void setDecimals(int value);
     void setShowConstantKeys(bool value);
@@ -113,6 +116,7 @@ private:
     AngleUnit m_angleUnit = AngleUnit::Degrees;
     AngleUnit m_graphAngleUnit = AngleUnit::Radians;
     bool m_graphNumbersOnTop = false;
+    bool m_graphKeyPoints = true;
     int m_decimals = DECIMALS_AUTO;
     bool m_showConstantKeys = false;
     QList<ConstantKey> m_constantKeys;

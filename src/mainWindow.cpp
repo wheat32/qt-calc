@@ -11,7 +11,6 @@
 
 #include "appConfig.h"
 #include "debug.h"
-#include "historyStore.h"
 #include "keyboardInput.h"
 #include "localization.h"
 #include "modeInfo.h"
@@ -260,7 +259,7 @@ void MainWindow::arrange()
     CalcPage* page = currentPage();
     if (page == nullptr) return;
     const bool hasPanel = page->usesHistory() == true || page->usesMemory() == true;
-    const bool docked = hasPanel == true && isWide() == true;
+    const bool docked = hasPanel == true && isWide() == true && page->docksPanel() == true;
     const int panelWidth = docked == true ? qBound(PANEL_MIN_WIDTH, qRound(width() * PANEL_SHARE), PANEL_MAX_WIDTH)
                                           : 0;
     const int pageWidth = width() - panelWidth;
@@ -280,7 +279,8 @@ void MainWindow::arrange()
     else
     {
         const int top = HEADER_HEIGHT + page->sheetTop();
-        m_panel->setGeometry(0, top, width(), height() - top);
+        const int left = page->sheetLeft();
+        place(m_panel, QRect(left, top, width() - left, height() - top));
     }
     m_panel->setVisible(docked == true || (hasPanel == true && m_panelOpen == true));
     m_panel->raise();
@@ -297,7 +297,7 @@ void MainWindow::arrange()
 void MainWindow::openPanel(const int tab)
 {
     m_panel->showTab(static_cast<SidePanel::Tab>(tab));
-    m_panelOpen = isWide() == false;
+    m_panelOpen = isWide() == false || currentPage()->docksPanel() == false;
     arrange();
 }
 
@@ -375,7 +375,7 @@ bool MainWindow::handleWindowKey(const QObject* watched, const QKeyEvent* event)
     if (modifiers == (Qt::ControlModifier | Qt::ShiftModifier) && key == Qt::Key_D
         && currentPage()->usesHistory() == true && m_navigation->isVisible() == false)
     {
-        HistoryStore::instance().clear();
+        currentPage()->clearHistory();
         return true;
     }
     if (modifiers != Qt::AltModifier) return false;

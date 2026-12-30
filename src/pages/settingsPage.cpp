@@ -145,6 +145,11 @@ SettingsPage::SettingsPage(QWidget* parent)
     });
 
     QVBoxLayout* graphing = addCard(page, ModeInfo::title(AppMode{AppMode::Kind::Graphing, {}}));
+    //: The points of a graph that are worth knowing: zeros, intersections, highest and lowest points.
+    connect(addToggle(graphing, tr("Key points"),
+                      tr("Marks where curves cross the axes or each other, and their highest and lowest points."),
+                      config.graphKeyPoints()),
+            &ToggleSwitch::toggled, &config, &AppConfig::setGraphKeyPoints);
     //: The numbers along the axes of a graph, and whether its lines cover them.
     connect(addToggle(graphing, tr("Axis numbers on top"),
                       tr("Shows the numbers of the axes in front of the graph's lines."), config.graphNumbersOnTop()),

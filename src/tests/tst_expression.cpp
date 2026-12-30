@@ -119,6 +119,63 @@ private slots:
         QCOMPARE(expression->evaluateFast(AngleUnit::Radians, values), 2.0 * std::sin(1.0) + 3.0);
     }
 
+    void letters_areParametersWhenWanted_data()
+    {
+        QTest::addColumn<QString>("text");
+        QTest::addColumn<QStringList>("letters");
+        QTest::addColumn<double>("value"); // with x = 3 and every letter 2
+        const auto row = [](const char* text, const QStringList& letters, const double value)
+        {
+            QTest::newRow(text) << QString::fromLatin1(text) << letters << value;
+        };
+        const QString a = QStringLiteral("a");
+        const QString b = QStringLiteral("b");
+        row("ax + b", {a, b}, 8.0);
+        row("a*x^2", {a}, 18.0);
+        row("a(x + 1)", {a}, 8.0);
+        row("abx", {a, b}, 12.0);
+        row("asin(0) + b", {b}, 2.0);
+        row("A + a", {QStringLiteral("A"), a}, 4.0);
+        row("a%", {a}, 0.02);
+        row("sin(0)k", {QStringLiteral("k")}, 0.0);
+        row("3", {}, 3.0);
+    }
+
+    void letters_areParametersWhenWanted()
+    {
+        QFETCH(const QString, text);
+        QFETCH(const QStringList, letters);
+        QFETCH(const double, value);
+        const QStringList variables = {QStringLiteral("x")};
+        auto expression = Expression::parse(text, variables, US, Expression::Letters::Parameters);
+        QVERIFY(expression.has_value());
+        QCOMPARE(expression->parameters(), letters);
+        for (const QString& letter : letters)
+        {
+            expression->setParameter(letter, 2.0);
+        }
+        const double x[] = {3.0};
+        const Number exactX[] = {Number(3)};
+        QCOMPARE(expression->evaluateFast(AngleUnit::Radians, x), value);
+        QCOMPARE(expression->evaluate(AngleUnit::Radians, exactX)->toDouble(), value);
+        if (letters.isEmpty() == false)
+        {
+            QCOMPARE(Expression::parse(text, variables, US).error().kind, Kind::UnknownName);
+        }
+    }
+
+    void letters_thatLookLikeAName_areAnError()
+    {
+        const QStringList variables = {QStringLiteral("x")};
+        for (const char* text : {"foo", "foo(x)", "lg(x)", "2 sni(x)", "xabc", "In(x)", "X", "speed"})
+        {
+            const auto expression = Expression::parse(QString::fromLatin1(text), variables, US,
+                                                      Expression::Letters::Parameters);
+            QVERIFY2(expression.has_value() == false, text);
+            QCOMPARE(expression.error().kind, Kind::UnknownName);
+        }
+    }
+
     void evaluateFast_outsideTheDomain_isNotANumber()
     {
         const QStringList variables = {QStringLiteral("x")};

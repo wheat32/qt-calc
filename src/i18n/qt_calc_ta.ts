@@ -21,73 +21,73 @@
 <context>
     <name>CalcPage</name>
     <message>
-        <location filename="../pages/calcPage.cpp" line="60"/>
+        <location filename="../pages/calcPage.cpp" line="81"/>
         <source>Cannot divide by zero</source>
         <translation>பூஜ்ஜியத்தால் வகுக்க முடியாது</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="63"/>
+        <location filename="../pages/calcPage.cpp" line="84"/>
         <source>Result is undefined</source>
         <translation>முடிவு வரையறுக்கப்படவில்லை</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="66"/>
+        <location filename="../pages/calcPage.cpp" line="87"/>
         <source>Invalid input</source>
         <translation>தவறான உள்ளீடு</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="70"/>
+        <location filename="../pages/calcPage.cpp" line="91"/>
         <source>Overflow</source>
         <extracomment>Shown in place of a result that is too large.</extracomment>
         <translation>மிகைவழிவு</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="81"/>
+        <location filename="../pages/calcPage.cpp" line="102"/>
         <source>Copy</source>
         <translation>நகலெடு</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="87"/>
+        <location filename="../pages/calcPage.cpp" line="108"/>
         <source>Paste</source>
         <translation>ஒட்டு</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="96"/>
+        <location filename="../pages/calcPage.cpp" line="117"/>
         <source>Undo</source>
         <translation>செயல்தவிர்</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="99"/>
+        <location filename="../pages/calcPage.cpp" line="120"/>
         <source>Redo</source>
         <translation>மீண்டும் செய்</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="122"/>
+        <location filename="../pages/calcPage.cpp" line="143"/>
         <source>Clear all memory</source>
         <translation>நினைவகம் முழுவதையும் அழி</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="124"/>
+        <location filename="../pages/calcPage.cpp" line="145"/>
         <source>Memory recall</source>
         <translation>நினைவகத்திலிருந்து எடு</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="126"/>
+        <location filename="../pages/calcPage.cpp" line="147"/>
         <source>Memory add</source>
         <translation>நினைவகத்தில் கூட்டு</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="127"/>
+        <location filename="../pages/calcPage.cpp" line="148"/>
         <source>Memory subtract</source>
         <translation>நினைவகத்திலிருந்து கழி</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="128"/>
+        <location filename="../pages/calcPage.cpp" line="149"/>
         <source>Memory store</source>
         <translation>நினைவகத்தில் சேமி</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="129"/>
+        <location filename="../pages/calcPage.cpp" line="150"/>
         <source>Show memory</source>
         <translation>நினைவகத்தைக் காட்டு</translation>
     </message>
@@ -1039,22 +1039,80 @@
 <context>
     <name>GraphView</name>
     <message>
-        <location filename="../widgets/graphView.cpp" line="72"/>
+        <location filename="../widgets/graphView.cpp" line="106"/>
         <source>Zoom in</source>
         <translation>பெரிதாக்கு</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="73"/>
+        <location filename="../widgets/graphView.cpp" line="107"/>
         <source>Zoom out</source>
         <translation>சிறிதாக்கு</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="74"/>
+        <location filename="../widgets/graphView.cpp" line="108"/>
         <source>Reset view</source>
         <translation>காட்சியை மீட்டமை</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="65"/>
+        <location filename="../widgets/graphView.cpp" line="113"/>
+        <source>View range</source>
+        <extracomment>The button for typing which part of the graph is shown: from which x to which x, and the same for y.</extracomment>
+        <translation>காட்சி வரம்பு</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="121"/>
+        <source>Picture</source>
+        <extracomment>The button for copying or saving a picture of the graph.</extracomment>
+        <translation>படம்</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="566"/>
+        <source>Picture copied</source>
+        <translation>படம் நகலெடுக்கப்பட்டது</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="572"/>
+        <source>Save picture</source>
+        <translation>படத்தைச் சேமி</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="584"/>
+        <source>The picture could not be saved.</source>
+        <translation>படத்தைச் சேமிக்க முடியவில்லை.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="755"/>
+        <source>Intersection</source>
+        <extracomment>A point where two curves of a graph meet.</extracomment>
+        <translation>வெட்டுப்புள்ளி</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="759"/>
+        <source>Maximum</source>
+        <extracomment>The highest point of a curve.</extracomment>
+        <translation>அதிகபட்சம்</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="763"/>
+        <source>Minimum</source>
+        <extracomment>The lowest point of a curve.</extracomment>
+        <translation>குறைந்தபட்சம்</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="767"/>
+        <source>Zero</source>
+        <extracomment>A point where a curve crosses the x axis (a zero of the function, also called a root).</extracomment>
+        <translation>பூஜ்ஜியம்</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="771"/>
+        <source>Y-intercept</source>
+        <extracomment>The point where a curve crosses the y axis.</extracomment>
+        <translation>Y-வெட்டுத்துண்டு</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="99"/>
+        <location filename="../widgets/graphView.cpp" line="576"/>
         <source>Graph</source>
         <translation>வரைபடம்</translation>
     </message>
@@ -1062,52 +1120,52 @@
 <context>
     <name>GraphingPage</name>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="56"/>
+        <location filename="../pages/graphingPage.cpp" line="74"/>
         <source>Remove equation</source>
         <translation>சமன்பாட்டை அகற்று</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="75"/>
+        <location filename="../pages/graphingPage.cpp" line="93"/>
         <source>Enter an equation</source>
         <translation>சமன்பாட்டை உள்ளிடவும்</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="90"/>
+        <location filename="../pages/graphingPage.cpp" line="112"/>
         <source>Hide equation</source>
         <translation>சமன்பாட்டை மறை</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="91"/>
+        <location filename="../pages/graphingPage.cpp" line="113"/>
         <source>Show equation</source>
         <translation>சமன்பாட்டைக் காட்டு</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="141"/>
-        <source>Such as y = x^2 or x^2 + y^2 = 9</source>
-        <translation>எடுத்துக்காட்டு: y = x^2 அல்லது x^2 + y^2 = 9</translation>
+        <location filename="../pages/graphingPage.cpp" line="165"/>
+        <source>Such as y = a*x^2 or x^2 + y^2 &lt; 9</source>
+        <translation>எடுத்துக்காட்டு: y = a*x^2 அல்லது x^2 + y^2 &lt; 9</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="290"/>
+        <location filename="../pages/graphingPage.cpp" line="411"/>
         <source>This is not an equation</source>
         <translation>இது சமன்பாடு அல்ல</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="294"/>
+        <location filename="../pages/graphingPage.cpp" line="415"/>
         <source>Unknown name: %1</source>
         <translation>அறியப்படாத பெயர்: %1</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="331"/>
+        <location filename="../pages/graphingPage.cpp" line="556"/>
         <source>Angles in radians</source>
         <translation>கோணங்கள் ரேடியனில்</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="336"/>
+        <location filename="../pages/graphingPage.cpp" line="561"/>
         <source>Angles in degrees</source>
         <translation>கோணங்கள் டிகிரியில்</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="341"/>
+        <location filename="../pages/graphingPage.cpp" line="566"/>
         <source>Angles in gradians</source>
         <translation>கோணங்கள் கிரேடியனில்</translation>
     </message>
@@ -1523,27 +1581,27 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainWindow.cpp" line="151"/>
+        <location filename="../mainWindow.cpp" line="150"/>
         <source>Open menu</source>
         <translation>மெனுவைத் திற</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="152"/>
+        <location filename="../mainWindow.cpp" line="151"/>
         <source>Keep on top</source>
         <translation>எப்போதும் மேலே வை</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="153"/>
+        <location filename="../mainWindow.cpp" line="152"/>
         <source>Undo</source>
         <translation>செயல்தவிர்</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="154"/>
+        <location filename="../mainWindow.cpp" line="153"/>
         <source>Redo</source>
         <translation>மீண்டும் செய்</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="155"/>
+        <location filename="../mainWindow.cpp" line="154"/>
         <source>History</source>
         <translation>வரலாறு</translation>
     </message>
@@ -1676,6 +1734,44 @@
         <location filename="../widgets/navigationPane.cpp" line="150"/>
         <source>Converter</source>
         <translation>மாற்றி</translation>
+    </message>
+</context>
+<context>
+    <name>ParameterRow</name>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="72"/>
+        <source>Range of %1</source>
+        <extracomment>%1 is a letter in an equation. The button shows from where to where its slider goes.</extracomment>
+        <translation>%1 இன் வரம்பு</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="142"/>
+        <source>Minimum</source>
+        <translation>குறைந்தபட்சம்</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="144"/>
+        <source>Step</source>
+        <extracomment>By how much a slider changes its value: 0.1 for 1, 1.1, 1.2 and so on.</extracomment>
+        <translation>படி</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="145"/>
+        <source>Maximum</source>
+        <translation>அதிகபட்சம்</translation>
+    </message>
+</context>
+<context>
+    <name>PicturePanel</name>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="114"/>
+        <source>Copy picture</source>
+        <translation>படத்தை நகலெடு</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="115"/>
+        <source>Save picture</source>
+        <translation>படத்தைச் சேமி</translation>
     </message>
 </context>
 <context>
@@ -2010,54 +2106,65 @@
     </message>
     <message>
         <location filename="../pages/settingsPage.cpp" line="149"/>
+        <source>Key points</source>
+        <extracomment>The points of a graph that are worth knowing: zeros, intersections, highest and lowest points.</extracomment>
+        <translation>முக்கியப் புள்ளிகள்</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <source>Marks where curves cross the axes or each other, and their highest and lowest points.</source>
+        <translation>வளைவுகள் அச்சுகளை அல்லது ஒன்றையொன்று வெட்டும் இடங்களையும் அவற்றின் மிக உயர்ந்த, மிகத் தாழ்ந்த புள்ளிகளையும் குறிக்கும்.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="154"/>
         <source>Axis numbers on top</source>
         <extracomment>The numbers along the axes of a graph, and whether its lines cover them.</extracomment>
         <translation>அச்சு எண்கள் முன்னால்</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <location filename="../pages/settingsPage.cpp" line="155"/>
         <source>Shows the numbers of the axes in front of the graph&apos;s lines.</source>
         <translation>அச்சுகளின் எண்களை வரைபடக் கோடுகளுக்கு முன்னால் காட்டும்.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="153"/>
+        <location filename="../pages/settingsPage.cpp" line="158"/>
         <source>Updates</source>
         <translation>புதுப்பிப்புகள்</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="155"/>
+        <location filename="../pages/settingsPage.cpp" line="160"/>
         <source>Check for updates at startup</source>
         <translation>தொடங்கும்போது புதுப்பிப்புகளைத் தேடு</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="231"/>
+        <location filename="../pages/settingsPage.cpp" line="236"/>
         <source>About</source>
         <translation>அறிமுகம்</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <location filename="../pages/settingsPage.cpp" line="244"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>நேட்டிவ்</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="242"/>
+        <location filename="../pages/settingsPage.cpp" line="247"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>பதிப்பு %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="256"/>
+        <location filename="../pages/settingsPage.cpp" line="261"/>
         <source>Source code</source>
         <translation>மூலக் குறியீடு</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="257"/>
+        <location filename="../pages/settingsPage.cpp" line="262"/>
         <source>Report a problem</source>
         <translation>சிக்கலைப் புகாரளி</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="259"/>
+        <location filename="../pages/settingsPage.cpp" line="264"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>%1, %2, %3, %4 ஆகியவற்றைக் கொண்டு உருவாக்கப்பட்டது.</translation>
     </message>
@@ -2105,12 +2212,12 @@
         <translation>நினைவக உருப்படியிலிருந்து கழி</translation>
     </message>
     <message>
-        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <location filename="../widgets/sidePanel.cpp" line="138"/>
         <source>Clear all history</source>
         <translation>வரலாறு முழுவதையும் அழி</translation>
     </message>
     <message>
-        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <location filename="../widgets/sidePanel.cpp" line="138"/>
         <source>Clear all memory</source>
         <translation>நினைவகம் முழுவதையும் அழி</translation>
     </message>
@@ -2932,6 +3039,19 @@
         <location filename="../update/updater.cpp" line="192"/>
         <source>The new version could not be put in place.</source>
         <translation>புதிய பதிப்பை அதற்குரிய இடத்தில் வைக்க முடியவில்லை.</translation>
+    </message>
+</context>
+<context>
+    <name>ViewRangePanel</name>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="31"/>
+        <source>Minimum</source>
+        <translation>குறைந்தபட்சம்</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="31"/>
+        <source>Maximum</source>
+        <translation>அதிகபட்சம்</translation>
     </message>
 </context>
 <context>

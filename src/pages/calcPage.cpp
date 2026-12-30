@@ -8,6 +8,7 @@
 #include <QMenu>
 
 #include "../appConfig.h"
+#include "../historyStore.h"
 #include "../math/numberFormat.h"
 #include "../widgets/calcButton.h"
 
@@ -37,6 +38,26 @@ void CalcPage::addToMemory(int) {}
 void CalcPage::subtractFromMemory(int) {}
 void CalcPage::removeMemory(int) {}
 void CalcPage::setState(const std::any&) {}
+
+QList<RecordList::Record> CalcPage::historyRecords() const
+{
+    QList<RecordList::Record> records;
+    for (const HistoryStore::Entry& entry : HistoryStore::instance().entries())
+    {
+        records.append({entry.expression, formatted(entry.result)});
+    }
+    return records;
+}
+
+void CalcPage::removeHistory(const int index)
+{
+    HistoryStore::instance().remove(index);
+}
+
+void CalcPage::clearHistory()
+{
+    HistoryStore::instance().clear();
+}
 
 QString CalcPage::formatted(const Number& value) const
 {

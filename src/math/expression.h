@@ -12,6 +12,7 @@
 //   the end may be missing
 //   implicit multiplication: 2pi, 3(4+5), 2sin(x)
 //   the functions of functionNames(), and pi, e, phi and tau
+//   if wanted, letters that stand for a value set later, as in "ax^2 + b"
 
 #include <QLocale>
 #include <QString>
@@ -39,10 +40,18 @@ public:
         QString detail;
     };
 
+    // What a letter is that has no meaning of its own.
+    enum class Letters
+    {
+        Unknown,    // ParseErrorKind::UnknownName
+        Parameters, // a value that setParameter() sets
+    };
+
     // `variables` are the names that stand for values given to evaluate(), in
     // the same order.
     static std::expected<Expression, ParseError> parse(const QString& text, const QStringList& variables = {},
-                                                       const QLocale& locale = QLocale::c());
+                                                       const QLocale& locale = QLocale::c(),
+                                                       Letters letters = Letters::Unknown);
 
     // Every function that can be called, sorted.
     static QStringList functionNames();
@@ -54,12 +63,18 @@ public:
     // Whether the value depends on the variable at `index`.
     [[nodiscard]] bool usesVariable(int index) const;
 
+    // The letters that are parameters, in the order they were typed. Each is 1
+    // until it is set.
+    [[nodiscard]] const QStringList& parameters() const { return m_parameters; }
+    void setParameter(const QString& name, double value);
+
 private:
     friend class ExpressionParser;
 
     enum class Code
     {
         Constant,
+        Parameter, // like a constant, but it can be changed
         Variable,
         Add,
         Subtract,
@@ -81,9 +96,10 @@ private:
         Code code = Code::Constant;
         Number constant;
         double fastConstant = 0.0;
-        int index = 0;     // the variable, or the function in the table
+        int index = 0;     // the parameter, the variable, or the function in the table
         int arguments = 0; // for Call
     };
 
     std::vector<Step> m_steps;
+    QStringList m_parameters;
 };

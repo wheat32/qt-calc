@@ -21,73 +21,73 @@
 <context>
     <name>CalcPage</name>
     <message>
-        <location filename="../pages/calcPage.cpp" line="60"/>
+        <location filename="../pages/calcPage.cpp" line="81"/>
         <source>Cannot divide by zero</source>
         <translation>0으로 나눌 수 없습니다</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="63"/>
+        <location filename="../pages/calcPage.cpp" line="84"/>
         <source>Result is undefined</source>
         <translation>정의되지 않은 결과입니다</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="66"/>
+        <location filename="../pages/calcPage.cpp" line="87"/>
         <source>Invalid input</source>
         <translation>잘못된 입력입니다</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="70"/>
+        <location filename="../pages/calcPage.cpp" line="91"/>
         <source>Overflow</source>
         <extracomment>Shown in place of a result that is too large.</extracomment>
         <translation>오버플로</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="81"/>
+        <location filename="../pages/calcPage.cpp" line="102"/>
         <source>Copy</source>
         <translation>복사</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="87"/>
+        <location filename="../pages/calcPage.cpp" line="108"/>
         <source>Paste</source>
         <translation>붙여넣기</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="96"/>
+        <location filename="../pages/calcPage.cpp" line="117"/>
         <source>Undo</source>
         <translation>실행 취소</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="99"/>
+        <location filename="../pages/calcPage.cpp" line="120"/>
         <source>Redo</source>
         <translation>다시 실행</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="122"/>
+        <location filename="../pages/calcPage.cpp" line="143"/>
         <source>Clear all memory</source>
         <translation>모든 메모리 지우기</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="124"/>
+        <location filename="../pages/calcPage.cpp" line="145"/>
         <source>Memory recall</source>
         <translation>메모리 불러오기</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="126"/>
+        <location filename="../pages/calcPage.cpp" line="147"/>
         <source>Memory add</source>
         <translation>메모리 더하기</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="127"/>
+        <location filename="../pages/calcPage.cpp" line="148"/>
         <source>Memory subtract</source>
         <translation>메모리 빼기</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="128"/>
+        <location filename="../pages/calcPage.cpp" line="149"/>
         <source>Memory store</source>
         <translation>메모리 저장</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="129"/>
+        <location filename="../pages/calcPage.cpp" line="150"/>
         <source>Show memory</source>
         <translation>메모리 표시</translation>
     </message>
@@ -1035,22 +1035,80 @@
 <context>
     <name>GraphView</name>
     <message>
-        <location filename="../widgets/graphView.cpp" line="72"/>
+        <location filename="../widgets/graphView.cpp" line="106"/>
         <source>Zoom in</source>
         <translation>확대</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="73"/>
+        <location filename="../widgets/graphView.cpp" line="107"/>
         <source>Zoom out</source>
         <translation>축소</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="74"/>
+        <location filename="../widgets/graphView.cpp" line="108"/>
         <source>Reset view</source>
         <translation>보기 초기화</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="65"/>
+        <location filename="../widgets/graphView.cpp" line="113"/>
+        <source>View range</source>
+        <extracomment>The button for typing which part of the graph is shown: from which x to which x, and the same for y.</extracomment>
+        <translation>표시 범위</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="121"/>
+        <source>Picture</source>
+        <extracomment>The button for copying or saving a picture of the graph.</extracomment>
+        <translation>그림</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="566"/>
+        <source>Picture copied</source>
+        <translation>그림이 복사됨</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="572"/>
+        <source>Save picture</source>
+        <translation>그림 저장</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="584"/>
+        <source>The picture could not be saved.</source>
+        <translation>그림을 저장할 수 없습니다.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="755"/>
+        <source>Intersection</source>
+        <extracomment>A point where two curves of a graph meet.</extracomment>
+        <translation>교점</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="759"/>
+        <source>Maximum</source>
+        <extracomment>The highest point of a curve.</extracomment>
+        <translation>최댓값</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="763"/>
+        <source>Minimum</source>
+        <extracomment>The lowest point of a curve.</extracomment>
+        <translation>최솟값</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="767"/>
+        <source>Zero</source>
+        <extracomment>A point where a curve crosses the x axis (a zero of the function, also called a root).</extracomment>
+        <translation>영점</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="771"/>
+        <source>Y-intercept</source>
+        <extracomment>The point where a curve crosses the y axis.</extracomment>
+        <translation>Y절편</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="99"/>
+        <location filename="../widgets/graphView.cpp" line="576"/>
         <source>Graph</source>
         <translation>그래프</translation>
     </message>
@@ -1058,52 +1116,52 @@
 <context>
     <name>GraphingPage</name>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="56"/>
+        <location filename="../pages/graphingPage.cpp" line="74"/>
         <source>Remove equation</source>
         <translation>방정식 제거</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="75"/>
+        <location filename="../pages/graphingPage.cpp" line="93"/>
         <source>Enter an equation</source>
         <translation>방정식 입력</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="90"/>
+        <location filename="../pages/graphingPage.cpp" line="112"/>
         <source>Hide equation</source>
         <translation>방정식 숨기기</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="91"/>
+        <location filename="../pages/graphingPage.cpp" line="113"/>
         <source>Show equation</source>
         <translation>방정식 표시</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="141"/>
-        <source>Such as y = x^2 or x^2 + y^2 = 9</source>
-        <translation>예: y = x^2 또는 x^2 + y^2 = 9</translation>
+        <location filename="../pages/graphingPage.cpp" line="165"/>
+        <source>Such as y = a*x^2 or x^2 + y^2 &lt; 9</source>
+        <translation>예: y = a*x^2 또는 x^2 + y^2 &lt; 9</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="290"/>
+        <location filename="../pages/graphingPage.cpp" line="411"/>
         <source>This is not an equation</source>
         <translation>방정식이 아닙니다</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="294"/>
+        <location filename="../pages/graphingPage.cpp" line="415"/>
         <source>Unknown name: %1</source>
         <translation>알 수 없는 이름: %1</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="331"/>
+        <location filename="../pages/graphingPage.cpp" line="556"/>
         <source>Angles in radians</source>
         <translation>각도 단위: 라디안</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="336"/>
+        <location filename="../pages/graphingPage.cpp" line="561"/>
         <source>Angles in degrees</source>
         <translation>각도 단위: 도</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="341"/>
+        <location filename="../pages/graphingPage.cpp" line="566"/>
         <source>Angles in gradians</source>
         <translation>각도 단위: 그라디안</translation>
     </message>
@@ -1519,27 +1577,27 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainWindow.cpp" line="151"/>
+        <location filename="../mainWindow.cpp" line="150"/>
         <source>Open menu</source>
         <translation>메뉴 열기</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="152"/>
+        <location filename="../mainWindow.cpp" line="151"/>
         <source>Keep on top</source>
         <translation>항상 위에 유지</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="153"/>
+        <location filename="../mainWindow.cpp" line="152"/>
         <source>Undo</source>
         <translation>실행 취소</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="154"/>
+        <location filename="../mainWindow.cpp" line="153"/>
         <source>Redo</source>
         <translation>다시 실행</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="155"/>
+        <location filename="../mainWindow.cpp" line="154"/>
         <source>History</source>
         <translation>기록</translation>
     </message>
@@ -1672,6 +1730,44 @@
         <location filename="../widgets/navigationPane.cpp" line="150"/>
         <source>Converter</source>
         <translation>변환기</translation>
+    </message>
+</context>
+<context>
+    <name>ParameterRow</name>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="72"/>
+        <source>Range of %1</source>
+        <extracomment>%1 is a letter in an equation. The button shows from where to where its slider goes.</extracomment>
+        <translation>%1의 범위</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="142"/>
+        <source>Minimum</source>
+        <translation>최솟값</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="144"/>
+        <source>Step</source>
+        <extracomment>By how much a slider changes its value: 0.1 for 1, 1.1, 1.2 and so on.</extracomment>
+        <translation>간격</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="145"/>
+        <source>Maximum</source>
+        <translation>최댓값</translation>
+    </message>
+</context>
+<context>
+    <name>PicturePanel</name>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="114"/>
+        <source>Copy picture</source>
+        <translation>그림 복사</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="115"/>
+        <source>Save picture</source>
+        <translation>그림 저장</translation>
     </message>
 </context>
 <context>
@@ -2006,54 +2102,65 @@
     </message>
     <message>
         <location filename="../pages/settingsPage.cpp" line="149"/>
+        <source>Key points</source>
+        <extracomment>The points of a graph that are worth knowing: zeros, intersections, highest and lowest points.</extracomment>
+        <translation>주요 점</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <source>Marks where curves cross the axes or each other, and their highest and lowest points.</source>
+        <translation>곡선이 축이나 다른 곡선과 만나는 곳과 곡선의 가장 높은 점과 가장 낮은 점을 표시합니다.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="154"/>
         <source>Axis numbers on top</source>
         <extracomment>The numbers along the axes of a graph, and whether its lines cover them.</extracomment>
         <translation>축 숫자를 앞에 표시</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <location filename="../pages/settingsPage.cpp" line="155"/>
         <source>Shows the numbers of the axes in front of the graph&apos;s lines.</source>
         <translation>축의 숫자를 그래프 선 앞에 표시합니다.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="153"/>
+        <location filename="../pages/settingsPage.cpp" line="158"/>
         <source>Updates</source>
         <translation>업데이트</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="155"/>
+        <location filename="../pages/settingsPage.cpp" line="160"/>
         <source>Check for updates at startup</source>
         <translation>시작할 때 업데이트 확인</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="231"/>
+        <location filename="../pages/settingsPage.cpp" line="236"/>
         <source>About</source>
         <translation>정보</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <location filename="../pages/settingsPage.cpp" line="244"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>네이티브</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="242"/>
+        <location filename="../pages/settingsPage.cpp" line="247"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>버전 %1(%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="256"/>
+        <location filename="../pages/settingsPage.cpp" line="261"/>
         <source>Source code</source>
         <translation>소스 코드</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="257"/>
+        <location filename="../pages/settingsPage.cpp" line="262"/>
         <source>Report a problem</source>
         <translation>문제 신고</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="259"/>
+        <location filename="../pages/settingsPage.cpp" line="264"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>%1, %2, %3 및 %4(으)로 만들었습니다.</translation>
     </message>
@@ -2101,12 +2208,12 @@
         <translation>메모리 항목에서 빼기</translation>
     </message>
     <message>
-        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <location filename="../widgets/sidePanel.cpp" line="138"/>
         <source>Clear all history</source>
         <translation>모든 기록 지우기</translation>
     </message>
     <message>
-        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <location filename="../widgets/sidePanel.cpp" line="138"/>
         <source>Clear all memory</source>
         <translation>모든 메모리 지우기</translation>
     </message>
@@ -2928,6 +3035,19 @@
         <location filename="../update/updater.cpp" line="192"/>
         <source>The new version could not be put in place.</source>
         <translation>새 버전을 제자리에 배치할 수 없습니다.</translation>
+    </message>
+</context>
+<context>
+    <name>ViewRangePanel</name>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="31"/>
+        <source>Minimum</source>
+        <translation>최솟값</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="31"/>
+        <source>Maximum</source>
+        <translation>최댓값</translation>
     </message>
 </context>
 <context>

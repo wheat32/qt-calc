@@ -21,6 +21,7 @@ const QString KEY_MODE               = QStringLiteral("mode");
 const QString KEY_ANGLE_UNIT         = QStringLiteral("angle_unit");
 const QString KEY_GRAPH_ANGLE_UNIT   = QStringLiteral("graph_angle_unit");
 const QString KEY_GRAPH_NUMBERS_ON_TOP = QStringLiteral("graph_numbers_on_top");
+const QString KEY_GRAPH_KEY_POINTS   = QStringLiteral("graph_key_points");
 const QString KEY_DECIMALS           = QStringLiteral("decimals");
 const QString KEY_SHOW_CONSTANT_KEYS = QStringLiteral("show_constant_keys");
 const QString KEY_CONSTANT_KEYS      = QStringLiteral("constant_keys");
@@ -181,6 +182,7 @@ void AppConfig::load()
     m_angleUnit = angleUnitFromName(root.value(KEY_ANGLE_UNIT).toString(), AngleUnit::Degrees);
     m_graphAngleUnit = angleUnitFromName(root.value(KEY_GRAPH_ANGLE_UNIT).toString(), AngleUnit::Radians);
     m_graphNumbersOnTop = root.value(KEY_GRAPH_NUMBERS_ON_TOP).toBool(false);
+    m_graphKeyPoints = root.value(KEY_GRAPH_KEY_POINTS).toBool(true);
     const int decimals = root.value(KEY_DECIMALS).toInt(DECIMALS_AUTO);
     m_decimals = decimals >= 0 && decimals <= DECIMALS_MAX ? decimals : DECIMALS_AUTO;
     m_showConstantKeys = root.value(KEY_SHOW_CONSTANT_KEYS).toBool(false);
@@ -223,6 +225,7 @@ void AppConfig::logLoadedConfig() const
     logSetting(KEY_ANGLE_UNIT, angleUnitName(m_angleUnit));
     logSetting(KEY_GRAPH_ANGLE_UNIT, angleUnitName(m_graphAngleUnit));
     logSetting(KEY_GRAPH_NUMBERS_ON_TOP, boolText(m_graphNumbersOnTop));
+    logSetting(KEY_GRAPH_KEY_POINTS, boolText(m_graphKeyPoints));
     logSetting(KEY_DECIMALS, decimalsText(m_decimals));
     logSetting(KEY_SHOW_CONSTANT_KEYS, boolText(m_showConstantKeys));
     logSetting(KEY_CONSTANT_KEYS, QStringLiteral("%1 of %2 in use").arg(constants).arg(CONSTANT_KEY_COUNT));
@@ -246,6 +249,7 @@ void AppConfig::save() const
     root.insert(KEY_ANGLE_UNIT, angleUnitName(m_angleUnit));
     root.insert(KEY_GRAPH_ANGLE_UNIT, angleUnitName(m_graphAngleUnit));
     root.insert(KEY_GRAPH_NUMBERS_ON_TOP, m_graphNumbersOnTop);
+    root.insert(KEY_GRAPH_KEY_POINTS, m_graphKeyPoints);
     root.insert(KEY_DECIMALS, m_decimals);
     root.insert(KEY_SHOW_CONSTANT_KEYS, m_showConstantKeys);
     root.insert(KEY_RESULT_IN_TITLE, m_resultInTitle);
@@ -318,6 +322,11 @@ void AppConfig::setGraphAngleUnit(const AngleUnit value)
 void AppConfig::setGraphNumbersOnTop(const bool value)
 {
     update(m_graphNumbersOnTop, value, KEY_GRAPH_NUMBERS_ON_TOP, boolText(value));
+}
+
+void AppConfig::setGraphKeyPoints(const bool value)
+{
+    update(m_graphKeyPoints, value, KEY_GRAPH_KEY_POINTS, boolText(value));
 }
 
 void AppConfig::setDecimals(const int value)

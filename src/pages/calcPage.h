@@ -7,6 +7,7 @@
 #include <any>
 
 #include "../math/number.h"
+#include "../widgets/recordList.h"
 
 class CalcButton;
 class QKeyEvent;
@@ -31,7 +32,13 @@ public:
     virtual void paste(const QString& text);
 
     [[nodiscard]] virtual bool usesHistory() const { return false; }
-    // Goes back to an entry of the HistoryStore.
+    // The part of the HistoryStore that belongs to this page: the calculations,
+    // unless it says otherwise. The functions with an index are about one of
+    // these records.
+    [[nodiscard]] virtual QList<RecordList::Record> historyRecords() const;
+    virtual void removeHistory(int index);
+    virtual void clearHistory();
+    // Goes back to it.
     virtual void restoreHistory(int index);
     // A number the way this page shows results.
     [[nodiscard]] virtual QString formatted(const Number& value) const;
@@ -58,6 +65,11 @@ public:
 
     // Where the space below the display starts, which a sheet may cover.
     [[nodiscard]] virtual int sheetTop() const { return 0; }
+    // Whether the history and memory stay open beside the page in a wide window.
+    // A page that needs the space itself gets them as a sheet there too, over
+    // the part from sheetLeft() on (from the right in right-to-left languages).
+    [[nodiscard]] virtual bool docksPanel() const { return true; }
+    [[nodiscard]] virtual int sheetLeft() const { return 0; }
 
     // Whether the button is there that asks for the list of stored numbers.
     void setMemoryListVisible(bool visible);

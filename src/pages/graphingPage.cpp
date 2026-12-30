@@ -7,6 +7,7 @@
 #include <QLineEdit>
 #include <QPainter>
 #include <QScrollArea>
+#include <QTimer>
 #include <QVBoxLayout>
 
 #include <algorithm>
@@ -17,6 +18,7 @@
 #include "../widgets/calcButton.h"
 #include "../widgets/graphView.h"
 #include "../widgets/numpadPoint.h"
+#include "../widgets/parameterRow.h"
 
 namespace
 {
@@ -33,6 +35,11 @@ constexpr int MAX_EQUATIONS   = 12;
 constexpr int COLOR_KEY_WIDTH = 4;
 constexpr qreal COLOR_KEY_RADIUS = 2.0;
 constexpr int ERROR_TEXT_SIZE = 12;
+// Letters get their sliders after a pause this long: "s" and "si" are only the
+// beginning of "sin".
+constexpr int LETTER_DELAY_MS = 500;
+// The history gets the values of the sliders once they stay for this long.
+constexpr int HISTORY_DELAY_MS = 800;
 
 // Easy to tell apart, on dark and on light.
 constexpr QColor DARK_CURVE_COLORS[] = {
@@ -43,6 +50,17 @@ constexpr QColor LIGHT_CURVE_COLORS[] = {
     QColor(0x1d, 0x4e, 0xd8), QColor(0xc8, 0x1e, 0x1e), QColor(0x15, 0x80, 0x3d), QColor(0xb4, 0x53, 0x09),
     QColor(0x7e, 0x22, 0xce), QColor(0x0f, 0x76, 0x6e),
 };
+
+// "a = 2; b = 0.5"
+QString valuesText(const QMap<QString, double>& values)
+{
+    QStringList texts;
+    for (auto it = values.cbegin(); it != values.cend(); ++it)
+    {
+        texts.append(QStringLiteral("%1 = %2").arg(it.key(), GraphMath::textOf(it.value(), QLocale())));
+    }
+    return texts.join(QStringLiteral("; "));
+}
 } // namespace
 
 // One equation: its color, its text and what is wrong with it.
@@ -83,6 +101,10 @@ public:
     [[nodiscard]] int colorIndex() const { return m_colorIndex; }
     [[nodiscard]] bool isShown() const { return m_shown; }
 
+    // What the history already has of this equation.
+    [[nodiscard]] const HistoryStore::Equation& remembered() const { return m_remembered; }
+    void setRemembered(const HistoryStore::Equation& equation) { m_remembered = equation; }
+
     void setShown(const bool shown)
     {
         m_shown = shown;
@@ -118,6 +140,7 @@ protected:
 private:
     int m_colorIndex;
     bool m_shown = true;
+    HistoryStore::Equation m_remembered;
     QLineEdit* m_edit;
     CalcButton* m_visibility;
     CalcButton* m_remove;
@@ -127,7 +150,8 @@ private:
 GraphingPage::GraphingPage(QWidget* parent)
     : CalcPage(parent), m_view(new GraphView(this)),
       m_angleButton(new CalcButton(QStringLiteral("RAD"), CalcButton::Role::Subtle, QString(), this)),
-      m_side(new QWidget(this)), m_layout(new QBoxLayout(QBoxLayout::TopToBottom, this))
+      m_side(new QWidget(this)), m_layout(new QBoxLayout(QBoxLayout::TopToBottom, this)),
+      m_letterTimer(new QTimer(this)), m_historyTimer(new QTimer(this))
 {
     m_layout->setContentsMargins(PAGE_MARGIN, 0, PAGE_MARGIN, PAGE_MARGIN);
     m_layout->setSpacing(PAGE_SPACING);
@@ -138,17 +162,24 @@ GraphingPage::GraphingPage(QWidget* parent)
     side->setContentsMargins(0, 0, 0, 0);
     side->setSpacing(PAGE_SPACING);
     QHBoxLayout* toolbar = new QHBoxLayout;
-    QLabel* hint = new QLabel(tr("Such as y = x^2 or x^2 + y^2 = 9"), m_side);
+    QLabel* hint = new QLabel(tr("Such as y = a*x^2 or x^2 + y^2 < 9"), m_side);
     hint->setObjectName(QStringLiteral("secondary"));
     hint->setWordWrap(true);
     toolbar->addWidget(hint, 1);
     toolbar->addWidget(m_angleButton);
     side->addLayout(toolbar);
     QWidget* rows = new QWidget;
-    m_rowLayout = new QVBoxLayout(rows);
-    m_rowLayout->setContentsMargins(0, 0, 0, 0);
-    m_rowLayout->setSpacing(PAGE_SPACING);
-    m_rowLayout->addStretch();
+    QVBoxLayout* list = new QVBoxLayout(rows);
+    list->setContentsMargins(0, 0, 0, 0);
+    list->setSpacing(PAGE_SPACING);
+    m_rowLayout = new QVBoxLayout;
+    m_parameterLayout = new QVBoxLayout;
+    for (QVBoxLayout* part : {m_rowLayout, m_parameterLayout})
+    {
+        part->setSpacing(PAGE_SPACING);
+        list->addLayout(part);
+    }
+    list->addStretch();
     QScrollArea* scroll = new QScrollArea(m_side);
     scroll->setFrameShape(QFrame::NoFrame);
     scroll->setWidgetResizable(true);
@@ -159,6 +190,12 @@ GraphingPage::GraphingPage(QWidget* parent)
     side->addWidget(scroll, 1);
     m_side->setMinimumHeight(MIN_LIST_HEIGHT);
 
+    m_letterTimer->setSingleShot(true);
+    m_letterTimer->setInterval(LETTER_DELAY_MS);
+    connect(m_letterTimer, &QTimer::timeout, this, &GraphingPage::updateParameterRows);
+    m_historyTimer->setSingleShot(true);
+    m_historyTimer->setInterval(HISTORY_DELAY_MS);
+    connect(m_historyTimer, &QTimer::timeout, this, &GraphingPage::rememberAll);
     connect(m_angleButton, &QAbstractButton::clicked, this, &GraphingPage::cycleAngleUnit);
     connect(&AppConfig::instance(), &AppConfig::changed, this, &GraphingPage::refreshSettings);
     connect(&ThemeManager::instance(), &ThemeManager::changed, this, &GraphingPage::refresh);
@@ -182,6 +219,10 @@ bool GraphingPage::handleKey(const QKeyEvent* event)
             m_view->zoomOut();
             return true;
 
+        case Qt::Key_S:
+            m_view->savePicture();
+            return true;
+
         default:
             break;
     }
@@ -194,6 +235,7 @@ std::any GraphingPage::state() const
 {
     State state;
     state.section = m_view->section();
+    state.parameters = m_parameters;
     for (const EquationRow* row : m_rows)
     {
         state.equations.append({row->edit()->text(), row->isShown()});
@@ -212,7 +254,68 @@ void GraphingPage::setState(const std::any& state)
         row->setShown(equation.shown);
         row->edit()->setText(equation.text);
     }
+    m_parameters = saved->parameters;
+    updateParameterRows();
+    for (EquationRow* row : std::as_const(m_rows))
+    {
+        row->setRemembered(entryOf(row));
+    }
     m_view->setSection(saved->section);
+}
+
+QList<RecordList::Record> GraphingPage::historyRecords() const
+{
+    QList<RecordList::Record> records;
+    for (const HistoryStore::Equation& equation : HistoryStore::instance().equations())
+    {
+        records.append({valuesText(equation.parameters), equation.text});
+    }
+    return records;
+}
+
+void GraphingPage::removeHistory(const int index)
+{
+    HistoryStore::instance().removeEquation(index);
+}
+
+void GraphingPage::clearHistory()
+{
+    HistoryStore::instance().clearEquations();
+}
+
+void GraphingPage::restoreHistory(const int index)
+{
+    const HistoryStore::Equation equation = HistoryStore::instance().equations().value(index);
+    if (equation.text.isEmpty() == true) return;
+    // Where it already is, or into the empty line at the end. Without one it
+    // replaces the last equation, which the history has as well.
+    const auto there = std::ranges::find_if(m_rows, [&equation](const EquationRow* row)
+    {
+        return row->edit()->text().trimmed() == equation.text;
+    });
+    EquationRow* target = there != m_rows.cend() ? *there : m_rows.constLast();
+    remember(target);
+    target->setShown(true);
+    target->edit()->setText(equation.text);
+    // With its values, except for letters that other equations have too.
+    QStringList taken;
+    for (const EquationRow* row : std::as_const(m_rows))
+    {
+        taken += row == target ? QStringList() : lettersIn(row);
+    }
+    for (auto it = equation.parameters.cbegin(); it != equation.parameters.cend(); ++it)
+    {
+        if (taken.contains(it.key()) == true) continue;
+        m_parameters[it.key()].setValue(it.value());
+        ParameterRow* row = parameterRow(it.key());
+        if (row != nullptr)
+        {
+            row->setParameter(m_parameters.value(it.key()));
+        }
+    }
+    updateParameterRows();
+    target->setRemembered(entryOf(target));
+    target->edit()->setFocus();
 }
 
 EquationRow* GraphingPage::addRow()
@@ -228,11 +331,13 @@ EquationRow* GraphingPage::addRow()
         ++colorIndex;
     }
     EquationRow* row = new EquationRow(colorIndex, m_side);
-    m_rowLayout->insertWidget(m_rowLayout->count() - 1, row);
+    m_rowLayout->addWidget(row);
     m_rows.append(row);
     connect(row->edit(), &QLineEdit::textChanged, this, &GraphingPage::refresh);
+    connect(row->edit(), &QLineEdit::editingFinished, this, [this, row]() { remember(row); });
     connect(row->edit(), &QLineEdit::returnPressed, this, [this, row]()
     {
+        updateParameterRows();
         // On to the next equation.
         const qsizetype next = m_rows.indexOf(row) + 1;
         if (next < m_rows.size())
@@ -251,6 +356,7 @@ EquationRow* GraphingPage::addRow()
 
 void GraphingPage::removeRow(EquationRow* row)
 {
+    remember(row);
     m_rows.removeOne(row);
     m_rowLayout->removeWidget(row);
     row->hide();
@@ -269,21 +375,36 @@ void GraphingPage::refresh()
         addRow();
     }
     QList<GraphView::Curve> curves;
+    m_letters.clear();
+    m_isTyping = false;
     for (EquationRow* row : std::as_const(m_rows))
     {
-        const auto equation = GraphMath::Equation::parse(row->edit()->text(), QLocale());
-        const bool isLast = row == m_rows.constLast() && row->edit()->text().isEmpty() == true;
+        const QString text = row->edit()->text();
+        auto equation = GraphMath::Equation::parse(text, QLocale());
+        const bool isLast = row == m_rows.constLast() && text.isEmpty() == true;
         row->removeButton()->setVisible(isLast == false);
         row->visibilityButton()->setVisible(isLast == false);
         if (equation.has_value() == true)
         {
             row->setError(QString());
-            if (row->isShown() == true)
+            bool hasSliders = true;
+            QMap<QString, double> values;
+            for (const QString& letter : equation->parameters())
             {
-                curves.append({*equation, row->color()});
+                m_letters.append(letter);
+                hasSliders = hasSliders == true && parameterRow(letter) != nullptr;
+                values.insert(letter, m_parameters.value(letter).value);
+                equation->setParameter(letter, values.value(letter));
+            }
+            if (row->isShown() == true && hasSliders == true)
+            {
+                const QString label = values.isEmpty() == true
+                    ? text.trimmed() : QStringLiteral("%1   (%2)").arg(text.trimmed(), valuesText(values));
+                curves.append({*equation, row->color(), label});
             }
             continue;
         }
+        m_isTyping = m_isTyping == true || equation.error().kind != Expression::ParseErrorKind::Empty;
         switch (equation.error().kind)
         {
             case Expression::ParseErrorKind::Syntax:
@@ -300,6 +421,110 @@ void GraphingPage::refresh()
         }
     }
     m_view->setCurves(curves);
+
+    m_letters.removeDuplicates();
+    m_letters.sort(Qt::CaseInsensitive);
+    const bool needsMore = std::ranges::any_of(m_letters, [this](const QString& letter)
+    {
+        return parameterRow(letter) == nullptr;
+    });
+    if (needsMore == true || (m_isTyping == false && m_parameterRows.size() > m_letters.size()))
+    {
+        m_letterTimer->start();
+    }
+    else
+    {
+        m_letterTimer->stop();
+    }
+}
+
+void GraphingPage::updateParameterRows()
+{
+    m_letterTimer->stop();
+    bool isChanged = false;
+    const QList<ParameterRow*> old = m_parameterRows;
+    for (ParameterRow* row : old)
+    {
+        if (m_isTyping == true || m_letters.contains(row->name()) == true) continue;
+        m_parameterRows.removeOne(row);
+        m_parameterLayout->removeWidget(row);
+        row->hide();
+        row->deleteLater();
+        isChanged = true;
+    }
+    for (const QString& letter : std::as_const(m_letters))
+    {
+        if (parameterRow(letter) != nullptr) continue;
+        ParameterRow* row = new ParameterRow(letter, m_parameters[letter], m_side);
+        connect(row, &ParameterRow::changed, this, [this, row]()
+        {
+            m_parameters[row->name()] = row->parameter();
+            refresh();
+        });
+        connect(row, &ParameterRow::finished, m_historyTimer, qOverload<>(&QTimer::start));
+        // In the order of the alphabet.
+        const auto next = std::ranges::find_if(m_parameterRows, [&letter](const ParameterRow* other)
+        {
+            return other->name().compare(letter, Qt::CaseInsensitive) > 0;
+        });
+        const int index = static_cast<int>(next - m_parameterRows.begin());
+        m_parameterRows.insert(index, row);
+        m_parameterLayout->insertWidget(index, row);
+        isChanged = true;
+    }
+    if (isChanged == true)
+    {
+        refresh();
+    }
+}
+
+ParameterRow* GraphingPage::parameterRow(const QString& name) const
+{
+    const auto found = std::ranges::find_if(m_parameterRows, [&name](const ParameterRow* row)
+    {
+        return row->name() == name;
+    });
+    return found == m_parameterRows.cend() ? nullptr : *found;
+}
+
+// static
+QStringList GraphingPage::lettersIn(const EquationRow* row)
+{
+    const auto equation = GraphMath::Equation::parse(row->edit()->text(), QLocale());
+    return equation.has_value() == true ? equation->parameters() : QStringList();
+}
+
+HistoryStore::Equation GraphingPage::entryOf(const EquationRow* row) const
+{
+    HistoryStore::Equation entry;
+    const auto equation = GraphMath::Equation::parse(row->edit()->text(), QLocale());
+    if (equation.has_value() == false)
+    {
+        return entry;
+    }
+    entry.text = row->edit()->text().trimmed();
+    for (const QString& letter : equation->parameters())
+    {
+        entry.parameters.insert(letter, m_parameters.value(letter).value);
+    }
+    return entry;
+}
+
+void GraphingPage::remember(EquationRow* row)
+{
+    const HistoryStore::Equation entry = entryOf(row);
+    if (entry.text.isEmpty() == true || entry == row->remembered()) return;
+    row->setRemembered(entry);
+    HistoryStore::instance().addEquation(entry);
+}
+
+void GraphingPage::rememberAll()
+{
+    m_historyTimer->stop();
+    for (EquationRow* row : std::as_const(m_rows))
+    {
+        remember(row);
+    }
 }
 
 void GraphingPage::cycleAngleUnit()
@@ -343,13 +568,35 @@ void GraphingPage::refreshSettings()
     }
     m_view->setAngleUnit(unit);
     m_view->setNumbersOnTop(AppConfig::instance().graphNumbersOnTop());
+    m_view->setKeyPointsShown(AppConfig::instance().graphKeyPoints());
+}
+
+bool GraphingPage::isWide() const
+{
+    return width() >= WIDE_WIDTH;
+}
+
+int GraphingPage::sideWidth() const
+{
+    return isWide() == true ? qBound(SIDE_MIN_WIDTH, width() / SIDE_SHARE, SIDE_MAX_WIDTH)
+                            : width() - 2 * PAGE_MARGIN;
+}
+
+int GraphingPage::sheetLeft() const
+{
+    return isWide() == true ? width() - sideWidth() - PAGE_MARGIN - PAGE_SPACING / 2 : 0;
 }
 
 void GraphingPage::resizeEvent(QResizeEvent* event)
 {
-    const bool wide = width() >= WIDE_WIDTH;
-    m_layout->setDirection(wide == true ? QBoxLayout::LeftToRight : QBoxLayout::TopToBottom);
-    m_side->setFixedWidth(wide == true ? qBound(SIDE_MIN_WIDTH, width() / SIDE_SHARE, SIDE_MAX_WIDTH)
-                                       : width() - 2 * PAGE_MARGIN);
+    m_layout->setDirection(isWide() == true ? QBoxLayout::LeftToRight : QBoxLayout::TopToBottom);
+    m_side->setFixedWidth(sideWidth());
     CalcPage::resizeEvent(event);
+}
+
+void GraphingPage::hideEvent(QHideEvent* event)
+{
+    // Another mode, or the end of the app: also what is still being typed.
+    rememberAll();
+    CalcPage::hideEvent(event);
 }

@@ -11,6 +11,10 @@ namespace
 {
 constexpr int MAX_DEPTH = 200;
 constexpr int GROUP_SIZE = 3;
+// More letters without a meaning than these are a name with a typo, not
+// parameters written side by side. Fewer still when "(" follows: "lg(x)".
+constexpr int MAX_LETTERS_TOGETHER = 2;
+constexpr int MAX_LETTERS_BEFORE_PARENTHESIS = 1;
 constexpr qint64 PERCENT = 100;
 constexpr double PERCENT_FAST = 100.0;
 constexpr double HALF_CIRCLE_DEGREES = 180.0;
@@ -188,14 +192,14 @@ int functionIndex(const QString& name)
     return -1;
 }
 
-enum class TokenKind { Number, Function, Constant, Variable, Symbol, End };
+enum class TokenKind { Number, Function, Constant, Parameter, Variable, Symbol, End };
 
 struct Token
 {
     TokenKind kind = TokenKind::End;
     QString text;  // the symbol, always one of + - * / ^ % ! ( ) , r (square root) m (mod)
     Number number; // for Number and Constant
-    int index = 0; // for Function and Variable
+    int index = 0; // for Function, Parameter and Variable
 };
 
 constexpr QChar ROOT_SYMBOL = QLatin1Char('r');
@@ -211,8 +215,9 @@ public:
     using Code = Expression::Code;
     using Step = Expression::Step;
 
-    ExpressionParser(const QString& text, const QStringList& variables, const QLocale& locale)
-        : m_text(text), m_variables(variables), m_locale(locale)
+    ExpressionParser(const QString& text, const QStringList& variables, const QLocale& locale,
+                     const Expression::Letters letters)
+        : m_text(text), m_variables(variables), m_locale(locale), m_letters(letters)
     {
     }
 
@@ -441,7 +446,56 @@ private:
             }
             --length;
         }
-        return fail(Kind::UnknownName, run);
+        if (m_letters == Expression::Letters::Unknown || isParameter(run.at(0)) == false
+            || looksLikeAName(i, end) == true)
+        {
+            return fail(Kind::UnknownName, run);
+        }
+        const QString name = run.first(1);
+        if (m_result.m_parameters.contains(name) == false)
+        {
+            m_result.m_parameters.append(name);
+        }
+        Token token;
+        token.kind = TokenKind::Parameter;
+        token.index = static_cast<int>(m_result.m_parameters.indexOf(name));
+        m_tokens.push_back(token);
+        ++i;
+        return true;
+    }
+
+    [[nodiscard]] bool isParameter(const QChar letter) const
+    {
+        const QChar lower = letter.toLower();
+        // An "X" where there is an "x" is a typo.
+        return lower >= QLatin1Char('a') && lower <= QLatin1Char('z')
+            && m_variables.contains(QString(lower)) == false;
+    }
+
+    // Whether the letters around `at`, which mean nothing one by one, are a
+    // misspelled name. `end` is where the run of letters ends.
+    [[nodiscard]] bool looksLikeAName(const qsizetype at, const qsizetype end) const
+    {
+        qsizetype first = at;
+        while (first > 0 && m_text.at(first - 1).isLetter() == true)
+        {
+            --first;
+        }
+        int letters = 0;
+        qsizetype i = first;
+        while (i < end)
+        {
+            Token token;
+            qsizetype length = end - i;
+            while (length > 0 && lookUp(m_text.sliced(i, length), token) == false)
+            {
+                --length;
+            }
+            letters += length == 0 && m_text.at(i).isLetter() == true ? 1 : 0;
+            i += qMax<qsizetype>(length, 1);
+        }
+        const bool opens = end < m_text.size() && m_text.at(end) == QLatin1Char('(');
+        return letters > (opens == true ? MAX_LETTERS_BEFORE_PARENTHESIS : MAX_LETTERS_TOGETHER);
     }
 
     bool lookUp(const QString& name, Token& token) const
@@ -655,6 +709,13 @@ private:
                 return true;
             }
 
+            case TokenKind::Parameter:
+                ++m_at;
+                emitConstant(Number(1));
+                m_result.m_steps.back().code = Code::Parameter;
+                m_result.m_steps.back().index = token.index;
+                return true;
+
             case TokenKind::Function:
                 ++m_at;
                 return parseCall(token.index);
@@ -721,6 +782,7 @@ private:
     QString m_text;
     QStringList m_variables;
     QLocale m_locale;
+    Expression::Letters m_letters;
     std::vector<Token> m_tokens;
     size_t m_at = 0;
     int m_depth = 0;
@@ -730,9 +792,9 @@ private:
 
 // static
 std::expected<Expression, Expression::ParseError> Expression::parse(const QString& text, const QStringList& variables,
-                                                                    const QLocale& locale)
+                                                                    const QLocale& locale, const Letters letters)
 {
-    return ExpressionParser(text, variables, locale).run();
+    return ExpressionParser(text, variables, locale, letters).run();
 }
 
 // static
@@ -755,12 +817,24 @@ bool Expression::usesVariable(const int index) const
     });
 }
 
+void Expression::setParameter(const QString& name, const double value)
+{
+    const qsizetype index = m_parameters.indexOf(name);
+    const std::optional<Number> exact = Number::fromString(QString::number(value, 'g', QLocale::FloatingPointShortest));
+    for (Step& step : m_steps)
+    {
+        if (step.code != Code::Parameter || step.index != index) continue;
+        step.fastConstant = value;
+        step.constant = exact.value_or(Number(0));
+    }
+}
+
 MathResult Expression::evaluate(const AngleUnit unit, const std::span<const Number> variables) const
 {
     std::vector<Number> stack;
     for (const Step& step : m_steps)
     {
-        if (step.code == Code::Constant)
+        if (step.code == Code::Constant || step.code == Code::Parameter)
         {
             stack.push_back(step.constant);
             continue;
@@ -868,6 +942,7 @@ double Expression::evaluateFast(const AngleUnit unit, const std::span<const doub
         switch (step.code)
         {
             case Code::Constant:
+            case Code::Parameter:
                 stack.push_back(step.fastConstant);
                 continue;
 

@@ -42,10 +42,12 @@ cd cmake-build-debug && ctest --output-on-failure
 | `appMode.h`, `modeInfo.h` | The modes, their order in the menu, their names and icons |
 | `appConfig.h/cpp` | Preferences → `~/.config/QtCalc/app.json` |
 | `localization.h/cpp` | The app's languages, picking the system's one at the first start, and changing it while the app runs |
-| `historyStore.h/cpp` | History → `$XDG_DATA_HOME/QtCalc/history.json` |
+| `historyStore.h/cpp` | History, of the calculations and of the graphed equations → `$XDG_DATA_HOME/QtCalc/history.json` |
 | `math/number.h`, `math/numberFormat.h` | The number type, and how numbers are shown and read |
 | `math/expression.h` | Parser and evaluator for typed calculations (Expression, Graphing) |
-| `math/graphMath.h`, `math/contour.h` | What a graph is made of: `graphMath` samples functions of x, `contour` follows every other equation through a grid |
+| `math/graphMath.h`, `math/contour.h` | What a graph is made of: `graphMath` reads equations and inequalities and samples functions of x, `contour` follows every other equation through a grid |
+| `math/region.h`, `math/keyPoints.h` | The area of an inequality, and a graph's zeros, intersections, highest and lowest points |
+| `math/graphParameter.h`, `widgets/parameterRow.h` | A letter in an equation, as the a in `y = ax^2`, and its slider |
 | `engine/infixEngine.h` | Operators with precedence, parentheses, repeated `=` and undo; shared by the calculator and programmer engines |
 | `pages/calcPage.h` | What the window needs to know about a page (keys, history, memory, undo, and its `state()`) |
 | `keyboardInput.h` | What a pressed key means, whatever the keyboard layout. Pages compare `KeyboardInput::key(event)` and never `event->key()` for what types a character |
@@ -82,7 +84,7 @@ cd cmake-build-debug && ctest --output-on-failure
   - Size UI to the translated text, never to the English width.
   - **Right to left** (Arabic, Hebrew, Persian, Urdu): layouts mirror by themselves; what is placed or painted by hand goes through `QStyle::visualRect()` and `QStyle::visualAlignment()`. Numbers and formulas read from left to right in every language, so keypads, displays, graphs and calculations set `Qt::LeftToRight`. A `QPainter` takes the app's direction and not the widget's: call `painter.setLayoutDirection(layoutDirection())`. `Localization::leftToRight()` wraps a formula or a unit that stands inside a text.
 - **Keyboard shortcuts** are those of the Windows calculator (the `KeyboardShortcutManager` entries in its `Resources.resw`), except that `Ctrl+Y` is redo. Those of the window are handled in `MainWindow::handleWindowKey()`, before a text field can take them for text. The README lists them all.
-- **Wide windows** follow the Windows calculator: from `WIDE_WIDTH` the history and memory stay open beside the keys, the converter puts its keypad beside the values, and the keys' labels grow with the keys. Pages without keys (date, statistics, settings) stop growing at their `MAX_WIDTH` and stay in the middle.
+- **Wide windows** follow the Windows calculator: from `WIDE_WIDTH` the history and memory stay open beside the keys (except in Graphing, which needs the width: `CalcPage::docksPanel()`), the converter puts its keypad beside the values, and the keys' labels grow with the keys. Pages without keys (date, statistics, settings) stop growing at their `MAX_WIDTH` and stay in the middle.
 - **Language**: American English only: variable names, comments, and default/fallback text strings (e.g. `color` not `colour`, `canceled` not `cancelled`, `initialize` not `initialise`)
 - **No em dashes**: never write the em dash (U+2014, including the `\u2014` escape) in UI strings, code comments, or documentation. Use a comma, colon, semicolon, parentheses, or a separate sentence instead; in code comments a spaced hyphen (` - `) is also fine, matching the existing code. The one exception is a lone dash shown as an empty-value placeholder.
 

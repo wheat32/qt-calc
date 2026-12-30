@@ -21,73 +21,73 @@
 <context>
     <name>CalcPage</name>
     <message>
-        <location filename="../pages/calcPage.cpp" line="60"/>
+        <location filename="../pages/calcPage.cpp" line="81"/>
         <source>Cannot divide by zero</source>
         <translation>صفر سے تقسیم ممکن نہیں</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="63"/>
+        <location filename="../pages/calcPage.cpp" line="84"/>
         <source>Result is undefined</source>
         <translation>نتیجہ غیر متعین ہے</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="66"/>
+        <location filename="../pages/calcPage.cpp" line="87"/>
         <source>Invalid input</source>
         <translation>غلط اندراج</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="70"/>
+        <location filename="../pages/calcPage.cpp" line="91"/>
         <source>Overflow</source>
         <extracomment>Shown in place of a result that is too large.</extracomment>
         <translation>حد سے تجاوز</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="81"/>
+        <location filename="../pages/calcPage.cpp" line="102"/>
         <source>Copy</source>
         <translation>کاپی کریں</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="87"/>
+        <location filename="../pages/calcPage.cpp" line="108"/>
         <source>Paste</source>
         <translation>پیسٹ کریں</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="96"/>
+        <location filename="../pages/calcPage.cpp" line="117"/>
         <source>Undo</source>
         <translation>کالعدم کریں</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="99"/>
+        <location filename="../pages/calcPage.cpp" line="120"/>
         <source>Redo</source>
         <translation>دوبارہ کریں</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="122"/>
+        <location filename="../pages/calcPage.cpp" line="143"/>
         <source>Clear all memory</source>
         <translation>تمام میموری صاف کریں</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="124"/>
+        <location filename="../pages/calcPage.cpp" line="145"/>
         <source>Memory recall</source>
         <translation>میموری سے واپس لائیں</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="126"/>
+        <location filename="../pages/calcPage.cpp" line="147"/>
         <source>Memory add</source>
         <translation>میموری میں جمع کریں</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="127"/>
+        <location filename="../pages/calcPage.cpp" line="148"/>
         <source>Memory subtract</source>
         <translation>میموری سے منہا کریں</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="128"/>
+        <location filename="../pages/calcPage.cpp" line="149"/>
         <source>Memory store</source>
         <translation>میموری میں محفوظ کریں</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="129"/>
+        <location filename="../pages/calcPage.cpp" line="150"/>
         <source>Show memory</source>
         <translation>میموری دکھائیں</translation>
     </message>
@@ -1039,22 +1039,80 @@
 <context>
     <name>GraphView</name>
     <message>
-        <location filename="../widgets/graphView.cpp" line="72"/>
+        <location filename="../widgets/graphView.cpp" line="106"/>
         <source>Zoom in</source>
         <translation>زوم ان کریں</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="73"/>
+        <location filename="../widgets/graphView.cpp" line="107"/>
         <source>Zoom out</source>
         <translation>زوم آؤٹ کریں</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="74"/>
+        <location filename="../widgets/graphView.cpp" line="108"/>
         <source>Reset view</source>
         <translation>منظر ری سیٹ کریں</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="65"/>
+        <location filename="../widgets/graphView.cpp" line="113"/>
+        <source>View range</source>
+        <extracomment>The button for typing which part of the graph is shown: from which x to which x, and the same for y.</extracomment>
+        <translation>منظر کی حد</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="121"/>
+        <source>Picture</source>
+        <extracomment>The button for copying or saving a picture of the graph.</extracomment>
+        <translation>تصویر</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="566"/>
+        <source>Picture copied</source>
+        <translation>تصویر کاپی ہو گئی</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="572"/>
+        <source>Save picture</source>
+        <translation>تصویر محفوظ کریں</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="584"/>
+        <source>The picture could not be saved.</source>
+        <translation>تصویر محفوظ نہیں ہو سکی۔</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="755"/>
+        <source>Intersection</source>
+        <extracomment>A point where two curves of a graph meet.</extracomment>
+        <translation>نقطۂ تقاطع</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="759"/>
+        <source>Maximum</source>
+        <extracomment>The highest point of a curve.</extracomment>
+        <translation>زیادہ سے زیادہ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="763"/>
+        <source>Minimum</source>
+        <extracomment>The lowest point of a curve.</extracomment>
+        <translation>کم از کم</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="767"/>
+        <source>Zero</source>
+        <extracomment>A point where a curve crosses the x axis (a zero of the function, also called a root).</extracomment>
+        <translation>صفر</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="771"/>
+        <source>Y-intercept</source>
+        <extracomment>The point where a curve crosses the y axis.</extracomment>
+        <translation>Y محور سے تقاطع</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="99"/>
+        <location filename="../widgets/graphView.cpp" line="576"/>
         <source>Graph</source>
         <translation>گراف</translation>
     </message>
@@ -1062,52 +1120,52 @@
 <context>
     <name>GraphingPage</name>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="56"/>
+        <location filename="../pages/graphingPage.cpp" line="74"/>
         <source>Remove equation</source>
         <translation>مساوات ہٹائیں</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="75"/>
+        <location filename="../pages/graphingPage.cpp" line="93"/>
         <source>Enter an equation</source>
         <translation>مساوات درج کریں</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="90"/>
+        <location filename="../pages/graphingPage.cpp" line="112"/>
         <source>Hide equation</source>
         <translation>مساوات چھپائیں</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="91"/>
+        <location filename="../pages/graphingPage.cpp" line="113"/>
         <source>Show equation</source>
         <translation>مساوات دکھائیں</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="141"/>
-        <source>Such as y = x^2 or x^2 + y^2 = 9</source>
-        <translation>جیسے y = x^2 یا x^2 + y^2 = 9</translation>
+        <location filename="../pages/graphingPage.cpp" line="165"/>
+        <source>Such as y = a*x^2 or x^2 + y^2 &lt; 9</source>
+        <translation>جیسے y = a*x^2 یا x^2 + y^2 &lt; 9</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="290"/>
+        <location filename="../pages/graphingPage.cpp" line="411"/>
         <source>This is not an equation</source>
         <translation>یہ مساوات نہیں ہے</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="294"/>
+        <location filename="../pages/graphingPage.cpp" line="415"/>
         <source>Unknown name: %1</source>
         <translation>نامعلوم نام: %1</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="331"/>
+        <location filename="../pages/graphingPage.cpp" line="556"/>
         <source>Angles in radians</source>
         <translation>زاویے ریڈین میں</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="336"/>
+        <location filename="../pages/graphingPage.cpp" line="561"/>
         <source>Angles in degrees</source>
         <translation>زاویے ڈگری میں</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="341"/>
+        <location filename="../pages/graphingPage.cpp" line="566"/>
         <source>Angles in gradians</source>
         <translation>زاویے گریڈین میں</translation>
     </message>
@@ -1523,27 +1581,27 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainWindow.cpp" line="151"/>
+        <location filename="../mainWindow.cpp" line="150"/>
         <source>Open menu</source>
         <translation>مینو کھولیں</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="152"/>
+        <location filename="../mainWindow.cpp" line="151"/>
         <source>Keep on top</source>
         <translation>سب سے اوپر رکھیں</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="153"/>
+        <location filename="../mainWindow.cpp" line="152"/>
         <source>Undo</source>
         <translation>کالعدم کریں</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="154"/>
+        <location filename="../mainWindow.cpp" line="153"/>
         <source>Redo</source>
         <translation>دوبارہ کریں</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="155"/>
+        <location filename="../mainWindow.cpp" line="154"/>
         <source>History</source>
         <translation>سرگزشت</translation>
     </message>
@@ -1676,6 +1734,44 @@
         <location filename="../widgets/navigationPane.cpp" line="150"/>
         <source>Converter</source>
         <translation>کنورٹر</translation>
+    </message>
+</context>
+<context>
+    <name>ParameterRow</name>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="72"/>
+        <source>Range of %1</source>
+        <extracomment>%1 is a letter in an equation. The button shows from where to where its slider goes.</extracomment>
+        <translation>%1 کی حد</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="142"/>
+        <source>Minimum</source>
+        <translation>کم از کم</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="144"/>
+        <source>Step</source>
+        <extracomment>By how much a slider changes its value: 0.1 for 1, 1.1, 1.2 and so on.</extracomment>
+        <translation>قدم</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="145"/>
+        <source>Maximum</source>
+        <translation>زیادہ سے زیادہ</translation>
+    </message>
+</context>
+<context>
+    <name>PicturePanel</name>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="114"/>
+        <source>Copy picture</source>
+        <translation>تصویر کاپی کریں</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="115"/>
+        <source>Save picture</source>
+        <translation>تصویر محفوظ کریں</translation>
     </message>
 </context>
 <context>
@@ -2010,54 +2106,65 @@
     </message>
     <message>
         <location filename="../pages/settingsPage.cpp" line="149"/>
+        <source>Key points</source>
+        <extracomment>The points of a graph that are worth knowing: zeros, intersections, highest and lowest points.</extracomment>
+        <translation>اہم نقاط</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <source>Marks where curves cross the axes or each other, and their highest and lowest points.</source>
+        <translation>نشان لگاتا ہے کہ منحنی خطوط محوروں کو یا ایک دوسرے کو کہاں کاٹتے ہیں، اور ان کے بلند ترین اور پست ترین نقاط۔</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="154"/>
         <source>Axis numbers on top</source>
         <extracomment>The numbers along the axes of a graph, and whether its lines cover them.</extracomment>
         <translation>محوروں کے اعداد سامنے</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <location filename="../pages/settingsPage.cpp" line="155"/>
         <source>Shows the numbers of the axes in front of the graph&apos;s lines.</source>
         <translation>محوروں کے اعداد کو گراف کی لکیروں کے سامنے دکھاتا ہے۔</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="153"/>
+        <location filename="../pages/settingsPage.cpp" line="158"/>
         <source>Updates</source>
         <translation>اپ ڈیٹس</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="155"/>
+        <location filename="../pages/settingsPage.cpp" line="160"/>
         <source>Check for updates at startup</source>
         <translation>شروع ہوتے وقت اپ ڈیٹس چیک کریں</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="231"/>
+        <location filename="../pages/settingsPage.cpp" line="236"/>
         <source>About</source>
         <translation>تعارف</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <location filename="../pages/settingsPage.cpp" line="244"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>نیٹو</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="242"/>
+        <location filename="../pages/settingsPage.cpp" line="247"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>ورژن %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="256"/>
+        <location filename="../pages/settingsPage.cpp" line="261"/>
         <source>Source code</source>
         <translation>سورس کوڈ</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="257"/>
+        <location filename="../pages/settingsPage.cpp" line="262"/>
         <source>Report a problem</source>
         <translation>مسئلے کی اطلاع دیں</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="259"/>
+        <location filename="../pages/settingsPage.cpp" line="264"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>%1، %2، %3 اور %4 کی مدد سے بنایا گیا۔</translation>
     </message>
@@ -2105,12 +2212,12 @@
         <translation>میموری کے آئٹم سے منہا کریں</translation>
     </message>
     <message>
-        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <location filename="../widgets/sidePanel.cpp" line="138"/>
         <source>Clear all history</source>
         <translation>تمام سرگزشت صاف کریں</translation>
     </message>
     <message>
-        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <location filename="../widgets/sidePanel.cpp" line="138"/>
         <source>Clear all memory</source>
         <translation>تمام میموری صاف کریں</translation>
     </message>
@@ -2932,6 +3039,19 @@
         <location filename="../update/updater.cpp" line="192"/>
         <source>The new version could not be put in place.</source>
         <translation>نیا ورژن اپنی جگہ پر نہیں رکھا جا سکا۔</translation>
+    </message>
+</context>
+<context>
+    <name>ViewRangePanel</name>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="31"/>
+        <source>Minimum</source>
+        <translation>کم از کم</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="31"/>
+        <source>Maximum</source>
+        <translation>زیادہ سے زیادہ</translation>
     </message>
 </context>
 <context>

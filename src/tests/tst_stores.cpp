@@ -76,6 +76,37 @@ private slots:
         history.clear();
     }
 
+    void history_equations_areKeptBesideTheCalculations()
+    {
+        HistoryStore& history = HistoryStore::instance();
+        history.clear();
+        history.clearEquations();
+        history.add(QStringLiteral("5 + 3 ="), Number(8));
+        const HistoryStore::Equation line{QStringLiteral("y = ax + b"),
+                                          {{QStringLiteral("a"), 0.1}, {QStringLiteral("b"), -2.0}}};
+        const HistoryStore::Equation circle{QStringLiteral("x^2 + y^2 < 9"), {}};
+        history.addEquation(line);
+        history.addEquation(circle);
+        history.load();
+        QCOMPARE(history.entries().size(), 1);
+        QCOMPARE(history.equations(), QList({circle, line}));
+
+        // The same equation again moves to the front, with its new values.
+        HistoryStore::Equation steeper = line;
+        steeper.parameters[QStringLiteral("a")] = 3.0;
+        history.addEquation(steeper);
+        history.load();
+        QCOMPARE(history.equations(), QList({steeper, circle}));
+
+        history.removeEquation(0);
+        QCOMPARE(history.equations(), QList({circle}));
+        history.clear();
+        QCOMPARE(history.equations().size(), 1);
+        history.clearEquations();
+        history.load();
+        QVERIFY(history.equations().isEmpty());
+    }
+
     void history_isLimited()
     {
         HistoryStore& history = HistoryStore::instance();
@@ -96,6 +127,7 @@ private slots:
         QCOMPARE(config.angleUnit(), AngleUnit::Degrees);
         QCOMPARE(config.graphAngleUnit(), AngleUnit::Radians);
         QVERIFY(config.graphNumbersOnTop() == false);
+        QVERIFY(config.graphKeyPoints());
         QCOMPARE(config.decimals(), AppConfig::DECIMALS_AUTO);
         QVERIFY(config.keepHistory());
         QVERIFY(config.checkForUpdates());
@@ -111,6 +143,7 @@ private slots:
         config.setLanguage(QStringLiteral("pt_BR"));
         config.setAngleUnit(AngleUnit::Gradians);
         config.setGraphNumbersOnTop(true);
+        config.setGraphKeyPoints(false);
         config.setDecimals(2);
         config.setResultInTitle(true);
         config.setShowPinButton(false);
@@ -122,6 +155,7 @@ private slots:
         QCOMPARE(config.language(), QStringLiteral("pt_BR"));
         QCOMPARE(config.angleUnit(), AngleUnit::Gradians);
         QVERIFY(config.graphNumbersOnTop());
+        QVERIFY(config.graphKeyPoints() == false);
         QCOMPARE(config.decimals(), 2);
         QVERIFY(config.resultInTitle());
         QVERIFY(config.showPinButton() == false);

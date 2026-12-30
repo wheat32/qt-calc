@@ -21,73 +21,73 @@
 <context>
     <name>CalcPage</name>
     <message>
-        <location filename="../pages/calcPage.cpp" line="60"/>
+        <location filename="../pages/calcPage.cpp" line="81"/>
         <source>Cannot divide by zero</source>
         <translation>በዜሮ ማካፈል አይቻልም</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="63"/>
+        <location filename="../pages/calcPage.cpp" line="84"/>
         <source>Result is undefined</source>
         <translation>ውጤቱ አልተበየነም</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="66"/>
+        <location filename="../pages/calcPage.cpp" line="87"/>
         <source>Invalid input</source>
         <translation>ልክ ያልሆነ ግቤት</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="70"/>
+        <location filename="../pages/calcPage.cpp" line="91"/>
         <source>Overflow</source>
         <extracomment>Shown in place of a result that is too large.</extracomment>
         <translation>ከመጠን በላይ</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="81"/>
+        <location filename="../pages/calcPage.cpp" line="102"/>
         <source>Copy</source>
         <translation>ቅዳ</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="87"/>
+        <location filename="../pages/calcPage.cpp" line="108"/>
         <source>Paste</source>
         <translation>ለጥፍ</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="96"/>
+        <location filename="../pages/calcPage.cpp" line="117"/>
         <source>Undo</source>
         <translation>ቀልብስ</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="99"/>
+        <location filename="../pages/calcPage.cpp" line="120"/>
         <source>Redo</source>
         <translation>ድገም</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="122"/>
+        <location filename="../pages/calcPage.cpp" line="143"/>
         <source>Clear all memory</source>
         <translation>ሁሉንም ማህደረ ትውስታ አጽዳ</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="124"/>
+        <location filename="../pages/calcPage.cpp" line="145"/>
         <source>Memory recall</source>
         <translation>ከማህደረ ትውስታ አምጣ</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="126"/>
+        <location filename="../pages/calcPage.cpp" line="147"/>
         <source>Memory add</source>
         <translation>ወደ ማህደረ ትውስታ ደምር</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="127"/>
+        <location filename="../pages/calcPage.cpp" line="148"/>
         <source>Memory subtract</source>
         <translation>ከማህደረ ትውስታ ቀንስ</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="128"/>
+        <location filename="../pages/calcPage.cpp" line="149"/>
         <source>Memory store</source>
         <translation>በማህደረ ትውስታ አስቀምጥ</translation>
     </message>
     <message>
-        <location filename="../pages/calcPage.cpp" line="129"/>
+        <location filename="../pages/calcPage.cpp" line="150"/>
         <source>Show memory</source>
         <translation>ማህደረ ትውስታን አሳይ</translation>
     </message>
@@ -1039,22 +1039,80 @@
 <context>
     <name>GraphView</name>
     <message>
-        <location filename="../widgets/graphView.cpp" line="72"/>
+        <location filename="../widgets/graphView.cpp" line="106"/>
         <source>Zoom in</source>
         <translation>አጉላ</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="73"/>
+        <location filename="../widgets/graphView.cpp" line="107"/>
         <source>Zoom out</source>
         <translation>አሳንስ</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="74"/>
+        <location filename="../widgets/graphView.cpp" line="108"/>
         <source>Reset view</source>
         <translation>እይታን ዳግም አስጀምር</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="65"/>
+        <location filename="../widgets/graphView.cpp" line="113"/>
+        <source>View range</source>
+        <extracomment>The button for typing which part of the graph is shown: from which x to which x, and the same for y.</extracomment>
+        <translation>የእይታ ክልል</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="121"/>
+        <source>Picture</source>
+        <extracomment>The button for copying or saving a picture of the graph.</extracomment>
+        <translation>ምስል</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="566"/>
+        <source>Picture copied</source>
+        <translation>ምስሉ ተቀድቷል</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="572"/>
+        <source>Save picture</source>
+        <translation>ምስል አስቀምጥ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="584"/>
+        <source>The picture could not be saved.</source>
+        <translation>ምስሉን ማስቀመጥ አልተቻለም።</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="755"/>
+        <source>Intersection</source>
+        <extracomment>A point where two curves of a graph meet.</extracomment>
+        <translation>መገናኛ ነጥብ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="759"/>
+        <source>Maximum</source>
+        <extracomment>The highest point of a curve.</extracomment>
+        <translation>ከፍተኛ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="763"/>
+        <source>Minimum</source>
+        <extracomment>The lowest point of a curve.</extracomment>
+        <translation>ዝቅተኛ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="767"/>
+        <source>Zero</source>
+        <extracomment>A point where a curve crosses the x axis (a zero of the function, also called a root).</extracomment>
+        <translation>ዜሮ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="771"/>
+        <source>Y-intercept</source>
+        <extracomment>The point where a curve crosses the y axis.</extracomment>
+        <translation>የY መቋረጫ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="99"/>
+        <location filename="../widgets/graphView.cpp" line="576"/>
         <source>Graph</source>
         <translation>ግራፍ</translation>
     </message>
@@ -1062,52 +1120,52 @@
 <context>
     <name>GraphingPage</name>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="56"/>
+        <location filename="../pages/graphingPage.cpp" line="74"/>
         <source>Remove equation</source>
         <translation>እኩልታን አስወግድ</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="75"/>
+        <location filename="../pages/graphingPage.cpp" line="93"/>
         <source>Enter an equation</source>
         <translation>እኩልታ ያስገቡ</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="90"/>
+        <location filename="../pages/graphingPage.cpp" line="112"/>
         <source>Hide equation</source>
         <translation>እኩልታን ደብቅ</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="91"/>
+        <location filename="../pages/graphingPage.cpp" line="113"/>
         <source>Show equation</source>
         <translation>እኩልታን አሳይ</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="141"/>
-        <source>Such as y = x^2 or x^2 + y^2 = 9</source>
-        <translation>ለምሳሌ y = x^2 ወይም x^2 + y^2 = 9</translation>
+        <location filename="../pages/graphingPage.cpp" line="165"/>
+        <source>Such as y = a*x^2 or x^2 + y^2 &lt; 9</source>
+        <translation>ለምሳሌ y = a*x^2 ወይም x^2 + y^2 &lt; 9</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="290"/>
+        <location filename="../pages/graphingPage.cpp" line="411"/>
         <source>This is not an equation</source>
         <translation>ይህ እኩልታ አይደለም</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="294"/>
+        <location filename="../pages/graphingPage.cpp" line="415"/>
         <source>Unknown name: %1</source>
         <translation>ያልታወቀ ስም፦ %1</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="331"/>
+        <location filename="../pages/graphingPage.cpp" line="556"/>
         <source>Angles in radians</source>
         <translation>ማዕዘኖች በራዲያን</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="336"/>
+        <location filename="../pages/graphingPage.cpp" line="561"/>
         <source>Angles in degrees</source>
         <translation>ማዕዘኖች በዲግሪ</translation>
     </message>
     <message>
-        <location filename="../pages/graphingPage.cpp" line="341"/>
+        <location filename="../pages/graphingPage.cpp" line="566"/>
         <source>Angles in gradians</source>
         <translation>ማዕዘኖች በግራዲያን</translation>
     </message>
@@ -1523,27 +1581,27 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainWindow.cpp" line="151"/>
+        <location filename="../mainWindow.cpp" line="150"/>
         <source>Open menu</source>
         <translation>ምናሌን ክፈት</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="152"/>
+        <location filename="../mainWindow.cpp" line="151"/>
         <source>Keep on top</source>
         <translation>ከላይ አቆይ</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="153"/>
+        <location filename="../mainWindow.cpp" line="152"/>
         <source>Undo</source>
         <translation>ቀልብስ</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="154"/>
+        <location filename="../mainWindow.cpp" line="153"/>
         <source>Redo</source>
         <translation>ድገም</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="155"/>
+        <location filename="../mainWindow.cpp" line="154"/>
         <source>History</source>
         <translation>ታሪክ</translation>
     </message>
@@ -1676,6 +1734,44 @@
         <location filename="../widgets/navigationPane.cpp" line="150"/>
         <source>Converter</source>
         <translation>መለወጫ</translation>
+    </message>
+</context>
+<context>
+    <name>ParameterRow</name>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="72"/>
+        <source>Range of %1</source>
+        <extracomment>%1 is a letter in an equation. The button shows from where to where its slider goes.</extracomment>
+        <translation>የ%1 ክልል</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="142"/>
+        <source>Minimum</source>
+        <translation>ዝቅተኛ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="144"/>
+        <source>Step</source>
+        <extracomment>By how much a slider changes its value: 0.1 for 1, 1.1, 1.2 and so on.</extracomment>
+        <translation>እርምጃ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/parameterRow.cpp" line="145"/>
+        <source>Maximum</source>
+        <translation>ከፍተኛ</translation>
+    </message>
+</context>
+<context>
+    <name>PicturePanel</name>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="114"/>
+        <source>Copy picture</source>
+        <translation>ምስል ቅዳ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="115"/>
+        <source>Save picture</source>
+        <translation>ምስል አስቀምጥ</translation>
     </message>
 </context>
 <context>
@@ -2010,54 +2106,65 @@
     </message>
     <message>
         <location filename="../pages/settingsPage.cpp" line="149"/>
+        <source>Key points</source>
+        <extracomment>The points of a graph that are worth knowing: zeros, intersections, highest and lowest points.</extracomment>
+        <translation>ቁልፍ ነጥቦች</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <source>Marks where curves cross the axes or each other, and their highest and lowest points.</source>
+        <translation>ኩርባዎች ዘንጎቹን ወይም እርስ በርስ የሚያቋርጡበትን፣ እንዲሁም ከፍተኛና ዝቅተኛ ነጥቦቻቸውን ያመለክታል።</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="154"/>
         <source>Axis numbers on top</source>
         <extracomment>The numbers along the axes of a graph, and whether its lines cover them.</extracomment>
         <translation>የዘንግ ቁጥሮች ከላይ</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <location filename="../pages/settingsPage.cpp" line="155"/>
         <source>Shows the numbers of the axes in front of the graph&apos;s lines.</source>
         <translation>የዘንጎቹን ቁጥሮች ከግራፉ መስመሮች ፊት ያሳያል።</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="153"/>
+        <location filename="../pages/settingsPage.cpp" line="158"/>
         <source>Updates</source>
         <translation>ዝማኔዎች</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="155"/>
+        <location filename="../pages/settingsPage.cpp" line="160"/>
         <source>Check for updates at startup</source>
         <translation>ሲጀምር ዝማኔዎችን ፈልግ</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="231"/>
+        <location filename="../pages/settingsPage.cpp" line="236"/>
         <source>About</source>
         <translation>ስለ</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <location filename="../pages/settingsPage.cpp" line="244"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>ለዚህ ስርዓት የተሠራ</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="242"/>
+        <location filename="../pages/settingsPage.cpp" line="247"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>ስሪት %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="256"/>
+        <location filename="../pages/settingsPage.cpp" line="261"/>
         <source>Source code</source>
         <translation>የምንጭ ኮድ</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="257"/>
+        <location filename="../pages/settingsPage.cpp" line="262"/>
         <source>Report a problem</source>
         <translation>ችግር ሪፖርት አድርግ</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="259"/>
+        <location filename="../pages/settingsPage.cpp" line="264"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>በ%1፣ %2፣ %3 እና %4 የተሠራ።</translation>
     </message>
@@ -2105,12 +2212,12 @@
         <translation>ከማህደረ ትውስታ ንጥል ቀንስ</translation>
     </message>
     <message>
-        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <location filename="../widgets/sidePanel.cpp" line="138"/>
         <source>Clear all history</source>
         <translation>ሁሉንም ታሪክ አጽዳ</translation>
     </message>
     <message>
-        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <location filename="../widgets/sidePanel.cpp" line="138"/>
         <source>Clear all memory</source>
         <translation>ሁሉንም ማህደረ ትውስታ አጽዳ</translation>
     </message>
@@ -2932,6 +3039,19 @@
         <location filename="../update/updater.cpp" line="192"/>
         <source>The new version could not be put in place.</source>
         <translation>አዲሱን ስሪት በቦታው ማስቀመጥ አልተቻለም።</translation>
+    </message>
+</context>
+<context>
+    <name>ViewRangePanel</name>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="31"/>
+        <source>Minimum</source>
+        <translation>ዝቅተኛ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphPanels.cpp" line="31"/>
+        <source>Maximum</source>
+        <translation>ከፍተኛ</translation>
     </message>
 </context>
 <context>

@@ -35,6 +35,11 @@ QLineEdit:disabled, QComboBox:disabled, QSpinBox:disabled
     color: @textDisabled;
 }
 
+QLineEdit[invalid="true"]
+{
+    border-color: @error;
+}
+
 QComboBox::drop-down, QDateEdit::drop-down
 {
     border: none;
@@ -161,6 +166,35 @@ QCalendarWidget QAbstractItemView
     selection-background-color: @accent;
     selection-color: @accentText;
     outline: none;
+}
+
+/*  The sliders of the letters in a graph's equations  */
+QSlider
+{
+    min-height: 22px;
+}
+QSlider::groove:horizontal
+{
+    background-color: @border;
+    border-radius: 2px;
+    height: 4px;
+}
+QSlider::sub-page:horizontal
+{
+    background-color: @accentOnWindow;
+    border-radius: 2px;
+}
+QSlider::handle:horizontal
+{
+    background-color: @accentOnWindow;
+    border: 1px solid @accentOnWindow;
+    border-radius: 7px;
+    width: 12px;
+    margin: -5px 0;
+}
+QSlider::handle:horizontal:focus, QSlider::handle:horizontal:hover
+{
+    border-color: @text;
 }
 
 /*  Scroll bars  */
