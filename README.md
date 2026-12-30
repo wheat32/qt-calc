@@ -22,7 +22,7 @@ A clean, simple calculator for Linux with a familiar layout, written in Qt and C
 curl -fsSL https://raw.githubusercontent.com/wheat32/qt-calc/main/install.sh | sh
 ```
 
-It may ask for your password, to install FUSE if your distro came without it. If the terminal says that `curl` was not found, use the command for your distro below. You can read [the script](install.sh) first.
+It may ask for your password to install FUSE if your distro came without it. If the terminal says that `curl` was not found, use the command for your distro below. You can read [the script](install.sh) first.
 
 ### By distro
 
