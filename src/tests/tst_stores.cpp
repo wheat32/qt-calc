@@ -98,6 +98,7 @@ private slots:
         QCOMPARE(config.decimals(), AppConfig::DECIMALS_AUTO);
         QVERIFY(config.keepHistory());
         QVERIFY(config.checkForUpdates());
+        QVERIFY(config.showPinButton());
         QVERIFY(config.showConstantKeys() == false);
         QVERIFY(config.constantKey(0).value.has_value() == false);
     }
@@ -110,6 +111,7 @@ private slots:
         config.setAngleUnit(AngleUnit::Gradians);
         config.setDecimals(2);
         config.setResultInTitle(true);
+        config.setShowPinButton(false);
         config.setConstantKey(1, {QStringLiteral("VAT"), Number::fromString(QStringLiteral("1.19"))});
         config.setConverterUnits(QStringLiteral("converter-length"), {QStringLiteral("mile"), QStringLiteral("foot")});
         config.setMode(QStringLiteral("programmer"));
@@ -119,6 +121,7 @@ private slots:
         QCOMPARE(config.angleUnit(), AngleUnit::Gradians);
         QCOMPARE(config.decimals(), 2);
         QVERIFY(config.resultInTitle());
+        QVERIFY(config.showPinButton() == false);
         QCOMPARE(config.constantKey(1).name, QStringLiteral("VAT"));
         QVERIFY(*config.constantKey(1).value == *Number::fromString(QStringLiteral("1.19")));
         QCOMPARE(config.converterUnits(QStringLiteral("converter-length")).to, QStringLiteral("foot"));

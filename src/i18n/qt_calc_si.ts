@@ -1523,32 +1523,32 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainWindow.cpp" line="138"/>
+        <location filename="../mainWindow.cpp" line="151"/>
         <source>Open menu</source>
         <translation>මෙනුව විවෘත කරන්න</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="139"/>
+        <location filename="../mainWindow.cpp" line="152"/>
         <source>Keep on top</source>
         <translation>සැමවිට ඉහළින් තබන්න</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="140"/>
+        <location filename="../mainWindow.cpp" line="153"/>
         <source>Undo</source>
         <translation>අහෝසි කරන්න</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="141"/>
+        <location filename="../mainWindow.cpp" line="154"/>
         <source>Redo</source>
         <translation>යළි කරන්න</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="142"/>
+        <location filename="../mainWindow.cpp" line="155"/>
         <source>History</source>
         <translation>ඉතිහාසය</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="328"/>
+        <location filename="../mainWindow.cpp" line="347"/>
         <source>Update to version %1</source>
         <translation>%1 අනුවාදයට යාවත්කාලීන කරන්න</translation>
     </message>
@@ -1915,127 +1915,138 @@
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="74"/>
+        <location filename="../pages/settingsPage.cpp" line="75"/>
         <source>Appearance</source>
         <translation>පෙනුම</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="93"/>
+        <location filename="../pages/settingsPage.cpp" line="94"/>
         <source>Language</source>
         <translation>භාෂාව</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <location filename="../pages/settingsPage.cpp" line="95"/>
         <source>Use system setting</source>
         <translation>පද්ධති සැකසුම භාවිත කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="96"/>
+        <location filename="../pages/settingsPage.cpp" line="97"/>
         <source>Light</source>
         <extracomment>The light color theme.</extracomment>
         <translation>ආලෝකමත්</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="98"/>
+        <location filename="../pages/settingsPage.cpp" line="99"/>
         <source>Dark</source>
         <extracomment>The dark color theme.</extracomment>
         <translation>අඳුරු</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="105"/>
+        <location filename="../pages/settingsPage.cpp" line="106"/>
         <source>Theme</source>
         <translation>තේමාව</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="107"/>
         <source>Result in the title bar</source>
         <translation>මාතෘකා තීරුවේ ප්‍රතිඵලය</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="107"/>
         <source>Also shows it in the task switcher.</source>
         <translation>කාර්ය මාරුකාරකයේ ද ප්‍රතිඵලය පෙන්වයි.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="111"/>
+        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <source>Pin button</source>
+        <extracomment>The button at the top of the window that keeps the window above all others.</extracomment>
+        <translation>ඇමිණුම් බොත්තම</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <source>Keeps the window on top of the others.</source>
+        <translation>කවුළුව අනෙක් ඒවාට ඉහළින් තබයි.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="119"/>
         <source>Calculation</source>
         <extracomment>The heading over the settings about how the app calculates.</extracomment>
         <translation>ගණනය</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="112"/>
+        <location filename="../pages/settingsPage.cpp" line="120"/>
         <source>Automatic</source>
         <translation>ස්වයංක්‍රීය</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <location filename="../pages/settingsPage.cpp" line="130"/>
         <source>Decimal places</source>
         <translation>දශම ස්ථාන</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <location filename="../pages/settingsPage.cpp" line="130"/>
         <source>Only rounds what is shown.</source>
         <translation>පෙන්වන අගය පමණක් වටයයි.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="123"/>
+        <location filename="../pages/settingsPage.cpp" line="131"/>
         <source>Constant keys</source>
         <translation>නියත යතුරු</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="124"/>
+        <location filename="../pages/settingsPage.cpp" line="132"/>
         <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
         <translation>ඔබේම සංඛ්‍යා සඳහා විද්‍යාත්මක ප්‍රකාරයේ C1 සිට C6 දක්වා යතුරු පෙන්වයි.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>Keep the history</source>
         <translation>ඉතිහාසය තබා ගන්න</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>The history is still there after a restart.</source>
         <translation>යළි ඇරඹීමෙන් පසුව ද ඉතිහාසය පවතී.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="143"/>
         <source>Updates</source>
         <translation>යාවත්කාලීන</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="137"/>
+        <location filename="../pages/settingsPage.cpp" line="145"/>
         <source>Check for updates at startup</source>
         <translation>ආරම්භයේ දී යාවත්කාලීන පරීක්ෂා කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="211"/>
+        <location filename="../pages/settingsPage.cpp" line="219"/>
         <source>About</source>
         <translation>පිළිබඳව</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <location filename="../pages/settingsPage.cpp" line="227"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>ස්වදේශීය</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="222"/>
+        <location filename="../pages/settingsPage.cpp" line="230"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>අනුවාදය %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="236"/>
+        <location filename="../pages/settingsPage.cpp" line="244"/>
         <source>Source code</source>
         <translation>මූලාශ්‍ර කේතය</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="237"/>
+        <location filename="../pages/settingsPage.cpp" line="245"/>
         <source>Report a problem</source>
         <translation>ගැටලුවක් වාර්තා කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <location filename="../pages/settingsPage.cpp" line="247"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>%1, %2, %3 සහ %4 සමඟ සාදන ලදි.</translation>
     </message>
@@ -2805,76 +2816,76 @@
 <context>
     <name>UpdatePanel</name>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="22"/>
+        <location filename="../widgets/updatePanel.cpp" line="25"/>
         <source>What&apos;s new</source>
         <translation>අලුත් දේ</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="89"/>
+        <location filename="../widgets/updatePanel.cpp" line="109"/>
         <source>You have version %1.</source>
         <translation>ඔබ සතුව ඇත්තේ %1 අනුවාදයයි.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="90"/>
-        <location filename="../widgets/updatePanel.cpp" line="95"/>
-        <location filename="../widgets/updatePanel.cpp" line="100"/>
+        <location filename="../widgets/updatePanel.cpp" line="110"/>
+        <location filename="../widgets/updatePanel.cpp" line="115"/>
+        <location filename="../widgets/updatePanel.cpp" line="120"/>
         <source>Check for updates</source>
         <translation>යාවත්කාලීන පරීක්ෂා කරන්න</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="94"/>
+        <location filename="../widgets/updatePanel.cpp" line="114"/>
         <source>Checking for updates…</source>
         <translation>යාවත්කාලීන පරීක්ෂා කරමින්…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="99"/>
+        <location filename="../widgets/updatePanel.cpp" line="119"/>
         <source>You have the newest version, %1.</source>
         <translation>ඔබ සතුව නවතම අනුවාදය වන %1 ඇත.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="104"/>
+        <location filename="../widgets/updatePanel.cpp" line="124"/>
         <source>Could not check for updates.</source>
         <translation>යාවත්කාලීන පරීක්ෂා කළ නොහැකි විය.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="105"/>
-        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <location filename="../widgets/updatePanel.cpp" line="125"/>
+        <location filename="../widgets/updatePanel.cpp" line="150"/>
         <source>Try again</source>
         <translation>යළි උත්සාහ කරන්න</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <location filename="../widgets/updatePanel.cpp" line="129"/>
         <source>Version %1 is available. You have version %2.</source>
         <translation>%1 අනුවාදය ලබා ගත හැක. ඔබ සතුව ඇත්තේ %2 අනුවාදයයි.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="111"/>
+        <location filename="../widgets/updatePanel.cpp" line="131"/>
         <source>Update</source>
         <translation>යාවත්කාලීන කරන්න</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="111"/>
-        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <location filename="../widgets/updatePanel.cpp" line="131"/>
+        <location filename="../widgets/updatePanel.cpp" line="150"/>
         <source>Download page</source>
         <translation>බාගැනීම් පිටුව</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="117"/>
+        <location filename="../widgets/updatePanel.cpp" line="137"/>
         <source>Downloading version %1…</source>
         <translation>%1 අනුවාදය බාගනිමින්…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="118"/>
+        <location filename="../widgets/updatePanel.cpp" line="138"/>
         <source>Cancel</source>
         <translation>අවලංගු කරන්න</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="122"/>
+        <location filename="../widgets/updatePanel.cpp" line="142"/>
         <source>Version %1 is installed. Restart the calculator to use it.</source>
         <translation>%1 අනුවාදය ස්ථාපනය කර ඇත. එය භාවිත කිරීමට ගණක යන්ත්‍රය යළි අරඹන්න.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="123"/>
+        <location filename="../widgets/updatePanel.cpp" line="143"/>
         <source>Restart</source>
         <translation>යළි අරඹන්න</translation>
     </message>
@@ -2882,32 +2893,32 @@
 <context>
     <name>Updater</name>
     <message>
-        <location filename="../update/updater.cpp" line="109"/>
+        <location filename="../update/updater.cpp" line="111"/>
         <source>The folder of the AppImage cannot be written to.</source>
         <translation>AppImage අඩංගු ෆෝල්ඩරයට ලිවිය නොහැක.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="162"/>
+        <location filename="../update/updater.cpp" line="164"/>
         <source>The download was interrupted. Check your internet connection.</source>
         <translation>බාගැනීමට බාධා විය. ඔබේ අන්තර්ජාල සම්බන්ධතාව පරීක්ෂා කරන්න.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="168"/>
+        <location filename="../update/updater.cpp" line="170"/>
         <source>The download could not be saved. The disk may be full.</source>
         <translation>බාගැනීම සුරැකිය නොහැකි විය. තැටිය පිරී තිබිය හැක.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="182"/>
+        <location filename="../update/updater.cpp" line="184"/>
         <source>The AppImage cannot be replaced. You may not have the permission to change it.</source>
         <translation>AppImage ප්‍රතිස්ථාපනය කළ නොහැක. එය වෙනස් කිරීමට ඔබට අවසර නොමැති විය හැක.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="186"/>
+        <location filename="../update/updater.cpp" line="188"/>
         <source>The download is damaged and was not installed.</source>
         <translation>බාගැනීම හානි වී ඇති අතර ස්ථාපනය නොකෙරිණි.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="190"/>
+        <location filename="../update/updater.cpp" line="192"/>
         <source>The new version could not be put in place.</source>
         <translation>නව අනුවාදය නියමිත ස්ථානයේ තැබිය නොහැකි විය.</translation>
     </message>

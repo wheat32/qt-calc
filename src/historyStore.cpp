@@ -37,7 +37,11 @@ QString HistoryStore::filePath()
 
 void HistoryStore::load()
 {
-    if (m_persistent == false) return;
+    if (m_persistent == false)
+    {
+        DBG_APP(QStringLiteral("History: not kept"));
+        return;
+    }
     m_entries.clear();
     QFile file(filePath());
     if (file.open(QIODevice::ReadOnly) == true)
@@ -53,6 +57,7 @@ void HistoryStore::load()
             if (m_entries.size() == MAX_ENTRIES) break;
         }
     }
+    DBG_APP(QStringLiteral("History: %1 calculations in %2").arg(m_entries.size()).arg(filePath()));
     emit changed();
 }
 

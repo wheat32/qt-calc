@@ -1523,32 +1523,32 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainWindow.cpp" line="138"/>
+        <location filename="../mainWindow.cpp" line="151"/>
         <source>Open menu</source>
         <translation>Мәзірді ашу</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="139"/>
+        <location filename="../mainWindow.cpp" line="152"/>
         <source>Keep on top</source>
         <translation>Басқа терезелердің үстінде ұстау</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="140"/>
+        <location filename="../mainWindow.cpp" line="153"/>
         <source>Undo</source>
         <translation>Болдырмау</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="141"/>
+        <location filename="../mainWindow.cpp" line="154"/>
         <source>Redo</source>
         <translation>Қайталау</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="142"/>
+        <location filename="../mainWindow.cpp" line="155"/>
         <source>History</source>
         <translation>Журнал</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="328"/>
+        <location filename="../mainWindow.cpp" line="347"/>
         <source>Update to version %1</source>
         <translation>%1 нұсқасына жаңарту</translation>
     </message>
@@ -1915,127 +1915,138 @@
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="74"/>
+        <location filename="../pages/settingsPage.cpp" line="75"/>
         <source>Appearance</source>
         <translation>Сыртқы түрі</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="93"/>
+        <location filename="../pages/settingsPage.cpp" line="94"/>
         <source>Language</source>
         <translation>Тіл</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <location filename="../pages/settingsPage.cpp" line="95"/>
         <source>Use system setting</source>
         <translation>Жүйедегідей</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="96"/>
+        <location filename="../pages/settingsPage.cpp" line="97"/>
         <source>Light</source>
         <extracomment>The light color theme.</extracomment>
         <translation>Ашық</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="98"/>
+        <location filename="../pages/settingsPage.cpp" line="99"/>
         <source>Dark</source>
         <extracomment>The dark color theme.</extracomment>
         <translation>Күңгірт</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="105"/>
+        <location filename="../pages/settingsPage.cpp" line="106"/>
         <source>Theme</source>
         <translation>Тақырып</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="107"/>
         <source>Result in the title bar</source>
         <translation>Нәтижені терезе тақырыбында көрсету</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="107"/>
         <source>Also shows it in the task switcher.</source>
         <translation>Ол терезелерді ауыстырғышта да көрсетіледі.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="111"/>
+        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <source>Pin button</source>
+        <extracomment>The button at the top of the window that keeps the window above all others.</extracomment>
+        <translation>Бекіту түймесі</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <source>Keeps the window on top of the others.</source>
+        <translation>Терезені басқалардың үстінде ұстайды.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="119"/>
         <source>Calculation</source>
         <extracomment>The heading over the settings about how the app calculates.</extracomment>
         <translation>Есептеу</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="112"/>
+        <location filename="../pages/settingsPage.cpp" line="120"/>
         <source>Automatic</source>
         <translation>Автоматты</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <location filename="../pages/settingsPage.cpp" line="130"/>
         <source>Decimal places</source>
         <translation>Үтірден кейінгі таңбалар</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <location filename="../pages/settingsPage.cpp" line="130"/>
         <source>Only rounds what is shown.</source>
         <translation>Тек көрсетілетін мән дөңгелектеледі.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="123"/>
+        <location filename="../pages/settingsPage.cpp" line="131"/>
         <source>Constant keys</source>
         <translation>Тұрақтылар түймелері</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="124"/>
+        <location filename="../pages/settingsPage.cpp" line="132"/>
         <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
         <translation>Инженерлік режимде өз сандарыңызға арналған C1–C6 түймелерін көрсетеді.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>Keep the history</source>
         <translation>Журналды сақтау</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>The history is still there after a restart.</source>
         <translation>Журнал қайта іске қосқаннан кейін де сақталады.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="143"/>
         <source>Updates</source>
         <translation>Жаңартулар</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="137"/>
+        <location filename="../pages/settingsPage.cpp" line="145"/>
         <source>Check for updates at startup</source>
         <translation>Іске қосылғанда жаңартуларды тексеру</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="211"/>
+        <location filename="../pages/settingsPage.cpp" line="219"/>
         <source>About</source>
         <translation>Бағдарлама туралы</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <location filename="../pages/settingsPage.cpp" line="227"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>Нативті жинақ</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="222"/>
+        <location filename="../pages/settingsPage.cpp" line="230"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>%1 нұсқасы (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="236"/>
+        <location filename="../pages/settingsPage.cpp" line="244"/>
         <source>Source code</source>
         <translation>Бастапқы код</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="237"/>
+        <location filename="../pages/settingsPage.cpp" line="245"/>
         <source>Report a problem</source>
         <translation>Мәселе туралы хабарлау</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <location filename="../pages/settingsPage.cpp" line="247"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>%1, %2, %3 және %4 көмегімен жасалған.</translation>
     </message>
@@ -2805,76 +2816,76 @@
 <context>
     <name>UpdatePanel</name>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="22"/>
+        <location filename="../widgets/updatePanel.cpp" line="25"/>
         <source>What&apos;s new</source>
         <translation>Жаңалықтар</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="89"/>
+        <location filename="../widgets/updatePanel.cpp" line="109"/>
         <source>You have version %1.</source>
         <translation>Сізде %1 нұсқасы орнатылған.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="90"/>
-        <location filename="../widgets/updatePanel.cpp" line="95"/>
-        <location filename="../widgets/updatePanel.cpp" line="100"/>
+        <location filename="../widgets/updatePanel.cpp" line="110"/>
+        <location filename="../widgets/updatePanel.cpp" line="115"/>
+        <location filename="../widgets/updatePanel.cpp" line="120"/>
         <source>Check for updates</source>
         <translation>Жаңартуларды тексеру</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="94"/>
+        <location filename="../widgets/updatePanel.cpp" line="114"/>
         <source>Checking for updates…</source>
         <translation>Жаңартулар тексерілуде…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="99"/>
+        <location filename="../widgets/updatePanel.cpp" line="119"/>
         <source>You have the newest version, %1.</source>
         <translation>Сізде ең жаңа нұсқа орнатылған: %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="104"/>
+        <location filename="../widgets/updatePanel.cpp" line="124"/>
         <source>Could not check for updates.</source>
         <translation>Жаңартуларды тексеру мүмкін болмады.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="105"/>
-        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <location filename="../widgets/updatePanel.cpp" line="125"/>
+        <location filename="../widgets/updatePanel.cpp" line="150"/>
         <source>Try again</source>
         <translation>Әрекетті қайталау</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <location filename="../widgets/updatePanel.cpp" line="129"/>
         <source>Version %1 is available. You have version %2.</source>
         <translation>%1 нұсқасы қолжетімді. Сізде %2 нұсқасы орнатылған.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="111"/>
+        <location filename="../widgets/updatePanel.cpp" line="131"/>
         <source>Update</source>
         <translation>Жаңарту</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="111"/>
-        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <location filename="../widgets/updatePanel.cpp" line="131"/>
+        <location filename="../widgets/updatePanel.cpp" line="150"/>
         <source>Download page</source>
         <translation>Жүктеп алу беті</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="117"/>
+        <location filename="../widgets/updatePanel.cpp" line="137"/>
         <source>Downloading version %1…</source>
         <translation>%1 нұсқасы жүктеп алынуда…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="118"/>
+        <location filename="../widgets/updatePanel.cpp" line="138"/>
         <source>Cancel</source>
         <translation>Бас тарту</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="122"/>
+        <location filename="../widgets/updatePanel.cpp" line="142"/>
         <source>Version %1 is installed. Restart the calculator to use it.</source>
         <translation>%1 нұсқасы орнатылды. Оны пайдалану үшін калькуляторды қайта іске қосыңыз.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="123"/>
+        <location filename="../widgets/updatePanel.cpp" line="143"/>
         <source>Restart</source>
         <translation>Қайта іске қосу</translation>
     </message>
@@ -2882,32 +2893,32 @@
 <context>
     <name>Updater</name>
     <message>
-        <location filename="../update/updater.cpp" line="109"/>
+        <location filename="../update/updater.cpp" line="111"/>
         <source>The folder of the AppImage cannot be written to.</source>
         <translation>AppImage файлы орналасқан қалтаға жазу мүмкін емес.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="162"/>
+        <location filename="../update/updater.cpp" line="164"/>
         <source>The download was interrupted. Check your internet connection.</source>
         <translation>Жүктеп алу үзілді. Интернет байланысын тексеріңіз.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="168"/>
+        <location filename="../update/updater.cpp" line="170"/>
         <source>The download could not be saved. The disk may be full.</source>
         <translation>Жүктеп алынған файлды сақтау мүмкін болмады. Диск толып қалған болуы мүмкін.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="182"/>
+        <location filename="../update/updater.cpp" line="184"/>
         <source>The AppImage cannot be replaced. You may not have the permission to change it.</source>
         <translation>AppImage файлын ауыстыру мүмкін емес. Сізде оны өзгертуге рұқсат болмауы мүмкін.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="186"/>
+        <location filename="../update/updater.cpp" line="188"/>
         <source>The download is damaged and was not installed.</source>
         <translation>Жүктеп алынған файл зақымдалған, сондықтан орнатылмады.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="190"/>
+        <location filename="../update/updater.cpp" line="192"/>
         <source>The new version could not be put in place.</source>
         <translation>Ескі нұсқаны жаңасымен ауыстыру мүмкін болмады.</translation>
     </message>

@@ -1523,32 +1523,32 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainWindow.cpp" line="138"/>
+        <location filename="../mainWindow.cpp" line="151"/>
         <source>Open menu</source>
         <translation>مینو کھولیں</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="139"/>
+        <location filename="../mainWindow.cpp" line="152"/>
         <source>Keep on top</source>
         <translation>سب سے اوپر رکھیں</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="140"/>
+        <location filename="../mainWindow.cpp" line="153"/>
         <source>Undo</source>
         <translation>کالعدم کریں</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="141"/>
+        <location filename="../mainWindow.cpp" line="154"/>
         <source>Redo</source>
         <translation>دوبارہ کریں</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="142"/>
+        <location filename="../mainWindow.cpp" line="155"/>
         <source>History</source>
         <translation>سرگزشت</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="328"/>
+        <location filename="../mainWindow.cpp" line="347"/>
         <source>Update to version %1</source>
         <translation>ورژن %1 پر اپ ڈیٹ کریں</translation>
     </message>
@@ -1915,127 +1915,138 @@
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="74"/>
+        <location filename="../pages/settingsPage.cpp" line="75"/>
         <source>Appearance</source>
         <translation>ظاہری شکل</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="93"/>
+        <location filename="../pages/settingsPage.cpp" line="94"/>
         <source>Language</source>
         <translation>زبان</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <location filename="../pages/settingsPage.cpp" line="95"/>
         <source>Use system setting</source>
         <translation>سسٹم کی ترتیب استعمال کریں</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="96"/>
+        <location filename="../pages/settingsPage.cpp" line="97"/>
         <source>Light</source>
         <extracomment>The light color theme.</extracomment>
         <translation>ہلکا</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="98"/>
+        <location filename="../pages/settingsPage.cpp" line="99"/>
         <source>Dark</source>
         <extracomment>The dark color theme.</extracomment>
         <translation>گہرا</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="105"/>
+        <location filename="../pages/settingsPage.cpp" line="106"/>
         <source>Theme</source>
         <translation>تھیم</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="107"/>
         <source>Result in the title bar</source>
         <translation>ٹائٹل بار میں نتیجہ</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="107"/>
         <source>Also shows it in the task switcher.</source>
         <translation>نتیجہ ٹاسک سوئچر میں بھی دکھاتا ہے۔</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="111"/>
+        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <source>Pin button</source>
+        <extracomment>The button at the top of the window that keeps the window above all others.</extracomment>
+        <translation>پن بٹن</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <source>Keeps the window on top of the others.</source>
+        <translation>ونڈو کو دوسری ونڈوز کے اوپر رکھتا ہے۔</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="119"/>
         <source>Calculation</source>
         <extracomment>The heading over the settings about how the app calculates.</extracomment>
         <translation>حساب</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="112"/>
+        <location filename="../pages/settingsPage.cpp" line="120"/>
         <source>Automatic</source>
         <translation>خودکار</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <location filename="../pages/settingsPage.cpp" line="130"/>
         <source>Decimal places</source>
         <translation>اعشاری مقامات</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <location filename="../pages/settingsPage.cpp" line="130"/>
         <source>Only rounds what is shown.</source>
         <translation>صرف دکھائی جانے والی قدر کو راؤنڈ کرتا ہے۔</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="123"/>
+        <location filename="../pages/settingsPage.cpp" line="131"/>
         <source>Constant keys</source>
         <translation>مستقلات کی کلیدیں</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="124"/>
+        <location filename="../pages/settingsPage.cpp" line="132"/>
         <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
         <translation>سائنسی موڈ میں آپ کے اپنے اعداد کے لیے C1 سے C6 تک کلیدیں دکھاتا ہے۔</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>Keep the history</source>
         <translation>سرگزشت محفوظ رکھیں</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>The history is still there after a restart.</source>
         <translation>دوبارہ شروع کرنے کے بعد بھی سرگزشت موجود رہتی ہے۔</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="143"/>
         <source>Updates</source>
         <translation>اپ ڈیٹس</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="137"/>
+        <location filename="../pages/settingsPage.cpp" line="145"/>
         <source>Check for updates at startup</source>
         <translation>شروع ہوتے وقت اپ ڈیٹس چیک کریں</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="211"/>
+        <location filename="../pages/settingsPage.cpp" line="219"/>
         <source>About</source>
         <translation>تعارف</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <location filename="../pages/settingsPage.cpp" line="227"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>نیٹو</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="222"/>
+        <location filename="../pages/settingsPage.cpp" line="230"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>ورژن %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="236"/>
+        <location filename="../pages/settingsPage.cpp" line="244"/>
         <source>Source code</source>
         <translation>سورس کوڈ</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="237"/>
+        <location filename="../pages/settingsPage.cpp" line="245"/>
         <source>Report a problem</source>
         <translation>مسئلے کی اطلاع دیں</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <location filename="../pages/settingsPage.cpp" line="247"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>%1، %2، %3 اور %4 کی مدد سے بنایا گیا۔</translation>
     </message>
@@ -2805,76 +2816,76 @@
 <context>
     <name>UpdatePanel</name>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="22"/>
+        <location filename="../widgets/updatePanel.cpp" line="25"/>
         <source>What&apos;s new</source>
         <translation>نیا کیا ہے</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="89"/>
+        <location filename="../widgets/updatePanel.cpp" line="109"/>
         <source>You have version %1.</source>
         <translation>آپ کے پاس ورژن %1 ہے۔</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="90"/>
-        <location filename="../widgets/updatePanel.cpp" line="95"/>
-        <location filename="../widgets/updatePanel.cpp" line="100"/>
+        <location filename="../widgets/updatePanel.cpp" line="110"/>
+        <location filename="../widgets/updatePanel.cpp" line="115"/>
+        <location filename="../widgets/updatePanel.cpp" line="120"/>
         <source>Check for updates</source>
         <translation>اپ ڈیٹس چیک کریں</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="94"/>
+        <location filename="../widgets/updatePanel.cpp" line="114"/>
         <source>Checking for updates…</source>
         <translation>اپ ڈیٹس چیک کی جا رہی ہیں…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="99"/>
+        <location filename="../widgets/updatePanel.cpp" line="119"/>
         <source>You have the newest version, %1.</source>
         <translation>آپ کے پاس تازہ ترین ورژن %1 ہے۔</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="104"/>
+        <location filename="../widgets/updatePanel.cpp" line="124"/>
         <source>Could not check for updates.</source>
         <translation>اپ ڈیٹس چیک نہیں کی جا سکیں۔</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="105"/>
-        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <location filename="../widgets/updatePanel.cpp" line="125"/>
+        <location filename="../widgets/updatePanel.cpp" line="150"/>
         <source>Try again</source>
         <translation>دوبارہ کوشش کریں</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <location filename="../widgets/updatePanel.cpp" line="129"/>
         <source>Version %1 is available. You have version %2.</source>
         <translation>ورژن %1 دستیاب ہے۔ آپ کے پاس ورژن %2 ہے۔</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="111"/>
+        <location filename="../widgets/updatePanel.cpp" line="131"/>
         <source>Update</source>
         <translation>اپ ڈیٹ کریں</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="111"/>
-        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <location filename="../widgets/updatePanel.cpp" line="131"/>
+        <location filename="../widgets/updatePanel.cpp" line="150"/>
         <source>Download page</source>
         <translation>ڈاؤن لوڈ کا صفحہ</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="117"/>
+        <location filename="../widgets/updatePanel.cpp" line="137"/>
         <source>Downloading version %1…</source>
         <translation>ورژن %1 ڈاؤن لوڈ ہو رہا ہے…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="118"/>
+        <location filename="../widgets/updatePanel.cpp" line="138"/>
         <source>Cancel</source>
         <translation>منسوخ کریں</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="122"/>
+        <location filename="../widgets/updatePanel.cpp" line="142"/>
         <source>Version %1 is installed. Restart the calculator to use it.</source>
         <translation>ورژن %1 انسٹال ہو گیا ہے۔ اسے استعمال کرنے کے لیے کیلکولیٹر دوبارہ شروع کریں۔</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="123"/>
+        <location filename="../widgets/updatePanel.cpp" line="143"/>
         <source>Restart</source>
         <translation>دوبارہ شروع کریں</translation>
     </message>
@@ -2882,32 +2893,32 @@
 <context>
     <name>Updater</name>
     <message>
-        <location filename="../update/updater.cpp" line="109"/>
+        <location filename="../update/updater.cpp" line="111"/>
         <source>The folder of the AppImage cannot be written to.</source>
         <translation>AppImage کے فولڈر میں لکھا نہیں جا سکتا۔</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="162"/>
+        <location filename="../update/updater.cpp" line="164"/>
         <source>The download was interrupted. Check your internet connection.</source>
         <translation>ڈاؤن لوڈ میں خلل پڑ گیا۔ اپنا انٹرنیٹ کنکشن چیک کریں۔</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="168"/>
+        <location filename="../update/updater.cpp" line="170"/>
         <source>The download could not be saved. The disk may be full.</source>
         <translation>ڈاؤن لوڈ محفوظ نہیں ہو سکا۔ ممکن ہے ڈسک بھر گئی ہو۔</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="182"/>
+        <location filename="../update/updater.cpp" line="184"/>
         <source>The AppImage cannot be replaced. You may not have the permission to change it.</source>
         <translation>AppImage کو تبدیل نہیں کیا جا سکتا۔ ممکن ہے آپ کو اسے تبدیل کرنے کی اجازت نہ ہو۔</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="186"/>
+        <location filename="../update/updater.cpp" line="188"/>
         <source>The download is damaged and was not installed.</source>
         <translation>ڈاؤن لوڈ خراب ہے اور انسٹال نہیں کیا گیا۔</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="190"/>
+        <location filename="../update/updater.cpp" line="192"/>
         <source>The new version could not be put in place.</source>
         <translation>نیا ورژن اپنی جگہ پر نہیں رکھا جا سکا۔</translation>
     </message>

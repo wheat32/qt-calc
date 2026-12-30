@@ -1527,32 +1527,32 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainWindow.cpp" line="138"/>
+        <location filename="../mainWindow.cpp" line="151"/>
         <source>Open menu</source>
         <translation>Oscail an roghchlár</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="139"/>
+        <location filename="../mainWindow.cpp" line="152"/>
         <source>Keep on top</source>
         <translation>Coinnigh ar barr</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="140"/>
+        <location filename="../mainWindow.cpp" line="153"/>
         <source>Undo</source>
         <translation>Cealaigh</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="141"/>
+        <location filename="../mainWindow.cpp" line="154"/>
         <source>Redo</source>
         <translation>Athdhéan</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="142"/>
+        <location filename="../mainWindow.cpp" line="155"/>
         <source>History</source>
         <translation>Stair</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="328"/>
+        <location filename="../mainWindow.cpp" line="347"/>
         <source>Update to version %1</source>
         <translation>Nuashonraigh go leagan %1</translation>
     </message>
@@ -1919,127 +1919,138 @@
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="74"/>
+        <location filename="../pages/settingsPage.cpp" line="75"/>
         <source>Appearance</source>
         <translation>Cuma</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="93"/>
+        <location filename="../pages/settingsPage.cpp" line="94"/>
         <source>Language</source>
         <translation>Teanga</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <location filename="../pages/settingsPage.cpp" line="95"/>
         <source>Use system setting</source>
         <translation>Úsáid socrú an chórais</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="96"/>
+        <location filename="../pages/settingsPage.cpp" line="97"/>
         <source>Light</source>
         <extracomment>The light color theme.</extracomment>
         <translation>Geal</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="98"/>
+        <location filename="../pages/settingsPage.cpp" line="99"/>
         <source>Dark</source>
         <extracomment>The dark color theme.</extracomment>
         <translation>Dorcha</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="105"/>
+        <location filename="../pages/settingsPage.cpp" line="106"/>
         <source>Theme</source>
         <translation>Téama</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="107"/>
         <source>Result in the title bar</source>
         <translation>Toradh sa bharra teidil</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="107"/>
         <source>Also shows it in the task switcher.</source>
         <translation>Taispeántar é san athraitheoir tascanna freisin.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="111"/>
+        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <source>Pin button</source>
+        <extracomment>The button at the top of the window that keeps the window above all others.</extracomment>
+        <translation>Cnaipe pionnála</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <source>Keeps the window on top of the others.</source>
+        <translation>Coinníonn sé an fhuinneog os cionn na cinn eile.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="119"/>
         <source>Calculation</source>
         <extracomment>The heading over the settings about how the app calculates.</extracomment>
         <translation>Ríomh</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="112"/>
+        <location filename="../pages/settingsPage.cpp" line="120"/>
         <source>Automatic</source>
         <translation>Uathoibríoch</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <location filename="../pages/settingsPage.cpp" line="130"/>
         <source>Decimal places</source>
         <translation>Ionaid dheachúlacha</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <location filename="../pages/settingsPage.cpp" line="130"/>
         <source>Only rounds what is shown.</source>
         <translation>Ní shlánaítear ach an méid a thaispeántar.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="123"/>
+        <location filename="../pages/settingsPage.cpp" line="131"/>
         <source>Constant keys</source>
         <translation>Eochracha tairiseach</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="124"/>
+        <location filename="../pages/settingsPage.cpp" line="132"/>
         <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
         <translation>Taispeántar na heochracha C1 go C6 sa mhód eolaíoch, do d&apos;uimhreacha féin.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>Keep the history</source>
         <translation>Coinnigh an stair</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>The history is still there after a restart.</source>
         <translation>Beidh an stair ann fós tar éis atosaithe.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="143"/>
         <source>Updates</source>
         <translation>Nuashonruithe</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="137"/>
+        <location filename="../pages/settingsPage.cpp" line="145"/>
         <source>Check for updates at startup</source>
         <translation>Lorg nuashonruithe ag am tosaithe</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="211"/>
+        <location filename="../pages/settingsPage.cpp" line="219"/>
         <source>About</source>
         <translation>Maidir leis</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <location filename="../pages/settingsPage.cpp" line="227"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>Dúchasach</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="222"/>
+        <location filename="../pages/settingsPage.cpp" line="230"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>Leagan %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="236"/>
+        <location filename="../pages/settingsPage.cpp" line="244"/>
         <source>Source code</source>
         <translation>Cód foinseach</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="237"/>
+        <location filename="../pages/settingsPage.cpp" line="245"/>
         <source>Report a problem</source>
         <translation>Tuairiscigh fadhb</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <location filename="../pages/settingsPage.cpp" line="247"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>Déanta le %1, %2, %3 agus %4.</translation>
     </message>
@@ -2809,76 +2820,76 @@
 <context>
     <name>UpdatePanel</name>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="22"/>
+        <location filename="../widgets/updatePanel.cpp" line="25"/>
         <source>What&apos;s new</source>
         <translation>Cad atá nua</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="89"/>
+        <location filename="../widgets/updatePanel.cpp" line="109"/>
         <source>You have version %1.</source>
         <translation>Tá leagan %1 agat.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="90"/>
-        <location filename="../widgets/updatePanel.cpp" line="95"/>
-        <location filename="../widgets/updatePanel.cpp" line="100"/>
+        <location filename="../widgets/updatePanel.cpp" line="110"/>
+        <location filename="../widgets/updatePanel.cpp" line="115"/>
+        <location filename="../widgets/updatePanel.cpp" line="120"/>
         <source>Check for updates</source>
         <translation>Lorg nuashonruithe</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="94"/>
+        <location filename="../widgets/updatePanel.cpp" line="114"/>
         <source>Checking for updates…</source>
         <translation>Nuashonruithe á lorg…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="99"/>
+        <location filename="../widgets/updatePanel.cpp" line="119"/>
         <source>You have the newest version, %1.</source>
         <translation>Tá an leagan is nuaí agat, %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="104"/>
+        <location filename="../widgets/updatePanel.cpp" line="124"/>
         <source>Could not check for updates.</source>
         <translation>Níorbh fhéidir nuashonruithe a lorg.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="105"/>
-        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <location filename="../widgets/updatePanel.cpp" line="125"/>
+        <location filename="../widgets/updatePanel.cpp" line="150"/>
         <source>Try again</source>
         <translation>Bain triail eile as</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <location filename="../widgets/updatePanel.cpp" line="129"/>
         <source>Version %1 is available. You have version %2.</source>
         <translation>Tá leagan %1 ar fáil. Tá leagan %2 agat.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="111"/>
+        <location filename="../widgets/updatePanel.cpp" line="131"/>
         <source>Update</source>
         <translation>Nuashonraigh</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="111"/>
-        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <location filename="../widgets/updatePanel.cpp" line="131"/>
+        <location filename="../widgets/updatePanel.cpp" line="150"/>
         <source>Download page</source>
         <translation>Leathanach íoslódála</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="117"/>
+        <location filename="../widgets/updatePanel.cpp" line="137"/>
         <source>Downloading version %1…</source>
         <translation>Leagan %1 á íoslódáil…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="118"/>
+        <location filename="../widgets/updatePanel.cpp" line="138"/>
         <source>Cancel</source>
         <translation>Cuir ar ceal</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="122"/>
+        <location filename="../widgets/updatePanel.cpp" line="142"/>
         <source>Version %1 is installed. Restart the calculator to use it.</source>
         <translation>Tá leagan %1 suiteáilte. Atosaigh an t-áireamhán chun é a úsáid.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="123"/>
+        <location filename="../widgets/updatePanel.cpp" line="143"/>
         <source>Restart</source>
         <translation>Atosaigh</translation>
     </message>
@@ -2886,32 +2897,32 @@
 <context>
     <name>Updater</name>
     <message>
-        <location filename="../update/updater.cpp" line="109"/>
+        <location filename="../update/updater.cpp" line="111"/>
         <source>The folder of the AppImage cannot be written to.</source>
         <translation>Ní féidir scríobh san fhillteán ina bhfuil an AppImage.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="162"/>
+        <location filename="../update/updater.cpp" line="164"/>
         <source>The download was interrupted. Check your internet connection.</source>
         <translation>Cuireadh isteach ar an íoslódáil. Seiceáil do cheangal idirlín.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="168"/>
+        <location filename="../update/updater.cpp" line="170"/>
         <source>The download could not be saved. The disk may be full.</source>
         <translation>Níorbh fhéidir an íoslódáil a shábháil. B&apos;fhéidir go bhfuil an diosca lán.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="182"/>
+        <location filename="../update/updater.cpp" line="184"/>
         <source>The AppImage cannot be replaced. You may not have the permission to change it.</source>
         <translation>Ní féidir an AppImage a ionadú. B&apos;fhéidir nach bhfuil cead agat é a athrú.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="186"/>
+        <location filename="../update/updater.cpp" line="188"/>
         <source>The download is damaged and was not installed.</source>
         <translation>Tá an comhad a íoslódáladh damáistithe agus níor suiteáladh é.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="190"/>
+        <location filename="../update/updater.cpp" line="192"/>
         <source>The new version could not be put in place.</source>
         <translation>Níorbh fhéidir an leagan nua a chur ina áit.</translation>
     </message>

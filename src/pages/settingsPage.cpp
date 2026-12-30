@@ -16,6 +16,7 @@
 #include "../browser.h"
 #include "../historyStore.h"
 #include "../localization.h"
+#include "../platform/keepOnTop.h"
 #include "../platform/packageUtils.h"
 #include "../widgets/toggleSwitch.h"
 #include "../widgets/updatePanel.h"
@@ -106,6 +107,13 @@ SettingsPage::SettingsPage(QWidget* parent)
     connect(addToggle(appearance, tr("Result in the title bar"), tr("Also shows it in the task switcher."),
                       config.resultInTitle()),
             &ToggleSwitch::toggled, &config, &AppConfig::setResultInTitle);
+    if (KeepOnTop::isSupported() == true)
+    {
+        //: The button at the top of the window that keeps the window above all others.
+        connect(addToggle(appearance, tr("Pin button"), tr("Keeps the window on top of the others."),
+                          config.showPinButton()),
+                &ToggleSwitch::toggled, &config, &AppConfig::setShowPinButton);
+    }
 
     //: The heading over the settings about how the app calculates.
     QVBoxLayout* calculation = addCard(page, tr("Calculation"));

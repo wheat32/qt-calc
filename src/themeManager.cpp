@@ -6,6 +6,7 @@
 #include <QStyleHints>
 
 #include "appConfig.h"
+#include "debug.h"
 #include "platform/appearanceParsing.h"
 #include "platform/desktopAppearance.h"
 
@@ -201,6 +202,8 @@ void ThemeManager::apply()
     const bool same = m_colors.window == colors.window && m_colors.accent.normal == colors.accent.normal;
     if (same == true) return;
     m_colors = colors;
+    DBG_THEME(QStringLiteral("Theme: %1, accent color: %2")
+                  .arg(dark == true ? QStringLiteral("dark") : QStringLiteral("light"), colors.accent.normal.name()));
     QApplication::setPalette(paletteFor(colors));
     qApp->setStyleSheet(styleSheetFor(colors));
     emit changed();

@@ -10,6 +10,7 @@
 #include <QTimer>
 
 #include "appConfig.h"
+#include "debug.h"
 #include "historyStore.h"
 #include "keyboardInput.h"
 #include "localization.h"
@@ -34,7 +35,7 @@
 namespace
 {
 constexpr QSize MINIMUM_SIZE(320, 500);
-constexpr QSize DEFAULT_SIZE(340, 550);
+constexpr QSize DEFAULT_SIZE(400, 640);
 // From this width on, the history is beside the page.
 constexpr int WIDE_WIDTH        = 560;
 constexpr double PANEL_SHARE    = 240.0 / 560.0;
@@ -49,13 +50,20 @@ constexpr int UPDATE_PANEL_WIDTH = 270;
 
 // Not while the window is still being put on the screen.
 constexpr int UPDATE_CHECK_DELAY_MS = 2000;
+
+// Asks the desktop only once.
+bool canKeepOnTop()
+{
+    static const bool SUPPORTED = KeepOnTop::isSupported();
+    return SUPPORTED;
+}
 } // namespace
 
 MainWindow::MainWindow(QWidget* parent) : QWidget(parent)
 {
     setMinimumSize(MINIMUM_SIZE);
     const QSize saved = AppConfig::instance().windowSize();
-    resize(saved.isValid() == true ? saved.expandedTo(MINIMUM_SIZE) : DEFAULT_SIZE);
+    resize(saved.isEmpty() == true ? DEFAULT_SIZE : saved.expandedTo(MINIMUM_SIZE));
     build();
 
     connect(&AppConfig::instance(), &AppConfig::changed, this, &MainWindow::refreshHeader);
@@ -70,6 +78,11 @@ MainWindow::MainWindow(QWidget* parent) : QWidget(parent)
     {
         QTimer::singleShot(UPDATE_CHECK_DELAY_MS, &Updater::instance(), &Updater::check);
     }
+    else
+    {
+        DBG_UPDATE(QStringLiteral("Not checking for updates, as the settings say"));
+    }
+    DBG_APP(QStringLiteral("Window: %1 x %2, mode: %3").arg(width()).arg(height()).arg(m_mode.id()));
 }
 
 void MainWindow::build()
@@ -141,6 +154,7 @@ void MainWindow::buildHeader()
     m_redoButton->setName(tr("Redo"), QKeySequence(QKeySequence::Redo).toString(QKeySequence::NativeText));
     m_historyButton->setName(tr("History"), QKeySequence(Qt::CTRL | Qt::Key_H).toString(QKeySequence::NativeText));
     m_pinButton->setCheckable(true);
+    m_pinButton->hide();
     m_updateButton->hide();
 
     connect(m_menuButton, &QAbstractButton::clicked, this, [this]()
@@ -315,8 +329,13 @@ void MainWindow::refreshHeader()
     m_undoButton->setEnabled(page->canUndo());
     m_redoButton->setEnabled(page->canRedo());
 
-    static const bool CAN_KEEP_ON_TOP = KeepOnTop::isSupported();
-    m_pinButton->setVisible(CAN_KEEP_ON_TOP);
+    const bool showPin = canKeepOnTop() == true && AppConfig::instance().showPinButton() == true;
+    if (showPin == false && m_pinButton->isVisibleTo(m_header) == true)
+    {
+        // Or the window would stay on top without a button to change it.
+        m_pinButton->setChecked(false);
+    }
+    m_pinButton->setVisible(showPin);
 
     const Updater& updater = Updater::instance();
     const bool hasUpdate = updater.state() == Updater::State::Available
@@ -375,7 +394,8 @@ bool MainWindow::handleWindowKey(const QObject* watched, const QKeyEvent* event)
     }
     if (key == Qt::Key_Up || key == Qt::Key_Down)
     {
-        if (m_pinButton->isVisible() == true)
+        // Also without the button.
+        if (canKeepOnTop() == true)
         {
             m_pinButton->setChecked(key == Qt::Key_Up);
         }

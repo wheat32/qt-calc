@@ -1523,32 +1523,32 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../mainWindow.cpp" line="138"/>
+        <location filename="../mainWindow.cpp" line="151"/>
         <source>Open menu</source>
         <translation>Отваряне на менюто</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="139"/>
+        <location filename="../mainWindow.cpp" line="152"/>
         <source>Keep on top</source>
         <translation>Винаги отгоре</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="140"/>
+        <location filename="../mainWindow.cpp" line="153"/>
         <source>Undo</source>
         <translation>Отмяна</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="141"/>
+        <location filename="../mainWindow.cpp" line="154"/>
         <source>Redo</source>
         <translation>Повтаряне</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="142"/>
+        <location filename="../mainWindow.cpp" line="155"/>
         <source>History</source>
         <translation>Хронология</translation>
     </message>
     <message>
-        <location filename="../mainWindow.cpp" line="328"/>
+        <location filename="../mainWindow.cpp" line="347"/>
         <source>Update to version %1</source>
         <translation>Актуализиране до версия %1</translation>
     </message>
@@ -1915,127 +1915,138 @@
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="74"/>
+        <location filename="../pages/settingsPage.cpp" line="75"/>
         <source>Appearance</source>
         <translation>Външен вид</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="93"/>
+        <location filename="../pages/settingsPage.cpp" line="94"/>
         <source>Language</source>
         <translation>Език</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <location filename="../pages/settingsPage.cpp" line="95"/>
         <source>Use system setting</source>
         <translation>Според системата</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="96"/>
+        <location filename="../pages/settingsPage.cpp" line="97"/>
         <source>Light</source>
         <extracomment>The light color theme.</extracomment>
         <translation>Светла</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="98"/>
+        <location filename="../pages/settingsPage.cpp" line="99"/>
         <source>Dark</source>
         <extracomment>The dark color theme.</extracomment>
         <translation>Тъмна</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="105"/>
+        <location filename="../pages/settingsPage.cpp" line="106"/>
         <source>Theme</source>
         <translation>Тема</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="107"/>
         <source>Result in the title bar</source>
         <translation>Резултат в заглавната лента</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="107"/>
         <source>Also shows it in the task switcher.</source>
         <translation>Показва се и в превключвателя на прозорци.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="111"/>
+        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <source>Pin button</source>
+        <extracomment>The button at the top of the window that keeps the window above all others.</extracomment>
+        <translation>Бутон за закачане</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <source>Keeps the window on top of the others.</source>
+        <translation>Държи прозореца над останалите.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="119"/>
         <source>Calculation</source>
         <extracomment>The heading over the settings about how the app calculates.</extracomment>
         <translation>Изчисления</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="112"/>
+        <location filename="../pages/settingsPage.cpp" line="120"/>
         <source>Automatic</source>
         <translation>Автоматично</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <location filename="../pages/settingsPage.cpp" line="130"/>
         <source>Decimal places</source>
         <translation>Десетични знаци</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <location filename="../pages/settingsPage.cpp" line="130"/>
         <source>Only rounds what is shown.</source>
         <translation>Закръглява се само показаната стойност.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="123"/>
+        <location filename="../pages/settingsPage.cpp" line="131"/>
         <source>Constant keys</source>
         <translation>Бутони за константи</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="124"/>
+        <location filename="../pages/settingsPage.cpp" line="132"/>
         <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
         <translation>Показва в научния режим бутоните от C1 до C6 за ваши собствени числа.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>Keep the history</source>
         <translation>Запазване на хронологията</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>The history is still there after a restart.</source>
         <translation>Хронологията остава и след рестартиране.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="143"/>
         <source>Updates</source>
         <translation>Актуализации</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="137"/>
+        <location filename="../pages/settingsPage.cpp" line="145"/>
         <source>Check for updates at startup</source>
         <translation>Проверка за актуализации при стартиране</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="211"/>
+        <location filename="../pages/settingsPage.cpp" line="219"/>
         <source>About</source>
         <translation>Относно</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <location filename="../pages/settingsPage.cpp" line="227"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>Нативна компилация</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="222"/>
+        <location filename="../pages/settingsPage.cpp" line="230"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>Версия %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="236"/>
+        <location filename="../pages/settingsPage.cpp" line="244"/>
         <source>Source code</source>
         <translation>Изходен код</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="237"/>
+        <location filename="../pages/settingsPage.cpp" line="245"/>
         <source>Report a problem</source>
         <translation>Съобщаване за проблем</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <location filename="../pages/settingsPage.cpp" line="247"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>Създадено с %1, %2, %3 и %4.</translation>
     </message>
@@ -2805,76 +2816,76 @@
 <context>
     <name>UpdatePanel</name>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="22"/>
+        <location filename="../widgets/updatePanel.cpp" line="25"/>
         <source>What&apos;s new</source>
         <translation>Какво ново</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="89"/>
+        <location filename="../widgets/updatePanel.cpp" line="109"/>
         <source>You have version %1.</source>
         <translation>Инсталирана е версия %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="90"/>
-        <location filename="../widgets/updatePanel.cpp" line="95"/>
-        <location filename="../widgets/updatePanel.cpp" line="100"/>
+        <location filename="../widgets/updatePanel.cpp" line="110"/>
+        <location filename="../widgets/updatePanel.cpp" line="115"/>
+        <location filename="../widgets/updatePanel.cpp" line="120"/>
         <source>Check for updates</source>
         <translation>Проверка за актуализации</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="94"/>
+        <location filename="../widgets/updatePanel.cpp" line="114"/>
         <source>Checking for updates…</source>
         <translation>Проверява се за актуализации…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="99"/>
+        <location filename="../widgets/updatePanel.cpp" line="119"/>
         <source>You have the newest version, %1.</source>
         <translation>Инсталирана е най-новата версия, %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="104"/>
+        <location filename="../widgets/updatePanel.cpp" line="124"/>
         <source>Could not check for updates.</source>
         <translation>Проверката за актуализации не беше успешна.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="105"/>
-        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <location filename="../widgets/updatePanel.cpp" line="125"/>
+        <location filename="../widgets/updatePanel.cpp" line="150"/>
         <source>Try again</source>
         <translation>Нов опит</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <location filename="../widgets/updatePanel.cpp" line="129"/>
         <source>Version %1 is available. You have version %2.</source>
         <translation>Налична е версия %1. Инсталирана е версия %2.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="111"/>
+        <location filename="../widgets/updatePanel.cpp" line="131"/>
         <source>Update</source>
         <translation>Актуализиране</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="111"/>
-        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <location filename="../widgets/updatePanel.cpp" line="131"/>
+        <location filename="../widgets/updatePanel.cpp" line="150"/>
         <source>Download page</source>
         <translation>Страница за изтегляне</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="117"/>
+        <location filename="../widgets/updatePanel.cpp" line="137"/>
         <source>Downloading version %1…</source>
         <translation>Изтегля се версия %1…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="118"/>
+        <location filename="../widgets/updatePanel.cpp" line="138"/>
         <source>Cancel</source>
         <translation>Отказ</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="122"/>
+        <location filename="../widgets/updatePanel.cpp" line="142"/>
         <source>Version %1 is installed. Restart the calculator to use it.</source>
         <translation>Версия %1 е инсталирана. Рестартирайте калкулатора, за да я използвате.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="123"/>
+        <location filename="../widgets/updatePanel.cpp" line="143"/>
         <source>Restart</source>
         <translation>Рестартиране</translation>
     </message>
@@ -2882,32 +2893,32 @@
 <context>
     <name>Updater</name>
     <message>
-        <location filename="../update/updater.cpp" line="109"/>
+        <location filename="../update/updater.cpp" line="111"/>
         <source>The folder of the AppImage cannot be written to.</source>
         <translation>Няма права за запис в папката на файла AppImage.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="162"/>
+        <location filename="../update/updater.cpp" line="164"/>
         <source>The download was interrupted. Check your internet connection.</source>
         <translation>Изтеглянето беше прекъснато. Проверете връзката си с интернет.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="168"/>
+        <location filename="../update/updater.cpp" line="170"/>
         <source>The download could not be saved. The disk may be full.</source>
         <translation>Изтегленият файл не можа да бъде записан. Възможно е дискът да е пълен.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="182"/>
+        <location filename="../update/updater.cpp" line="184"/>
         <source>The AppImage cannot be replaced. You may not have the permission to change it.</source>
         <translation>Файлът AppImage не може да бъде заменен. Възможно е да нямате права да го променяте.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="186"/>
+        <location filename="../update/updater.cpp" line="188"/>
         <source>The download is damaged and was not installed.</source>
         <translation>Изтегленият файл е повреден и не беше инсталиран.</translation>
     </message>
     <message>
-        <location filename="../update/updater.cpp" line="190"/>
+        <location filename="../update/updater.cpp" line="192"/>
         <source>The new version could not be put in place.</source>
         <translation>Старата версия не можа да бъде заменена с новата.</translation>
     </message>

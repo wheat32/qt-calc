@@ -1,11 +1,10 @@
 #include "updatePanel.h"
 
-#include <QHBoxLayout>
+#include <QBoxLayout>
 #include <QLabel>
 #include <QProgressBar>
 #include <QPushButton>
 #include <QStyle>
-#include <QVBoxLayout>
 
 #include "../appVersion.h"
 #include "../browser.h"
@@ -13,7 +12,11 @@
 
 namespace
 {
-constexpr int PANEL_SPACING  = 8;
+constexpr int PANEL_SPACING  = 12;
+constexpr int INNER_SPACING  = 8;
+// The buttons may take this much of the width beside the text.
+constexpr double MAX_BUTTON_SHARE = 0.5;
+constexpr int BUTTON_COUNT = 2;
 constexpr int PROGRESS_STEPS = 1000;
 } // namespace
 
@@ -21,19 +24,22 @@ UpdatePanel::UpdatePanel(QWidget* parent)
     : QWidget(parent), m_text(new QLabel(this)), m_progress(new QProgressBar(this)),
       m_page(new QPushButton(tr("What's new"), this)), m_action(new QPushButton(this))
 {
-    QVBoxLayout* layout = new QVBoxLayout(this);
-    layout->setContentsMargins(0, 0, 0, 0);
-    layout->setSpacing(PANEL_SPACING);
     m_text->setWordWrap(true);
-    layout->addWidget(m_text);
     m_progress->setRange(0, PROGRESS_STEPS);
     m_progress->setTextVisible(false);
-    layout->addWidget(m_progress);
-    QHBoxLayout* buttons = new QHBoxLayout;
-    buttons->addStretch();
-    buttons->addWidget(m_page);
-    buttons->addWidget(m_action);
-    layout->addLayout(buttons);
+    QVBoxLayout* status = new QVBoxLayout;
+    status->setSpacing(INNER_SPACING);
+    status->addWidget(m_text);
+    status->addWidget(m_progress);
+    m_buttons = new QBoxLayout(QBoxLayout::LeftToRight);
+    m_buttons->setSpacing(INNER_SPACING);
+    m_buttons->addWidget(m_page, 1);
+    m_buttons->addWidget(m_action, 1);
+    m_layout = new QBoxLayout(QBoxLayout::LeftToRight, this);
+    m_layout->setContentsMargins(0, 0, 0, 0);
+    m_layout->setSpacing(PANEL_SPACING);
+    m_layout->addLayout(status, 1);
+    m_layout->addLayout(m_buttons);
 
     connect(m_page, &QPushButton::clicked, this, [this]()
     {
@@ -42,6 +48,30 @@ UpdatePanel::UpdatePanel(QWidget* parent)
     connect(m_action, &QPushButton::clicked, this, &UpdatePanel::act);
     connect(&Updater::instance(), &Updater::changed, this, &UpdatePanel::refresh);
     refresh();
+}
+
+void UpdatePanel::resizeEvent(QResizeEvent* event)
+{
+    QWidget::resizeEvent(event);
+    arrange();
+}
+
+// The buttons are beside the text like the controls of the other settings,
+// and below it over the full width where there is no room for that.
+void UpdatePanel::arrange()
+{
+    int needed = m_action->sizeHint().width();
+    if (m_page->isHidden() == false)
+    {
+        // They are equally wide.
+        needed = BUTTON_COUNT * qMax(needed, m_page->sizeHint().width()) + INNER_SPACING;
+    }
+    const auto direction = [](const bool fits)
+    {
+        return fits == true ? QBoxLayout::LeftToRight : QBoxLayout::TopToBottom;
+    };
+    m_layout->setDirection(direction(needed <= width() * MAX_BUTTON_SHARE));
+    m_buttons->setDirection(direction(needed <= width()));
 }
 
 void UpdatePanel::act()
@@ -144,4 +174,5 @@ void UpdatePanel::refresh()
     m_page->setVisible(hasRelease);
     m_progress->setVisible(updater.state() == Updater::State::Downloading);
     m_progress->setValue(qRound(updater.progress() * PROGRESS_STEPS));
+    arrange();
 }

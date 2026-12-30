@@ -62,6 +62,7 @@ void Updater::fail(const QString& error)
 void Updater::check()
 {
     if (m_state == State::Checking || m_state == State::Downloading || m_state == State::Ready) return;
+    DBG_UPDATE(QStringLiteral("Checking for updates..."));
     setState(State::Checking);
     QNetworkRequest request = requestFor(RELEASES_API_URL, CHECK_TIMEOUT_MS);
     request.setRawHeader("Accept", "application/vnd.github+json");
@@ -89,6 +90,7 @@ void Updater::onChecked(QNetworkReply* reply)
         AppVersion::embedded().fullVersion(), document.array(), RELEASES_PAGE_URL);
     if (found.has_value() == false)
     {
+        DBG_UPDATE(QStringLiteral("Up to date, nothing is newer than ") + AppVersion::embedded().fullVersion());
         setState(State::UpToDate);
         return;
     }

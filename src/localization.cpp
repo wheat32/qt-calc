@@ -247,7 +247,9 @@ void Localization::apply()
     QGuiApplication::setLayoutDirection(locale.textDirection());
     //: The name of the app.
     QGuiApplication::setApplicationDisplayName(QCoreApplication::translate("main", "Calculator"));
-    DBG_APP(QStringLiteral("Language: %1").arg(code));
+    DBG_APP(QStringLiteral("Language: %1, Qt's own texts: %2")
+                .arg(code, m_qtTranslator.filePath().isEmpty() == true ? QStringLiteral("not translated")
+                                                                       : m_qtTranslator.filePath()));
     emit changed();
 }
 

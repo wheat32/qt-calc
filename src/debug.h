@@ -19,6 +19,7 @@ inline void dbgPrint(const char* tag, const QString& message)
 
 //  Convenience macros
 
-#define DBG_APP(msg)    dbgPrint("APP    ", (msg))
-#define DBG_THEME(msg)  dbgPrint("THEME  ", (msg))
-#define DBG_UPDATE(msg) dbgPrint("UPDATE ", (msg))
+#define DBG_APP(msg)      dbgPrint("APP     ", (msg))
+#define DBG_SETTINGS(msg) dbgPrint("SETTINGS", (msg))
+#define DBG_THEME(msg)    dbgPrint("THEME   ", (msg))
+#define DBG_UPDATE(msg)   dbgPrint("UPDATE  ", (msg))

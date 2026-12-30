@@ -56,8 +56,11 @@ public:
     [[nodiscard]] bool showConstantKeys() const { return m_showConstantKeys; }
     [[nodiscard]] ConstantKey constantKey(int index) const { return m_constantKeys.value(index); }
     [[nodiscard]] bool resultInTitle() const { return m_resultInTitle; }
+    // The button in the window's header that keeps the window on top.
+    [[nodiscard]] bool showPinButton() const { return m_showPinButton; }
     [[nodiscard]] bool keepHistory() const { return m_keepHistory; }
     [[nodiscard]] bool checkForUpdates() const { return m_checkForUpdates; }
+    // Empty until the window was closed for the first time.
     [[nodiscard]] QSize windowSize() const { return m_windowSize; }
     // The units last chosen in a converter, as UnitConversion::Unit ids; empty
     // when there are none. Keyed by the converter's AppMode::id().
@@ -78,6 +81,7 @@ public:
     void setShowConstantKeys(bool value);
     void setConstantKey(int index, const ConstantKey& value);
     void setResultInTitle(bool value);
+    void setShowPinButton(bool value);
     void setKeepHistory(bool value);
     void setCheckForUpdates(bool value);
     void setWindowSize(const QSize& value);
@@ -85,6 +89,8 @@ public:
 
     // Reads the file again; settings it lacks get their defaults.
     void load();
+    // Prints every setting, for the start of the app.
+    void logLoadedConfig() const;
 
 signals:
     // A setting changed that the pages show or follow.
@@ -94,8 +100,9 @@ private:
     AppConfig();
 
     void save() const;
+    // `key` and `text` are how the log names the setting and its new value.
     template <typename T>
-    void update(T& member, const T& value);
+    void update(T& member, const T& value, const QString& key, const QString& text);
 
     Theme m_theme = Theme::System;
     QString m_language;
@@ -106,6 +113,7 @@ private:
     bool m_showConstantKeys = false;
     QList<ConstantKey> m_constantKeys;
     bool m_resultInTitle = false;
+    bool m_showPinButton = true;
     bool m_keepHistory = true;
     bool m_checkForUpdates = true;
     QSize m_windowSize;
