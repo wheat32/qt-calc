@@ -1,0 +1,2924 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="am" sourcelanguage="en">
+<context>
+    <name>Browser</name>
+    <message>
+        <location filename="../browser.h" line="23"/>
+        <source>Open Manually</source>
+        <translation>በእጅ ክፈት</translation>
+    </message>
+    <message>
+        <location filename="../browser.h" line="24"/>
+        <source>Your browser could not be opened. Visit this page:
+
+%1</source>
+        <translation>አሳሽዎን መክፈት አልተቻለም። ይህን ገጽ ይጎብኙ፦
+
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>CalcPage</name>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="60"/>
+        <source>Cannot divide by zero</source>
+        <translation>በዜሮ ማካፈል አይቻልም</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="63"/>
+        <source>Result is undefined</source>
+        <translation>ውጤቱ አልተበየነም</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="66"/>
+        <source>Invalid input</source>
+        <translation>ልክ ያልሆነ ግቤት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="70"/>
+        <source>Overflow</source>
+        <extracomment>Shown in place of a result that is too large.</extracomment>
+        <translation>ከመጠን በላይ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="81"/>
+        <source>Copy</source>
+        <translation>ቅዳ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="87"/>
+        <source>Paste</source>
+        <translation>ለጥፍ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="96"/>
+        <source>Undo</source>
+        <translation>ቀልብስ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="99"/>
+        <source>Redo</source>
+        <translation>ድገም</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="122"/>
+        <source>Clear all memory</source>
+        <translation>ሁሉንም ማህደረ ትውስታ አጽዳ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="124"/>
+        <source>Memory recall</source>
+        <translation>ከማህደረ ትውስታ አምጣ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="126"/>
+        <source>Memory add</source>
+        <translation>ወደ ማህደረ ትውስታ ደምር</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="127"/>
+        <source>Memory subtract</source>
+        <translation>ከማህደረ ትውስታ ቀንስ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="128"/>
+        <source>Memory store</source>
+        <translation>በማህደረ ትውስታ አስቀምጥ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="129"/>
+        <source>Show memory</source>
+        <translation>ማህደረ ትውስታን አሳይ</translation>
+    </message>
+</context>
+<context>
+    <name>CalculatorPage</name>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="61"/>
+        <source>Sine</source>
+        <translation>ሳይን</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="61"/>
+        <source>Arcsine</source>
+        <translation>አርክሳይን</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="62"/>
+        <source>Hyperbolic sine</source>
+        <translation>ሃይፐርቦሊክ ሳይን</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="63"/>
+        <source>Inverse hyperbolic sine</source>
+        <translation>ግልብጥ ሃይፐርቦሊክ ሳይን</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="66"/>
+        <source>Cosine</source>
+        <translation>ኮሳይን</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="66"/>
+        <source>Arccosine</source>
+        <translation>አርክኮሳይን</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="67"/>
+        <source>Hyperbolic cosine</source>
+        <translation>ሃይፐርቦሊክ ኮሳይን</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="68"/>
+        <source>Inverse hyperbolic cosine</source>
+        <translation>ግልብጥ ሃይፐርቦሊክ ኮሳይን</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="71"/>
+        <source>Tangent</source>
+        <translation>ታንጀንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="71"/>
+        <source>Arctangent</source>
+        <translation>አርክታንጀንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="72"/>
+        <source>Hyperbolic tangent</source>
+        <translation>ሃይፐርቦሊክ ታንጀንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="73"/>
+        <source>Inverse hyperbolic tangent</source>
+        <translation>ግልብጥ ሃይፐርቦሊክ ታንጀንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="76"/>
+        <source>Secant</source>
+        <translation>ሴካንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="76"/>
+        <source>Arcsecant</source>
+        <translation>አርክሴካንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="77"/>
+        <source>Hyperbolic secant</source>
+        <translation>ሃይፐርቦሊክ ሴካንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="78"/>
+        <source>Inverse hyperbolic secant</source>
+        <translation>ግልብጥ ሃይፐርቦሊክ ሴካንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="81"/>
+        <source>Cosecant</source>
+        <translation>ኮሴካንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="81"/>
+        <source>Arccosecant</source>
+        <translation>አርክኮሴካንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="82"/>
+        <source>Hyperbolic cosecant</source>
+        <translation>ሃይፐርቦሊክ ኮሴካንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="83"/>
+        <source>Inverse hyperbolic cosecant</source>
+        <translation>ግልብጥ ሃይፐርቦሊክ ኮሴካንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="87"/>
+        <source>Cotangent</source>
+        <translation>ኮታንጀንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="87"/>
+        <source>Arccotangent</source>
+        <translation>አርክኮታንጀንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="88"/>
+        <source>Hyperbolic cotangent</source>
+        <translation>ሃይፐርቦሊክ ኮታንጀንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="89"/>
+        <source>Inverse hyperbolic cotangent</source>
+        <translation>ግልብጥ ሃይፐርቦሊክ ኮታንጀንት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="207"/>
+        <source>Positive or negative</source>
+        <translation>አዎንታዊ ወይም አሉታዊ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="215"/>
+        <source>Decimal separator</source>
+        <translation>የአስርዮሽ ነጥብ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="221"/>
+        <source>Divide by</source>
+        <translation>ሲካፈል</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="223"/>
+        <source>Multiply by</source>
+        <translation>ሲባዛ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="225"/>
+        <source>Minus</source>
+        <translation>ሲቀነስ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="227"/>
+        <source>Plus</source>
+        <translation>ሲደመር</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="229"/>
+        <source>Equals</source>
+        <translation>እኩል ይሆናል</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="238"/>
+        <source>Percent</source>
+        <translation>በመቶኛ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="249"/>
+        <source>Clear entry</source>
+        <translation>ግቤትን አጽዳ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="254"/>
+        <location filename="../pages/calculatorPage.cpp" line="308"/>
+        <location filename="../pages/calculatorPage.cpp" line="527"/>
+        <source>Clear</source>
+        <translation>አጽዳ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="256"/>
+        <location filename="../pages/calculatorPage.cpp" line="309"/>
+        <source>Backspace</source>
+        <translation>የኋሊት ደምሳሽ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="263"/>
+        <location filename="../pages/calculatorPage.cpp" line="322"/>
+        <source>Reciprocal</source>
+        <translation>ተገላቢጦሽ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="265"/>
+        <location filename="../pages/calculatorPage.cpp" line="318"/>
+        <source>Square</source>
+        <extracomment>The key that multiplies a number by itself.</extracomment>
+        <translation>ስኩዌር</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="266"/>
+        <location filename="../pages/calculatorPage.cpp" line="336"/>
+        <source>Square root</source>
+        <translation>ስኩዌር ሩት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="287"/>
+        <source>More functions on the keys below</source>
+        <translation>ከታች ባሉት ቁልፎች ላይ ተጨማሪ ፈንክሽኖች</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="294"/>
+        <source>Pi</source>
+        <translation>ፓይ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="299"/>
+        <source>Euler&apos;s number</source>
+        <translation>የኦይለር ቁጥር</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="317"/>
+        <source>Cube</source>
+        <extracomment>The key for the third power of a number.</extracomment>
+        <translation>ኪዩብ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="323"/>
+        <location filename="../pages/calculatorPage.cpp" line="602"/>
+        <source>Absolute value</source>
+        <translation>ፍጹም ዋጋ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="325"/>
+        <source>Exponent of ten</source>
+        <translation>የአስር አርቢ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="332"/>
+        <source>Modulo</source>
+        <translation>ሞዱሎ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="336"/>
+        <source>Cube root</source>
+        <translation>ኪዩብ ሩት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="342"/>
+        <source>Left parenthesis</source>
+        <translation>ግራ ቅንፍ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="348"/>
+        <source>Right parenthesis</source>
+        <translation>ቀኝ ቅንፍ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="355"/>
+        <source>Factorial</source>
+        <translation>ፋክቶሪያል</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="359"/>
+        <source>x to the power of y</source>
+        <translation>x በ y ኃይል</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="359"/>
+        <source>y root of x</source>
+        <translation>የ x y-ኛ ሩት</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="365"/>
+        <source>Ten to the power of x</source>
+        <translation>አስር በ x ኃይል</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="366"/>
+        <source>Two to the power of x</source>
+        <translation>ሁለት በ x ኃይል</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="371"/>
+        <source>Logarithm</source>
+        <translation>ሎጋሪዝም</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="371"/>
+        <source>Logarithm of x to base y</source>
+        <translation>የ x ሎጋሪዝም በመሠረት y</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="382"/>
+        <source>Natural logarithm</source>
+        <translation>ተፈጥሯዊ ሎጋሪዝም</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="383"/>
+        <source>e to the power of x</source>
+        <translation>e በ x ኃይል</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="396"/>
+        <source>Scientific notation</source>
+        <translation>ሳይንሳዊ አጻጻፍ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="407"/>
+        <source>Trigonometry</source>
+        <translation>ትሪጎኖሜትሪ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="410"/>
+        <source>Function</source>
+        <extracomment>Opens a menu with more mathematical functions.</extracomment>
+        <translation>ፈንክሽኖች</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="412"/>
+        <source>Constants</source>
+        <translation>ቋሚዎች</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="487"/>
+        <source>%1: %2</source>
+        <translation>%1፦ %2</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="488"/>
+        <source>%1: empty, click to store a number</source>
+        <translation>%1፦ ባዶ፣ ቁጥር ለማስቀመጥ ጠቅ ያድርጉ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="498"/>
+        <source>Store %1</source>
+        <translation>%1ን አስቀምጥ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="503"/>
+        <source>Choose from the constants…</source>
+        <translation>ከቋሚዎቹ ምረጥ…</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="513"/>
+        <source>Rename…</source>
+        <translation>ዳግም ሰይም…</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="516"/>
+        <source>Rename Key</source>
+        <translation>ቁልፍን ዳግም ሰይም</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="517"/>
+        <source>Name:</source>
+        <translation>ስም፦</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="520"/>
+        <source>Rename</source>
+        <translation>ዳግም ሰይም</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="521"/>
+        <source>Cancel</source>
+        <translation>ይቅር</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="564"/>
+        <source>Inverse functions</source>
+        <translation>ግልብጥ ፈንክሽኖች</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="570"/>
+        <source>Hyperbolic functions</source>
+        <translation>ሃይፐርቦሊክ ፈንክሽኖች</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="603"/>
+        <source>Round down</source>
+        <translation>ወደ ታች አጠጋጋ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="604"/>
+        <source>Round up</source>
+        <translation>ወደ ላይ አጠጋጋ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="605"/>
+        <source>Random number</source>
+        <translation>የዘፈቀደ ቁጥር</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="610"/>
+        <source>Decimal degrees to degrees, minutes and seconds</source>
+        <translation>ከአስርዮሽ ዲግሪ ወደ ዲግሪ፣ ደቂቃ እና ሰከንድ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="611"/>
+        <source>Degrees, minutes and seconds to decimal degrees</source>
+        <translation>ከዲግሪ፣ ደቂቃ እና ሰከንድ ወደ አስርዮሽ ዲግሪ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="718"/>
+        <source>Angles in degrees</source>
+        <translation>ማዕዘኖች በዲግሪ</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="723"/>
+        <source>Angles in radians</source>
+        <translation>ማዕዘኖች በራዲያን</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="728"/>
+        <source>Angles in gradians</source>
+        <translation>ማዕዘኖች በግራዲያን</translation>
+    </message>
+</context>
+<context>
+    <name>ConstantPicker</name>
+    <message>
+        <location filename="../widgets/constantPicker.cpp" line="112"/>
+        <source>Constants</source>
+        <translation>ቋሚዎች</translation>
+    </message>
+    <message>
+        <location filename="../widgets/constantPicker.cpp" line="117"/>
+        <source>Search constants</source>
+        <translation>ቋሚዎችን ፈልግ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/constantPicker.cpp" line="178"/>
+        <source>No constants found.</source>
+        <translation>ምንም ቋሚዎች አልተገኙም።</translation>
+    </message>
+</context>
+<context>
+    <name>Constants</name>
+    <message>
+        <location filename="../math/constants.cpp" line="9"/>
+        <source>Mathematics</source>
+        <translation>ሂሳብ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="10"/>
+        <source>Universal</source>
+        <translation>ሁለንተናዊ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="11"/>
+        <source>Electromagnetism</source>
+        <translation>ኤሌክትሮማግኔቲዝም</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="12"/>
+        <source>Atomic and nuclear</source>
+        <translation>አቶማዊ እና ኑክሌር</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="13"/>
+        <source>Thermodynamics</source>
+        <translation>ቴርሞዳይናሚክስ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="14"/>
+        <source>Gravitation and astronomy</source>
+        <translation>ስበት እና ሥነ ፈለክ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="19"/>
+        <source>Pi</source>
+        <translation>ፓይ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="21"/>
+        <source>Euler&apos;s number</source>
+        <translation>የኦይለር ቁጥር</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="23"/>
+        <source>Golden ratio</source>
+        <translation>ወርቃማ ምጥጥን</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="25"/>
+        <source>Euler-Mascheroni constant</source>
+        <translation>የኦይለር-ማስኬሮኒ ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="27"/>
+        <source>Square root of 2</source>
+        <translation>የ2 ስኩዌር ሩት</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="30"/>
+        <source>Speed of light in vacuum</source>
+        <translation>የብርሃን ፍጥነት በባዶ ቦታ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="31"/>
+        <source>Planck constant</source>
+        <translation>የፕላንክ ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="32"/>
+        <source>Reduced Planck constant</source>
+        <translation>የተቀነሰ የፕላንክ ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="34"/>
+        <source>Planck length</source>
+        <translation>የፕላንክ ርዝመት</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="35"/>
+        <source>Planck mass</source>
+        <translation>የፕላንክ ግዝፈት</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="36"/>
+        <source>Planck time</source>
+        <translation>የፕላንክ ጊዜ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="38"/>
+        <source>Elementary charge</source>
+        <translation>መሠረታዊ ቻርጅ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="39"/>
+        <source>Vacuum permittivity</source>
+        <translation>የባዶ ቦታ ፐርሚቲቪቲ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="40"/>
+        <source>Vacuum permeability</source>
+        <translation>የባዶ ቦታ ፐርሚያቢሊቲ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="41"/>
+        <source>Impedance of vacuum</source>
+        <translation>የባዶ ቦታ ኢምፔዳንስ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="42"/>
+        <source>Conductance quantum</source>
+        <translation>የኮንዳክታንስ ኳንተም</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="44"/>
+        <source>Magnetic flux quantum</source>
+        <translation>የማግኔቲክ ፍለክስ ኳንተም</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="46"/>
+        <source>Josephson constant</source>
+        <translation>የጆሴፍሰን ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="48"/>
+        <source>Von Klitzing constant</source>
+        <translation>የፎን ክሊትዚንግ ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="51"/>
+        <source>Fine-structure constant</source>
+        <translation>የረቂቅ መዋቅር ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="52"/>
+        <source>Electron mass</source>
+        <translation>የኤሌክትሮን ግዝፈት</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="53"/>
+        <source>Proton mass</source>
+        <translation>የፕሮቶን ግዝፈት</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="54"/>
+        <source>Neutron mass</source>
+        <translation>የኒውትሮን ግዝፈት</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="55"/>
+        <source>Atomic mass constant</source>
+        <translation>የአቶም ግዝፈት ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="56"/>
+        <source>Bohr radius</source>
+        <translation>የቦር ሬዲየስ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="57"/>
+        <source>Bohr magneton</source>
+        <translation>የቦር ማግኔቶን</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="58"/>
+        <source>Rydberg constant</source>
+        <translation>የሪድበርግ ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="59"/>
+        <source>Electronvolt</source>
+        <translation>ኤሌክትሮንቮልት</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="61"/>
+        <source>Avogadro constant</source>
+        <translation>የአቮጋድሮ ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="62"/>
+        <source>Boltzmann constant</source>
+        <translation>የቦልትዝማን ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="63"/>
+        <source>Molar gas constant</source>
+        <translation>የሞላር ጋዝ ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="65"/>
+        <source>Faraday constant</source>
+        <translation>የፋራዴይ ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="66"/>
+        <source>Stefan-Boltzmann constant</source>
+        <translation>የስቴፋን-ቦልትዝማን ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="68"/>
+        <source>Wien wavelength displacement constant</source>
+        <translation>የዊን የሞገድ ርዝመት ሽግሽግ ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="70"/>
+        <source>Standard atmosphere</source>
+        <translation>መደበኛ የከባቢ አየር ግፊት</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="72"/>
+        <source>Gravitational constant</source>
+        <translation>የስበት ቋሚ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="73"/>
+        <source>Standard gravity</source>
+        <translation>መደበኛ የስበት ፍጥንጥነት</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="74"/>
+        <source>Astronomical unit</source>
+        <translation>የሥነ ፈለክ አሃድ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="75"/>
+        <source>Light-year</source>
+        <translation>የብርሃን ዓመት</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="76"/>
+        <source>Parsec</source>
+        <translation>ፓርሴክ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="77"/>
+        <source>Nominal solar radius</source>
+        <translation>የፀሐይ ስመ ሬዲየስ</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="78"/>
+        <source>Nominal Earth equatorial radius</source>
+        <translation>የምድር ወገብ ስመ ሬዲየስ</translation>
+    </message>
+</context>
+<context>
+    <name>ConverterPage</name>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="64"/>
+        <source>First unit</source>
+        <extracomment>The unit of the first of two values.</extracomment>
+        <translation>የመጀመሪያው አሃድ</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="66"/>
+        <source>Second unit</source>
+        <extracomment>The unit of the second of two values, not the unit of time.</extracomment>
+        <translation>ሁለተኛው አሃድ</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="150"/>
+        <source>Swap units</source>
+        <translation>አሃዶችን አቀያይር</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="152"/>
+        <source>Clear entry</source>
+        <translation>ግቤትን አጽዳ</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="156"/>
+        <source>Backspace</source>
+        <translation>የኋሊት ደምሳሽ</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="170"/>
+        <source>Positive or negative</source>
+        <translation>አዎንታዊ ወይም አሉታዊ</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="181"/>
+        <source>Decimal separator</source>
+        <translation>የአስርዮሽ ነጥብ</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="250"/>
+        <source>About equal to %1</source>
+        <extracomment>%1 is the same value in other units: &quot;0.3 m 12 in&quot;.</extracomment>
+        <translation>በግምት ከ%1 ጋር እኩል ነው</translation>
+    </message>
+</context>
+<context>
+    <name>DatePage</name>
+    <message>
+        <location filename="../pages/datePage.cpp" line="78"/>
+        <source>Difference between dates</source>
+        <translation>በቀናት መካከል ያለ ልዩነት</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="79"/>
+        <source>Add or subtract time</source>
+        <translation>ጊዜ ደምር ወይም ቀንስ</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="80"/>
+        <source>What to calculate</source>
+        <translation>ምን እንደሚሰላ</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="110"/>
+        <location filename="../pages/datePage.cpp" line="113"/>
+        <location filename="../pages/datePage.cpp" line="135"/>
+        <location filename="../pages/datePage.cpp" line="136"/>
+        <source>From</source>
+        <extracomment>The first of two dates.</extracomment>
+        <translation>ከ</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="112"/>
+        <location filename="../pages/datePage.cpp" line="114"/>
+        <source>To</source>
+        <extracomment>The second of two dates.</extracomment>
+        <translation>እስከ</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="119"/>
+        <source>Difference</source>
+        <extracomment>The time between two dates.</extracomment>
+        <translation>ልዩነት</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="139"/>
+        <source>Add</source>
+        <extracomment>Adds years, months and days to a date.</extracomment>
+        <translation>ደምር</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="141"/>
+        <source>Subtract</source>
+        <extracomment>Takes years, months and days off a date.</extracomment>
+        <translation>ቀንስ</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="142"/>
+        <source>Add or subtract</source>
+        <translation>ደምር ወይም ቀንስ</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="159"/>
+        <source>Years</source>
+        <translation>ዓመታት</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="160"/>
+        <source>Months</source>
+        <translation>ወራት</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="161"/>
+        <source>Days</source>
+        <translation>ቀናት</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="166"/>
+        <source>Date</source>
+        <translation>ቀን</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="180"/>
+        <source>1 year</source>
+        <translation>1 ዓመት</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="180"/>
+        <source>%n years</source>
+        <translation>
+            <numerusform>%n ዓመት</numerusform>
+            <numerusform>%n ዓመታት</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="184"/>
+        <source>1 month</source>
+        <translation>1 ወር</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="184"/>
+        <source>%n months</source>
+        <translation>
+            <numerusform>%n ወር</numerusform>
+            <numerusform>%n ወራት</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="188"/>
+        <source>1 week</source>
+        <translation>1 ሳምንት</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="188"/>
+        <source>%n weeks</source>
+        <translation>
+            <numerusform>%n ሳምንት</numerusform>
+            <numerusform>%n ሳምንታት</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="192"/>
+        <source>1 day</source>
+        <translation>1 ቀን</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="192"/>
+        <source>%n days</source>
+        <translation>
+            <numerusform>%n ቀን</numerusform>
+            <numerusform>%n ቀናት</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="195"/>
+        <source>Same dates</source>
+        <translation>ተመሳሳይ ቀናት</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="195"/>
+        <source>, </source>
+        <comment>between the parts of a duration</comment>
+        <translation>፣ </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="198"/>
+        <source>%L1 days</source>
+        <translation>%L1 ቀናት</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="204"/>
+        <source>This date is out of range</source>
+        <translation>ይህ ቀን ከክልል ውጭ ነው</translation>
+    </message>
+</context>
+<context>
+    <name>ExpressionPage</name>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="83"/>
+        <source>Functions</source>
+        <extracomment>Opens a menu with every mathematical function.</extracomment>
+        <translation>ፈንክሽኖች</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="84"/>
+        <source>Constants</source>
+        <translation>ቋሚዎች</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="100"/>
+        <source>Type a calculation</source>
+        <translation>ስሌት ይተይቡ</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="101"/>
+        <source>Calculation</source>
+        <translation>ስሌት</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="169"/>
+        <source>Clear</source>
+        <translation>አጽዳ</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="174"/>
+        <source>Backspace</source>
+        <translation>የኋሊት ደምሳሽ</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="179"/>
+        <source>Equals</source>
+        <translation>እኩል ይሆናል</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="183"/>
+        <source>The last result</source>
+        <translation>የመጨረሻው ውጤት</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="269"/>
+        <source>Unknown name: %1</source>
+        <translation>ያልታወቀ ስም፦ %1</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="273"/>
+        <source>The calculation is incomplete</source>
+        <translation>ስሌቱ አልተሟላም</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="277"/>
+        <source>This cannot be calculated</source>
+        <translation>ይህን ማስላት አይቻልም</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="436"/>
+        <source>Angles in degrees</source>
+        <translation>ማዕዘኖች በዲግሪ</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="441"/>
+        <source>Angles in radians</source>
+        <translation>ማዕዘኖች በራዲያን</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="446"/>
+        <source>Angles in gradians</source>
+        <translation>ማዕዘኖች በግራዲያን</translation>
+    </message>
+</context>
+<context>
+    <name>GraphView</name>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="63"/>
+        <source>Zoom in</source>
+        <translation>አጉላ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="64"/>
+        <source>Zoom out</source>
+        <translation>አሳንስ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="65"/>
+        <source>Reset view</source>
+        <translation>እይታን ዳግም አስጀምር</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="56"/>
+        <source>Graph</source>
+        <translation>ግራፍ</translation>
+    </message>
+</context>
+<context>
+    <name>GraphingPage</name>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="56"/>
+        <source>Remove equation</source>
+        <translation>እኩልታን አስወግድ</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="75"/>
+        <source>Enter an equation</source>
+        <translation>እኩልታ ያስገቡ</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="90"/>
+        <source>Hide equation</source>
+        <translation>እኩልታን ደብቅ</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="91"/>
+        <source>Show equation</source>
+        <translation>እኩልታን አሳይ</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="141"/>
+        <source>Such as y = x^2 or x^2 + y^2 = 9</source>
+        <translation>ለምሳሌ y = x^2 ወይም x^2 + y^2 = 9</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="290"/>
+        <source>This is not an equation</source>
+        <translation>ይህ እኩልታ አይደለም</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="294"/>
+        <source>Unknown name: %1</source>
+        <translation>ያልታወቀ ስም፦ %1</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="331"/>
+        <source>Angles in radians</source>
+        <translation>ማዕዘኖች በራዲያን</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="336"/>
+        <source>Angles in degrees</source>
+        <translation>ማዕዘኖች በዲግሪ</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="341"/>
+        <source>Angles in gradians</source>
+        <translation>ማዕዘኖች በግራዲያን</translation>
+    </message>
+</context>
+<context>
+    <name>Localization</name>
+    <message>
+        <location filename="../localization.cpp" line="23"/>
+        <source>Afrikaans</source>
+        <translation>አፍሪካንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="24"/>
+        <source>Albanian</source>
+        <translation>አልባንያንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="25"/>
+        <source>Amharic</source>
+        <translation>አማርኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="26"/>
+        <source>Arabic</source>
+        <translation>ዓረብኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="27"/>
+        <source>Armenian</source>
+        <translation>አርሜንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="28"/>
+        <source>Azerbaijani</source>
+        <translation>አዘርባጃንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="29"/>
+        <source>Basque</source>
+        <translation>ባስክኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="30"/>
+        <source>Belarusian</source>
+        <translation>ቤላራሻኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="31"/>
+        <source>Bengali</source>
+        <translation>ቤንጋሊኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="32"/>
+        <source>Bosnian</source>
+        <translation>ቦስኒያንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="33"/>
+        <source>Bulgarian</source>
+        <translation>ቡልጋሪኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="34"/>
+        <source>Burmese</source>
+        <translation>ቡርማኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="35"/>
+        <source>Catalan</source>
+        <translation>ካታላንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="36"/>
+        <source>Chinese (Hong Kong)</source>
+        <translation>ቻይንኛ (ሆንግ ኮንግ)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="37"/>
+        <source>Chinese (Simplified)</source>
+        <translation>ቻይንኛ (ቀለል ያለ)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="38"/>
+        <source>Chinese (Traditional)</source>
+        <translation>ቻይንኛ (ባህላዊ)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="39"/>
+        <source>Croatian</source>
+        <translation>ክሮሽያንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="40"/>
+        <source>Czech</source>
+        <translation>ቼክኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="41"/>
+        <source>Danish</source>
+        <translation>ዴኒሽ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="42"/>
+        <source>Dutch</source>
+        <translation>ደች</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="43"/>
+        <source>English (United Kingdom)</source>
+        <translation>እንግሊዝኛ (ዩናይትድ ኪንግደም)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="44"/>
+        <source>English (United States)</source>
+        <translation>እንግሊዝኛ (ዩናይትድ ስቴትስ)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="45"/>
+        <source>Esperanto</source>
+        <translation>ኤስፐራንቶ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="46"/>
+        <source>Estonian</source>
+        <translation>ኢስቶኒያንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="47"/>
+        <source>Filipino</source>
+        <translation>ፊሊፒንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="48"/>
+        <source>Finnish</source>
+        <translation>ፊንላንድኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="49"/>
+        <source>French</source>
+        <translation>ፈረንሳይኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="50"/>
+        <source>French (Canada)</source>
+        <translation>ፈረንሳይኛ (ካናዳ)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="51"/>
+        <source>Galician</source>
+        <translation>ጋሊሺያንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="52"/>
+        <source>Georgian</source>
+        <translation>ጆርጂያንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="53"/>
+        <source>German</source>
+        <translation>ጀርመንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="54"/>
+        <source>German (Switzerland)</source>
+        <translation>ጀርመንኛ (ስዊዘርላንድ)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="55"/>
+        <source>Greek</source>
+        <translation>ግሪክኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="56"/>
+        <source>Gujarati</source>
+        <translation>ጉጃርቲኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="57"/>
+        <source>Hebrew</source>
+        <translation>ዕብራይስጥ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="58"/>
+        <source>Hindi</source>
+        <translation>ሕንድኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="59"/>
+        <source>Hungarian</source>
+        <translation>ሀንጋሪኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="60"/>
+        <source>Icelandic</source>
+        <translation>አይስላንድኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="61"/>
+        <source>Indonesian</source>
+        <translation>ኢንዶኔዥያኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="62"/>
+        <source>Irish</source>
+        <translation>አየርላንድኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="63"/>
+        <source>Italian</source>
+        <translation>ጣሊያንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="64"/>
+        <source>Japanese</source>
+        <translation>ጃፓንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="65"/>
+        <source>Kannada</source>
+        <translation>ካናዳ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="66"/>
+        <source>Kazakh</source>
+        <translation>ካዛክኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="67"/>
+        <source>Khmer</source>
+        <translation>ክመር</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="68"/>
+        <source>Korean</source>
+        <translation>ኮሪያኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="69"/>
+        <source>Latvian</source>
+        <translation>ላትቪያኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="70"/>
+        <source>Lithuanian</source>
+        <translation>ሊቱዌንያኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="71"/>
+        <source>Macedonian</source>
+        <translation>ሜቄዶንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="72"/>
+        <source>Malay</source>
+        <translation>ማላይ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="73"/>
+        <source>Malayalam</source>
+        <translation>ማላያላም</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="74"/>
+        <source>Marathi</source>
+        <translation>ማራቲ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="75"/>
+        <source>Mongolian</source>
+        <translation>ሞንጎሊያኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="76"/>
+        <source>Nepali</source>
+        <translation>ኔፓሊኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="77"/>
+        <source>Norwegian Bokmål</source>
+        <translation>የኖርዌይ ቦክማል</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="78"/>
+        <source>Norwegian Nynorsk</source>
+        <translation>የኖርዌይ ናይኖርስክ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="79"/>
+        <source>Persian</source>
+        <translation>ፐርሺያኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="80"/>
+        <source>Polish</source>
+        <translation>ፖሊሽ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="81"/>
+        <source>Portuguese (Brazil)</source>
+        <translation>ፖርቹጋልኛ (ብራዚል)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="82"/>
+        <source>Portuguese (Portugal)</source>
+        <translation>ፖርቹጋልኛ (ፖርቱጋል)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="83"/>
+        <source>Punjabi</source>
+        <translation>ፑንጃብኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="84"/>
+        <source>Romanian</source>
+        <translation>ሮማኒያኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="85"/>
+        <source>Russian</source>
+        <translation>ራሽያኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="86"/>
+        <source>Serbian</source>
+        <translation>ሰርብያኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="87"/>
+        <source>Serbian (Latin)</source>
+        <translation>ሰርብያኛ (ላቲን)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="88"/>
+        <source>Sinhala</source>
+        <translation>ሲንሃላ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="89"/>
+        <source>Slovak</source>
+        <translation>ስሎቫክኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="90"/>
+        <source>Slovenian</source>
+        <translation>ስሎቬንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="91"/>
+        <source>Spanish</source>
+        <translation>ስፓኒሽ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="92"/>
+        <source>Spanish (Latin America)</source>
+        <translation>ስፓኒሽ (ላቲን አሜሪካ)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="93"/>
+        <source>Swahili</source>
+        <translation>ስዋሂሊኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="94"/>
+        <source>Swedish</source>
+        <translation>ስዊድንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="95"/>
+        <source>Tamil</source>
+        <translation>ታሚል</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="96"/>
+        <source>Telugu</source>
+        <translation>ተሉጉ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="97"/>
+        <source>Thai</source>
+        <translation>ታይ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="98"/>
+        <source>Turkish</source>
+        <translation>ቱርክኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="99"/>
+        <source>Ukrainian</source>
+        <translation>ዩክሬንኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="100"/>
+        <source>Urdu</source>
+        <translation>ኡርዱኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="101"/>
+        <source>Uzbek</source>
+        <translation>ኡዝቤክኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="102"/>
+        <source>Vietnamese</source>
+        <translation>ቪየትናምኛ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="103"/>
+        <source>Welsh</source>
+        <translation>ዌልሽ</translation>
+    </message>
+</context>
+<context>
+    <name>MainWindow</name>
+    <message>
+        <location filename="../mainWindow.cpp" line="138"/>
+        <source>Open menu</source>
+        <translation>ምናሌን ክፈት</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="139"/>
+        <source>Keep on top</source>
+        <translation>ከላይ አቆይ</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="140"/>
+        <source>Undo</source>
+        <translation>ቀልብስ</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="141"/>
+        <source>Redo</source>
+        <translation>ድገም</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="142"/>
+        <source>History</source>
+        <translation>ታሪክ</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="328"/>
+        <source>Update to version %1</source>
+        <translation>ወደ ስሪት %1 አዘምን</translation>
+    </message>
+</context>
+<context>
+    <name>ModeInfo</name>
+    <message>
+        <location filename="../modeInfo.cpp" line="12"/>
+        <source>Volume</source>
+        <translation>ይዘት</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="15"/>
+        <source>Length</source>
+        <translation>ርዝመት</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="18"/>
+        <source>Weight and mass</source>
+        <translation>ክብደት እና ግዝፈት</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="21"/>
+        <source>Temperature</source>
+        <translation>የሙቀት መጠን</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="24"/>
+        <source>Energy</source>
+        <translation>ኢነርጂ</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="27"/>
+        <source>Area</source>
+        <translation>ስፋት</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="30"/>
+        <source>Speed</source>
+        <translation>ፍጥነት</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="33"/>
+        <source>Time</source>
+        <translation>ጊዜ</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="37"/>
+        <source>Power</source>
+        <extracomment>Power as in watts.</extracomment>
+        <translation>ኃይል</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="41"/>
+        <source>Data</source>
+        <extracomment>Amounts of data, as in megabytes.</extracomment>
+        <translation>ውሂብ</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="44"/>
+        <source>Pressure</source>
+        <translation>ግፊት</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="47"/>
+        <source>Angle</source>
+        <translation>ማዕዘን</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="104"/>
+        <source>Standard</source>
+        <extracomment>The calculator mode for everyday calculations.</extracomment>
+        <translation>መደበኛ</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="107"/>
+        <source>Scientific</source>
+        <translation>ሳይንሳዊ</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="111"/>
+        <source>Expression</source>
+        <extracomment>The calculator mode for typing whole expressions such as 2*(3+4).</extracomment>
+        <translation>የሂሳብ አገላለጽ</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="114"/>
+        <source>Graphing</source>
+        <translation>ግራፍ መሥሪያ</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="117"/>
+        <source>Programmer</source>
+        <translation>ፕሮግራመር</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="120"/>
+        <source>Date calculation</source>
+        <translation>የቀን ስሌት</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="123"/>
+        <source>Statistics</source>
+        <translation>ስታቲስቲክስ</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="129"/>
+        <source>Settings</source>
+        <translation>ቅንብሮች</translation>
+    </message>
+</context>
+<context>
+    <name>NavigationPane</name>
+    <message>
+        <location filename="../widgets/navigationPane.cpp" line="125"/>
+        <source>Close menu</source>
+        <translation>ምናሌን ዝጋ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/navigationPane.cpp" line="143"/>
+        <source>Calculator</source>
+        <translation>ካልኩሌተር</translation>
+    </message>
+    <message>
+        <location filename="../widgets/navigationPane.cpp" line="150"/>
+        <source>Converter</source>
+        <translation>መለወጫ</translation>
+    </message>
+</context>
+<context>
+    <name>ProgrammerPage</name>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="65"/>
+        <source>Arithmetic shift</source>
+        <translation>አርቲሜቲክ ሽግሽግ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="66"/>
+        <source>Logical shift</source>
+        <translation>ሎጂካዊ ሽግሽግ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="67"/>
+        <source>Rotate circular shift</source>
+        <translation>ዑደታዊ ሽግሽግ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="69"/>
+        <source>Rotate through carry circular shift</source>
+        <translation>በካሪ በኩል ዑደታዊ ሽግሽግ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="152"/>
+        <source>Full keypad</source>
+        <translation>ሙሉ የቁልፍ ሰሌዳ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="154"/>
+        <source>Bit toggling keypad</source>
+        <translation>ቢት መቀያየሪያ የቁልፍ ሰሌዳ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="198"/>
+        <source>Show memory</source>
+        <translation>ማህደረ ትውስታን አሳይ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="157"/>
+        <source>Bitwise</source>
+        <translation>በቢት ደረጃ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="158"/>
+        <source>Bit shift</source>
+        <translation>የቢት ሽግሽግ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="180"/>
+        <source>Hexadecimal</source>
+        <translation>ሄክሳዴሲማል</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="182"/>
+        <source>Decimal</source>
+        <extracomment>The number system with ten digits.</extracomment>
+        <translation>ዴሲማል</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="183"/>
+        <source>Octal</source>
+        <translation>ኦክታል</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="184"/>
+        <source>Binary</source>
+        <translation>ባይነሪ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="197"/>
+        <source>Memory store</source>
+        <translation>በማህደረ ትውስታ አስቀምጥ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="279"/>
+        <location filename="../pages/programmerPage.cpp" line="479"/>
+        <source>Left shift</source>
+        <translation>ወደ ግራ ሽግሽግ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="283"/>
+        <location filename="../pages/programmerPage.cpp" line="480"/>
+        <source>Right shift</source>
+        <translation>ወደ ቀኝ ሽግሽግ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="291"/>
+        <source>Clear</source>
+        <translation>አጽዳ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="292"/>
+        <source>Backspace</source>
+        <translation>የኋሊት ደምሳሽ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="299"/>
+        <source>Left parenthesis</source>
+        <translation>ግራ ቅንፍ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="304"/>
+        <source>Right parenthesis</source>
+        <translation>ቀኝ ቅንፍ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="308"/>
+        <source>Modulo</source>
+        <translation>ሞዱሎ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="309"/>
+        <source>Divide by</source>
+        <translation>ሲካፈል</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="310"/>
+        <source>Multiply by</source>
+        <translation>ሲባዛ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="311"/>
+        <source>Minus</source>
+        <translation>ሲቀነስ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="312"/>
+        <source>Plus</source>
+        <translation>ሲደመር</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="318"/>
+        <source>Positive or negative</source>
+        <translation>አዎንታዊ ወይም አሉታዊ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="320"/>
+        <source>Decimal separator</source>
+        <translation>የአስርዮሽ ነጥብ</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="322"/>
+        <source>Equals</source>
+        <translation>እኩል ይሆናል</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="479"/>
+        <source>Rotate left</source>
+        <translation>ወደ ግራ አሽከርክር</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="480"/>
+        <source>Rotate right</source>
+        <translation>ወደ ቀኝ አሽከርክር</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="501"/>
+        <source>%L1-bit numbers</source>
+        <extracomment>The size of the numbers in the Programmer mode; %L1 is 8, 16, 32 or 64.</extracomment>
+        <translation>ባለ %L1 ቢት ቁጥሮች</translation>
+    </message>
+</context>
+<context>
+    <name>QAbstractSpinBox</name>
+    <message>
+        <location filename="../localization.cpp" line="122"/>
+        <source>&amp;Select All</source>
+        <translation>&amp;ሁሉንም ምረጥ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="124"/>
+        <source>&amp;Step up</source>
+        <extracomment>Makes the number one larger.</extracomment>
+        <translation>&amp;ጨምር</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="126"/>
+        <source>Step &amp;down</source>
+        <extracomment>Makes the number one smaller.</extracomment>
+        <translation>&amp;ቀንስ</translation>
+    </message>
+</context>
+<context>
+    <name>QLineEdit</name>
+    <message>
+        <location filename="../localization.cpp" line="113"/>
+        <source>&amp;Undo</source>
+        <extracomment>In the menu of a text field. &quot;&amp;&quot; stands before the letter that is the shortcut.</extracomment>
+        <translation>ቀ&amp;ልብስ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="114"/>
+        <source>&amp;Redo</source>
+        <translation>&amp;ድገም</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="115"/>
+        <source>Cu&amp;t</source>
+        <translation>&amp;ቁረጥ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="116"/>
+        <source>&amp;Copy</source>
+        <translation>ቅ&amp;ዳ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="117"/>
+        <source>&amp;Paste</source>
+        <translation>ለ&amp;ጥፍ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="118"/>
+        <source>Delete</source>
+        <translation>ሰርዝ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="119"/>
+        <source>Select All</source>
+        <translation>ሁሉንም ምረጥ</translation>
+    </message>
+</context>
+<context>
+    <name>QWidgetTextControl</name>
+    <message>
+        <location filename="../localization.cpp" line="120"/>
+        <source>&amp;Copy</source>
+        <translation>ቅ&amp;ዳ</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="121"/>
+        <source>Select All</source>
+        <translation>ሁሉንም ምረጥ</translation>
+    </message>
+</context>
+<context>
+    <name>SettingsPage</name>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="74"/>
+        <source>Appearance</source>
+        <translation>መልክ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="93"/>
+        <source>Language</source>
+        <translation>ቋንቋ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <source>Use system setting</source>
+        <translation>የስርዓቱን ቅንብር ተጠቀም</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="96"/>
+        <source>Light</source>
+        <extracomment>The light color theme.</extracomment>
+        <translation>ብሩህ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="98"/>
+        <source>Dark</source>
+        <extracomment>The dark color theme.</extracomment>
+        <translation>ጨለማ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="105"/>
+        <source>Theme</source>
+        <translation>ገጽታ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <source>Result in the title bar</source>
+        <translation>ውጤት በርዕስ አሞሌ ላይ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <source>Also shows it in the task switcher.</source>
+        <translation>ውጤቱን በተግባር መቀያየሪያው ላይም ያሳያል።</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
+        <source>Calculation</source>
+        <extracomment>The heading over the settings about how the app calculates.</extracomment>
+        <translation>ስሌት</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="112"/>
+        <source>Automatic</source>
+        <translation>ራስ-ሰር</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <source>Decimal places</source>
+        <translation>የአስርዮሽ ቦታዎች</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <source>Only rounds what is shown.</source>
+        <translation>የሚታየውን ብቻ ያጠጋጋል።</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="123"/>
+        <source>Constant keys</source>
+        <translation>የቋሚ ቁልፎች</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="124"/>
+        <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
+        <translation>ለራስዎ ቁጥሮች ከC1 እስከ C6 ያሉትን ቁልፎች በሳይንሳዊ ሁነታ ያሳያል።</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <source>Keep the history</source>
+        <translation>ታሪክን አቆይ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <source>The history is still there after a restart.</source>
+        <translation>ታሪኩ ዳግም ከተጀመረ በኋላም ይቆያል።</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <source>Updates</source>
+        <translation>ዝማኔዎች</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="137"/>
+        <source>Check for updates at startup</source>
+        <translation>ሲጀምር ዝማኔዎችን ፈልግ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="211"/>
+        <source>About</source>
+        <translation>ስለ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <source>Native</source>
+        <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
+        <translation>ለዚህ ስርዓት የተሠራ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="222"/>
+        <source>Version %1 (%2)</source>
+        <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
+        <translation>ስሪት %1 (%2)</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="236"/>
+        <source>Source code</source>
+        <translation>የምንጭ ኮድ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="237"/>
+        <source>Report a problem</source>
+        <translation>ችግር ሪፖርት አድርግ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <source>Made with %1, %2, %3 and %4.</source>
+        <translation>በ%1፣ %2፣ %3 እና %4 የተሠራ።</translation>
+    </message>
+</context>
+<context>
+    <name>SidePanel</name>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="26"/>
+        <source>History</source>
+        <translation>ታሪክ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="27"/>
+        <source>Memory</source>
+        <translation>ማህደረ ትውስታ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="28"/>
+        <source>There&apos;s no history yet.</source>
+        <translation>እስካሁን ምንም ታሪክ የለም።</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="28"/>
+        <source>Delete</source>
+        <translation>ሰርዝ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="29"/>
+        <source>There&apos;s nothing saved in memory.</source>
+        <translation>በማህደረ ትውስታ ምንም የተቀመጠ ነገር የለም።</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="30"/>
+        <source>Clear memory item</source>
+        <translation>የማህደረ ትውስታ ንጥልን አጽዳ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="31"/>
+        <source>Add to memory item</source>
+        <translation>ወደ ማህደረ ትውስታ ንጥል ደምር</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="32"/>
+        <source>Subtract from memory item</source>
+        <translation>ከማህደረ ትውስታ ንጥል ቀንስ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <source>Clear all history</source>
+        <translation>ሁሉንም ታሪክ አጽዳ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <source>Clear all memory</source>
+        <translation>ሁሉንም ማህደረ ትውስታ አጽዳ</translation>
+    </message>
+</context>
+<context>
+    <name>StatisticsPage</name>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="61"/>
+        <source>Add</source>
+        <extracomment>Puts the numbers typed beside it on the list.</extracomment>
+        <translation>አክል</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="46"/>
+        <source>The numbers you add are listed here.</source>
+        <translation>የሚያክሏቸው ቁጥሮች እዚህ ይዘረዘራሉ።</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="47"/>
+        <source>Remove</source>
+        <translation>አስወግድ</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <source>Clear</source>
+        <translation>አጽዳ</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <source>Copy results</source>
+        <translation>ውጤቶችን ቅዳ</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="56"/>
+        <source>One or more numbers</source>
+        <translation>አንድ ወይም ከዚያ በላይ ቁጥሮች</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="57"/>
+        <source>Numbers to add</source>
+        <translation>የሚታከሉ ቁጥሮች</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="59"/>
+        <source>Separate several numbers with spaces, or paste a column of a spreadsheet.</source>
+        <translation>ብዙ ቁጥሮችን በባዶ ቦታ ይለያዩ፣ ወይም የተመን ሉህ ዓምድ ይለጥፉ።</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="97"/>
+        <source>Count</source>
+        <translation>ብዛት</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="98"/>
+        <source>Sum</source>
+        <translation>ድምር</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="100"/>
+        <source>Mean</source>
+        <extracomment>The arithmetic mean, the average.</extracomment>
+        <translation>አማካይ</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="101"/>
+        <source>Median</source>
+        <translation>መካከለኛ</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="102"/>
+        <source>Minimum</source>
+        <translation>ዝቅተኛ</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="103"/>
+        <source>Maximum</source>
+        <translation>ከፍተኛ</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="104"/>
+        <source>Standard deviation (sample)</source>
+        <translation>መደበኛ ልይይት (ናሙና)</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="105"/>
+        <source>Standard deviation (population)</source>
+        <translation>መደበኛ ልይይት (ጠቅላላ ስብስብ)</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="106"/>
+        <source>Sum of squares</source>
+        <translation>የስኩዌሮች ድምር</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="137"/>
+        <source>“%1” is not a number.</source>
+        <translation>«%1» ቁጥር አይደለም።</translation>
+    </message>
+</context>
+<context>
+    <name>Units</name>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="24"/>
+        <source>Milliliters</source>
+        <translation>ሚሊሊትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="25"/>
+        <source>Cubic centimeters</source>
+        <translation>ኪዩቢክ ሴንቲሜትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="26"/>
+        <source>Liters</source>
+        <translation>ሊትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="27"/>
+        <source>Cubic meters</source>
+        <translation>ኪዩቢክ ሜትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="28"/>
+        <source>Teaspoons (US)</source>
+        <translation>የሻይ ማንኪያ (አሜሪካ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="29"/>
+        <source>Tablespoons (US)</source>
+        <translation>የሾርባ ማንኪያ (አሜሪካ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="30"/>
+        <source>Fluid ounces (US)</source>
+        <translation>ፈሳሽ አውንስ (አሜሪካ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="31"/>
+        <source>Cups (US)</source>
+        <translation>ኩባያ (አሜሪካ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="32"/>
+        <source>Pints (US)</source>
+        <translation>ፓይንት (አሜሪካ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="33"/>
+        <source>Quarts (US)</source>
+        <translation>ኳርት (አሜሪካ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="34"/>
+        <source>Gallons (US)</source>
+        <translation>ጋሎን (አሜሪካ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="35"/>
+        <source>Cubic inches</source>
+        <translation>ኪዩቢክ ኢንች</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="36"/>
+        <source>Cubic feet</source>
+        <translation>ኪዩቢክ ጫማ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="37"/>
+        <source>Cubic yards</source>
+        <translation>ኪዩቢክ ያርድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="38"/>
+        <source>Teaspoons (UK)</source>
+        <translation>የሻይ ማንኪያ (ብሪታንያ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="39"/>
+        <source>Tablespoons (UK)</source>
+        <translation>የሾርባ ማንኪያ (ብሪታንያ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="40"/>
+        <source>Fluid ounces (UK)</source>
+        <translation>ፈሳሽ አውንስ (ብሪታንያ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="41"/>
+        <source>Pints (UK)</source>
+        <translation>ፓይንት (ብሪታንያ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="42"/>
+        <source>Quarts (UK)</source>
+        <translation>ኳርት (ብሪታንያ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="43"/>
+        <source>Gallons (UK)</source>
+        <translation>ጋሎን (ብሪታንያ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="47"/>
+        <source>Angstroms</source>
+        <translation>አንግስትሮም</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="48"/>
+        <source>Nanometers</source>
+        <translation>ናኖሜትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="49"/>
+        <source>Microns</source>
+        <translation>ማይክሮን</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="50"/>
+        <source>Millimeters</source>
+        <translation>ሚሊሜትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="51"/>
+        <source>Centimeters</source>
+        <translation>ሴንቲሜትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="52"/>
+        <source>Meters</source>
+        <translation>ሜትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="53"/>
+        <source>Kilometers</source>
+        <translation>ኪሎሜትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="54"/>
+        <source>Inches</source>
+        <translation>ኢንች</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="55"/>
+        <source>Feet</source>
+        <translation>ጫማ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="56"/>
+        <source>Yards</source>
+        <translation>ያርድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="57"/>
+        <source>Miles</source>
+        <translation>ማይል</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="58"/>
+        <source>Nautical miles</source>
+        <translation>የባህር ማይል</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="59"/>
+        <source>Light-years</source>
+        <translation>የብርሃን ዓመት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="63"/>
+        <source>Carats</source>
+        <translation>ካራት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="64"/>
+        <source>Milligrams</source>
+        <translation>ሚሊግራም</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="65"/>
+        <source>Centigrams</source>
+        <translation>ሴንቲግራም</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="66"/>
+        <source>Decigrams</source>
+        <translation>ዴሲግራም</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="67"/>
+        <source>Grams</source>
+        <translation>ግራም</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="68"/>
+        <source>Dekagrams</source>
+        <translation>ዴካግራም</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="69"/>
+        <source>Hectograms</source>
+        <translation>ሄክቶግራም</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="70"/>
+        <source>Kilograms</source>
+        <translation>ኪሎግራም</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="71"/>
+        <source>Metric tonnes</source>
+        <translation>ሜትሪክ ቶን</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="72"/>
+        <source>Ounces</source>
+        <translation>አውንስ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="73"/>
+        <source>Pounds</source>
+        <translation>ፓውንድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="74"/>
+        <source>Stone</source>
+        <translation>ስቶን</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="75"/>
+        <source>Short tons (US)</source>
+        <translation>አጭር ቶን (አሜሪካ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="76"/>
+        <source>Long tons (UK)</source>
+        <translation>ረጅም ቶን (ብሪታንያ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="80"/>
+        <source>Celsius</source>
+        <translation>ሴልሺየስ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="81"/>
+        <source>Fahrenheit</source>
+        <translation>ፋራናይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="82"/>
+        <source>Kelvin</source>
+        <translation>ኬልቪን</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="88"/>
+        <source>Electronvolts</source>
+        <translation>ኤሌክትሮንቮልት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="89"/>
+        <source>Joules</source>
+        <translation>ጁል</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="90"/>
+        <source>Kilojoules</source>
+        <translation>ኪሎጁል</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="91"/>
+        <source>Thermal calories</source>
+        <translation>የሙቀት ካሎሪ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="92"/>
+        <source>Food calories</source>
+        <translation>የምግብ ካሎሪ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="93"/>
+        <source>Foot-pounds</source>
+        <translation>ጫማ-ፓውንድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="94"/>
+        <source>British thermal units</source>
+        <translation>የብሪታንያ የሙቀት አሃድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="95"/>
+        <source>Watt-hours</source>
+        <translation>ዋት-ሰዓት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="96"/>
+        <source>Kilowatt-hours</source>
+        <translation>ኪሎዋት-ሰዓት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="100"/>
+        <source>Square millimeters</source>
+        <translation>ስኩዌር ሚሊሜትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="101"/>
+        <source>Square centimeters</source>
+        <translation>ስኩዌር ሴንቲሜትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="102"/>
+        <source>Square meters</source>
+        <translation>ስኩዌር ሜትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="103"/>
+        <source>Hectares</source>
+        <translation>ሄክታር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="104"/>
+        <source>Square kilometers</source>
+        <translation>ስኩዌር ኪሎሜትር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="105"/>
+        <source>Square inches</source>
+        <translation>ስኩዌር ኢንች</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="106"/>
+        <source>Square feet</source>
+        <translation>ስኩዌር ጫማ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="107"/>
+        <source>Square yards</source>
+        <translation>ስኩዌር ያርድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="108"/>
+        <source>Acres</source>
+        <translation>ኤከር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="109"/>
+        <source>Square miles</source>
+        <translation>ስኩዌር ማይል</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="113"/>
+        <source>Centimeters per second</source>
+        <translation>ሴንቲሜትር በሰከንድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="114"/>
+        <source>Meters per second</source>
+        <translation>ሜትር በሰከንድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="115"/>
+        <source>Kilometers per hour</source>
+        <translation>ኪሎሜትር በሰዓት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="116"/>
+        <source>Feet per second</source>
+        <translation>ጫማ በሰከንድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="117"/>
+        <source>Miles per hour</source>
+        <translation>ማይል በሰዓት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="118"/>
+        <source>Knots</source>
+        <translation>ኖት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="120"/>
+        <source>Mach</source>
+        <extracomment>The speed of sound, at sea level and 20 °C.</extracomment>
+        <translation>ማክ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="124"/>
+        <source>Microseconds</source>
+        <translation>ማይክሮሰከንድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="125"/>
+        <source>Milliseconds</source>
+        <translation>ሚሊሰከንድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="126"/>
+        <source>Seconds</source>
+        <translation>ሰከንድ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="127"/>
+        <source>Minutes</source>
+        <translation>ደቂቃ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="128"/>
+        <source>Hours</source>
+        <translation>ሰዓት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="129"/>
+        <source>Days</source>
+        <translation>ቀናት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="130"/>
+        <source>Weeks</source>
+        <translation>ሳምንት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="131"/>
+        <source>Years</source>
+        <translation>ዓመታት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="135"/>
+        <source>Watts</source>
+        <translation>ዋት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="136"/>
+        <source>Kilowatts</source>
+        <translation>ኪሎዋት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="137"/>
+        <source>Horsepower (US)</source>
+        <translation>የፈረስ ጉልበት (አሜሪካ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="138"/>
+        <source>Horsepower (metric)</source>
+        <translation>የፈረስ ጉልበት (ሜትሪክ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="139"/>
+        <source>Foot-pounds/minute</source>
+        <translation>ጫማ-ፓውንድ በደቂቃ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="140"/>
+        <source>BTUs/minute</source>
+        <translation>የብሪታንያ የሙቀት አሃድ በደቂቃ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="144"/>
+        <source>Bits</source>
+        <translation>ቢት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="145"/>
+        <source>Nibbles</source>
+        <translation>ኒብል</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="146"/>
+        <source>Bytes</source>
+        <translation>ባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="147"/>
+        <source>Kilobits</source>
+        <translation>ኪሎቢት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="148"/>
+        <source>Kibibits</source>
+        <translation>ኪቢቢት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="149"/>
+        <source>Kilobytes</source>
+        <translation>ኪሎባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="150"/>
+        <source>Kibibytes</source>
+        <translation>ኪቢባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="151"/>
+        <source>Megabits</source>
+        <translation>ሜጋቢት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="152"/>
+        <source>Mebibits</source>
+        <translation>ሜቢቢት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="153"/>
+        <source>Megabytes</source>
+        <translation>ሜጋባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="154"/>
+        <source>Mebibytes</source>
+        <translation>ሜቢባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="155"/>
+        <source>Gigabits</source>
+        <translation>ጊጋቢት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="156"/>
+        <source>Gibibits</source>
+        <translation>ጊቢቢት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="157"/>
+        <source>Gigabytes</source>
+        <translation>ጊጋባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="158"/>
+        <source>Gibibytes</source>
+        <translation>ጊቢባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="159"/>
+        <source>Terabits</source>
+        <translation>ቴራቢት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="160"/>
+        <source>Tebibits</source>
+        <translation>ቴቢቢት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="161"/>
+        <source>Terabytes</source>
+        <translation>ቴራባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="162"/>
+        <source>Tebibytes</source>
+        <translation>ቴቢባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="163"/>
+        <source>Petabytes</source>
+        <translation>ፔታባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="164"/>
+        <source>Pebibytes</source>
+        <translation>ፔቢባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="165"/>
+        <source>Exabytes</source>
+        <translation>ኤክሳባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="166"/>
+        <source>Exbibytes</source>
+        <translation>ኤክስቢባይት</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="170"/>
+        <source>Atmospheres</source>
+        <translation>አትሞስፌር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="171"/>
+        <source>Bars</source>
+        <translation>ባር</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="172"/>
+        <source>Kilopascals</source>
+        <translation>ኪሎፓስካል</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="173"/>
+        <source>Millimeters of mercury</source>
+        <translation>ሚሊሜትር ሜርኩሪ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="174"/>
+        <source>Pascals</source>
+        <translation>ፓስካል</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="175"/>
+        <source>Pounds per square inch</source>
+        <translation>ፓውንድ በስኩዌር ኢንች</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="179"/>
+        <source>Degrees</source>
+        <translation>ዲግሪ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="180"/>
+        <source>Radians</source>
+        <translation>ራዲያን</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="181"/>
+        <source>Gradians</source>
+        <translation>ግራዲያን</translation>
+    </message>
+</context>
+<context>
+    <name>UpdatePanel</name>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="22"/>
+        <source>What&apos;s new</source>
+        <translation>ምን አዲስ ነገር አለ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="89"/>
+        <source>You have version %1.</source>
+        <translation>ያለዎት ስሪት %1 ነው።</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="90"/>
+        <location filename="../widgets/updatePanel.cpp" line="95"/>
+        <location filename="../widgets/updatePanel.cpp" line="100"/>
+        <source>Check for updates</source>
+        <translation>ዝማኔዎችን ፈልግ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="94"/>
+        <source>Checking for updates…</source>
+        <translation>ዝማኔዎችን በመፈለግ ላይ…</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="99"/>
+        <source>You have the newest version, %1.</source>
+        <translation>የቅርብ ጊዜው ስሪት %1 አለዎት።</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="104"/>
+        <source>Could not check for updates.</source>
+        <translation>ዝማኔዎችን መፈለግ አልተቻለም።</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="105"/>
+        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <source>Try again</source>
+        <translation>እንደገና ሞክር</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <source>Version %1 is available. You have version %2.</source>
+        <translation>ስሪት %1 ይገኛል። ያለዎት ስሪት %2 ነው።</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="111"/>
+        <source>Update</source>
+        <translation>አዘምን</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="111"/>
+        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <source>Download page</source>
+        <translation>የማውረጃ ገጽ</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="117"/>
+        <source>Downloading version %1…</source>
+        <translation>ስሪት %1ን በማውረድ ላይ…</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="118"/>
+        <source>Cancel</source>
+        <translation>ይቅር</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="122"/>
+        <source>Version %1 is installed. Restart the calculator to use it.</source>
+        <translation>ስሪት %1 ተጭኗል። ለመጠቀም ካልኩሌተሩን እንደገና ያስጀምሩ።</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="123"/>
+        <source>Restart</source>
+        <translation>እንደገና አስጀምር</translation>
+    </message>
+</context>
+<context>
+    <name>Updater</name>
+    <message>
+        <location filename="../update/updater.cpp" line="109"/>
+        <source>The folder of the AppImage cannot be written to.</source>
+        <translation>በAppImage አቃፊ ውስጥ መጻፍ አይቻልም።</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="162"/>
+        <source>The download was interrupted. Check your internet connection.</source>
+        <translation>ማውረዱ ተቋርጧል። የበይነመረብ ግንኙነትዎን ይፈትሹ።</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="168"/>
+        <source>The download could not be saved. The disk may be full.</source>
+        <translation>የወረደውን ፋይል ማስቀመጥ አልተቻለም። ዲስኩ ሞልቶ ሊሆን ይችላል።</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="182"/>
+        <source>The AppImage cannot be replaced. You may not have the permission to change it.</source>
+        <translation>AppImageን መተካት አይቻልም። እሱን ለመለወጥ ፈቃድ ላይኖርዎት ይችላል።</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="186"/>
+        <source>The download is damaged and was not installed.</source>
+        <translation>የወረደው ፋይል ተበላሽቷል እና አልተጫነም።</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="190"/>
+        <source>The new version could not be put in place.</source>
+        <translation>አዲሱን ስሪት በቦታው ማስቀመጥ አልተቻለም።</translation>
+    </message>
+</context>
+<context>
+    <name>main</name>
+    <message>
+        <location filename="../localization.cpp" line="249"/>
+        <source>Calculator</source>
+        <extracomment>The name of the app.</extracomment>
+        <translation>ካልኩሌተር</translation>
+    </message>
+</context>
+</TS>

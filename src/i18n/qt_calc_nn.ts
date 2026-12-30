@@ -1,0 +1,2924 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="nn" sourcelanguage="en">
+<context>
+    <name>Browser</name>
+    <message>
+        <location filename="../browser.h" line="23"/>
+        <source>Open Manually</source>
+        <translation>Opne manuelt</translation>
+    </message>
+    <message>
+        <location filename="../browser.h" line="24"/>
+        <source>Your browser could not be opened. Visit this page:
+
+%1</source>
+        <translation>Nettlesaren kunne ikkje opnast. Gå til denne sida:
+
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>CalcPage</name>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="60"/>
+        <source>Cannot divide by zero</source>
+        <translation>Kan ikkje dele på null</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="63"/>
+        <source>Result is undefined</source>
+        <translation>Resultatet er udefinert</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="66"/>
+        <source>Invalid input</source>
+        <translation>Ugyldige inndata</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="70"/>
+        <source>Overflow</source>
+        <extracomment>Shown in place of a result that is too large.</extracomment>
+        <translation>Overflyt</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="81"/>
+        <source>Copy</source>
+        <translation>Kopier</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="87"/>
+        <source>Paste</source>
+        <translation>Lim inn</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="96"/>
+        <source>Undo</source>
+        <translation>Angre</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="99"/>
+        <source>Redo</source>
+        <translation>Gjer om</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="122"/>
+        <source>Clear all memory</source>
+        <translation>Tøm heile minnet</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="124"/>
+        <source>Memory recall</source>
+        <translation>Hent frå minnet</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="126"/>
+        <source>Memory add</source>
+        <translation>Adder til minnet</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="127"/>
+        <source>Memory subtract</source>
+        <translation>Subtraher frå minnet</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="128"/>
+        <source>Memory store</source>
+        <translation>Lagre i minnet</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="129"/>
+        <source>Show memory</source>
+        <translation>Vis minnet</translation>
+    </message>
+</context>
+<context>
+    <name>CalculatorPage</name>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="61"/>
+        <source>Sine</source>
+        <translation>Sinus</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="61"/>
+        <source>Arcsine</source>
+        <translation>Arcussinus</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="62"/>
+        <source>Hyperbolic sine</source>
+        <translation>Hyperbolsk sinus</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="63"/>
+        <source>Inverse hyperbolic sine</source>
+        <translation>Invers hyperbolsk sinus</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="66"/>
+        <source>Cosine</source>
+        <translation>Cosinus</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="66"/>
+        <source>Arccosine</source>
+        <translation>Arcuscosinus</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="67"/>
+        <source>Hyperbolic cosine</source>
+        <translation>Hyperbolsk cosinus</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="68"/>
+        <source>Inverse hyperbolic cosine</source>
+        <translation>Invers hyperbolsk cosinus</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="71"/>
+        <source>Tangent</source>
+        <translation>Tangens</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="71"/>
+        <source>Arctangent</source>
+        <translation>Arcustangens</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="72"/>
+        <source>Hyperbolic tangent</source>
+        <translation>Hyperbolsk tangens</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="73"/>
+        <source>Inverse hyperbolic tangent</source>
+        <translation>Invers hyperbolsk tangens</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="76"/>
+        <source>Secant</source>
+        <translation>Sekans</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="76"/>
+        <source>Arcsecant</source>
+        <translation>Arcussekans</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="77"/>
+        <source>Hyperbolic secant</source>
+        <translation>Hyperbolsk sekans</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="78"/>
+        <source>Inverse hyperbolic secant</source>
+        <translation>Invers hyperbolsk sekans</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="81"/>
+        <source>Cosecant</source>
+        <translation>Cosekans</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="81"/>
+        <source>Arccosecant</source>
+        <translation>Arcuscosekans</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="82"/>
+        <source>Hyperbolic cosecant</source>
+        <translation>Hyperbolsk cosekans</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="83"/>
+        <source>Inverse hyperbolic cosecant</source>
+        <translation>Invers hyperbolsk cosekans</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="87"/>
+        <source>Cotangent</source>
+        <translation>Cotangens</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="87"/>
+        <source>Arccotangent</source>
+        <translation>Arcuscotangens</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="88"/>
+        <source>Hyperbolic cotangent</source>
+        <translation>Hyperbolsk cotangens</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="89"/>
+        <source>Inverse hyperbolic cotangent</source>
+        <translation>Invers hyperbolsk cotangens</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="207"/>
+        <source>Positive or negative</source>
+        <translation>Byt forteikn</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="215"/>
+        <source>Decimal separator</source>
+        <translation>Desimalskiljeteikn</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="221"/>
+        <source>Divide by</source>
+        <translation>Del på</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="223"/>
+        <source>Multiply by</source>
+        <translation>Gong med</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="225"/>
+        <source>Minus</source>
+        <translation>Minus</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="227"/>
+        <source>Plus</source>
+        <translation>Pluss</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="229"/>
+        <source>Equals</source>
+        <translation>Er lik</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="238"/>
+        <source>Percent</source>
+        <translation>Prosent</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="249"/>
+        <source>Clear entry</source>
+        <translation>Tøm inntasting</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="254"/>
+        <location filename="../pages/calculatorPage.cpp" line="308"/>
+        <location filename="../pages/calculatorPage.cpp" line="527"/>
+        <source>Clear</source>
+        <translation>Tøm</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="256"/>
+        <location filename="../pages/calculatorPage.cpp" line="309"/>
+        <source>Backspace</source>
+        <translation>Tilbaketast</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="263"/>
+        <location filename="../pages/calculatorPage.cpp" line="322"/>
+        <source>Reciprocal</source>
+        <translation>Resiprok verdi</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="265"/>
+        <location filename="../pages/calculatorPage.cpp" line="318"/>
+        <source>Square</source>
+        <extracomment>The key that multiplies a number by itself.</extracomment>
+        <translation>Kvadrat</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="266"/>
+        <location filename="../pages/calculatorPage.cpp" line="336"/>
+        <source>Square root</source>
+        <translation>Kvadratrot</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="287"/>
+        <source>More functions on the keys below</source>
+        <translation>Fleire funksjonar på tastane nedanfor</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="294"/>
+        <source>Pi</source>
+        <translation>Pi</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="299"/>
+        <source>Euler&apos;s number</source>
+        <translation>Eulertalet</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="317"/>
+        <source>Cube</source>
+        <extracomment>The key for the third power of a number.</extracomment>
+        <translation>Tredje potens</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="323"/>
+        <location filename="../pages/calculatorPage.cpp" line="602"/>
+        <source>Absolute value</source>
+        <translation>Absoluttverdi</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="325"/>
+        <source>Exponent of ten</source>
+        <translation>Tiarpotens</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="332"/>
+        <source>Modulo</source>
+        <translation>Modulo</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="336"/>
+        <source>Cube root</source>
+        <translation>Kubikkrot</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="342"/>
+        <source>Left parenthesis</source>
+        <translation>Venstreparentes</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="348"/>
+        <source>Right parenthesis</source>
+        <translation>Høgreparentes</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="355"/>
+        <source>Factorial</source>
+        <translation>Fakultet</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="359"/>
+        <source>x to the power of y</source>
+        <translation>x opphøgd i y</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="359"/>
+        <source>y root of x</source>
+        <translation>y-te rot av x</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="365"/>
+        <source>Ten to the power of x</source>
+        <translation>Ti opphøgd i x</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="366"/>
+        <source>Two to the power of x</source>
+        <translation>To opphøgd i x</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="371"/>
+        <source>Logarithm</source>
+        <translation>Logaritme</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="371"/>
+        <source>Logarithm of x to base y</source>
+        <translation>Logaritmen til x med grunntal y</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="382"/>
+        <source>Natural logarithm</source>
+        <translation>Naturleg logaritme</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="383"/>
+        <source>e to the power of x</source>
+        <translation>e opphøgd i x</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="396"/>
+        <source>Scientific notation</source>
+        <translation>Vitskapleg notasjon</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="407"/>
+        <source>Trigonometry</source>
+        <translation>Trigonometri</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="410"/>
+        <source>Function</source>
+        <extracomment>Opens a menu with more mathematical functions.</extracomment>
+        <translation>Funksjon</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="412"/>
+        <source>Constants</source>
+        <translation>Konstantar</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="487"/>
+        <source>%1: %2</source>
+        <translation>%1: %2</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="488"/>
+        <source>%1: empty, click to store a number</source>
+        <translation>%1: tom, klikk for å lagre eit tal</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="498"/>
+        <source>Store %1</source>
+        <translation>Lagre %1</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="503"/>
+        <source>Choose from the constants…</source>
+        <translation>Vel blant konstantane…</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="513"/>
+        <source>Rename…</source>
+        <translation>Gi nytt namn…</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="516"/>
+        <source>Rename Key</source>
+        <translation>Gi tasten nytt namn</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="517"/>
+        <source>Name:</source>
+        <translation>Namn:</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="520"/>
+        <source>Rename</source>
+        <translation>Gi nytt namn</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="521"/>
+        <source>Cancel</source>
+        <translation>Avbryt</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="564"/>
+        <source>Inverse functions</source>
+        <translation>Inverse funksjonar</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="570"/>
+        <source>Hyperbolic functions</source>
+        <translation>Hyperbolske funksjonar</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="603"/>
+        <source>Round down</source>
+        <translation>Rund ned</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="604"/>
+        <source>Round up</source>
+        <translation>Rund opp</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="605"/>
+        <source>Random number</source>
+        <translation>Tilfeldig tal</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="610"/>
+        <source>Decimal degrees to degrees, minutes and seconds</source>
+        <translation>Desimalgrader til grader, minutt og sekund</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="611"/>
+        <source>Degrees, minutes and seconds to decimal degrees</source>
+        <translation>Grader, minutt og sekund til desimalgrader</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="718"/>
+        <source>Angles in degrees</source>
+        <translation>Vinklar i grader</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="723"/>
+        <source>Angles in radians</source>
+        <translation>Vinklar i radianar</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="728"/>
+        <source>Angles in gradians</source>
+        <translation>Vinklar i gon</translation>
+    </message>
+</context>
+<context>
+    <name>ConstantPicker</name>
+    <message>
+        <location filename="../widgets/constantPicker.cpp" line="112"/>
+        <source>Constants</source>
+        <translation>Konstantar</translation>
+    </message>
+    <message>
+        <location filename="../widgets/constantPicker.cpp" line="117"/>
+        <source>Search constants</source>
+        <translation>Søk etter konstantar</translation>
+    </message>
+    <message>
+        <location filename="../widgets/constantPicker.cpp" line="178"/>
+        <source>No constants found.</source>
+        <translation>Fann ingen konstantar.</translation>
+    </message>
+</context>
+<context>
+    <name>Constants</name>
+    <message>
+        <location filename="../math/constants.cpp" line="9"/>
+        <source>Mathematics</source>
+        <translation>Matematikk</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="10"/>
+        <source>Universal</source>
+        <translation>Universelle</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="11"/>
+        <source>Electromagnetism</source>
+        <translation>Elektromagnetisme</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="12"/>
+        <source>Atomic and nuclear</source>
+        <translation>Atom- og kjernefysikk</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="13"/>
+        <source>Thermodynamics</source>
+        <translation>Termodynamikk</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="14"/>
+        <source>Gravitation and astronomy</source>
+        <translation>Gravitasjon og astronomi</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="19"/>
+        <source>Pi</source>
+        <translation>Pi</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="21"/>
+        <source>Euler&apos;s number</source>
+        <translation>Eulertalet</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="23"/>
+        <source>Golden ratio</source>
+        <translation>Det gylne snittet</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="25"/>
+        <source>Euler-Mascheroni constant</source>
+        <translation>Euler-Mascheroni-konstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="27"/>
+        <source>Square root of 2</source>
+        <translation>Kvadratrota av 2</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="30"/>
+        <source>Speed of light in vacuum</source>
+        <translation>Lysfarten i vakuum</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="31"/>
+        <source>Planck constant</source>
+        <translation>Planck-konstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="32"/>
+        <source>Reduced Planck constant</source>
+        <translation>Den reduserte Planck-konstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="34"/>
+        <source>Planck length</source>
+        <translation>Plancklengd</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="35"/>
+        <source>Planck mass</source>
+        <translation>Planckmasse</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="36"/>
+        <source>Planck time</source>
+        <translation>Plancktid</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="38"/>
+        <source>Elementary charge</source>
+        <translation>Elementærladning</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="39"/>
+        <source>Vacuum permittivity</source>
+        <translation>Vakuumpermittivitet</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="40"/>
+        <source>Vacuum permeability</source>
+        <translation>Vakuumpermeabilitet</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="41"/>
+        <source>Impedance of vacuum</source>
+        <translation>Vakuumimpedans</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="42"/>
+        <source>Conductance quantum</source>
+        <translation>Konduktanskvant</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="44"/>
+        <source>Magnetic flux quantum</source>
+        <translation>Magnetisk flukskvant</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="46"/>
+        <source>Josephson constant</source>
+        <translation>Josephson-konstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="48"/>
+        <source>Von Klitzing constant</source>
+        <translation>Von Klitzing-konstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="51"/>
+        <source>Fine-structure constant</source>
+        <translation>Finstrukturkonstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="52"/>
+        <source>Electron mass</source>
+        <translation>Elektronmasse</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="53"/>
+        <source>Proton mass</source>
+        <translation>Protonmasse</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="54"/>
+        <source>Neutron mass</source>
+        <translation>Nøytronmasse</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="55"/>
+        <source>Atomic mass constant</source>
+        <translation>Atommassekonstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="56"/>
+        <source>Bohr radius</source>
+        <translation>Bohrradius</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="57"/>
+        <source>Bohr magneton</source>
+        <translation>Bohrmagneton</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="58"/>
+        <source>Rydberg constant</source>
+        <translation>Rydberg-konstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="59"/>
+        <source>Electronvolt</source>
+        <translation>Elektronvolt</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="61"/>
+        <source>Avogadro constant</source>
+        <translation>Avogadro-konstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="62"/>
+        <source>Boltzmann constant</source>
+        <translation>Boltzmann-konstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="63"/>
+        <source>Molar gas constant</source>
+        <translation>Den molare gasskonstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="65"/>
+        <source>Faraday constant</source>
+        <translation>Faraday-konstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="66"/>
+        <source>Stefan-Boltzmann constant</source>
+        <translation>Stefan-Boltzmann-konstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="68"/>
+        <source>Wien wavelength displacement constant</source>
+        <translation>Wien-forskyvingskonstanten (bølgjelengd)</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="70"/>
+        <source>Standard atmosphere</source>
+        <translation>Standardatmosfære</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="72"/>
+        <source>Gravitational constant</source>
+        <translation>Gravitasjonskonstanten</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="73"/>
+        <source>Standard gravity</source>
+        <translation>Standard tyngdeakselerasjon</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="74"/>
+        <source>Astronomical unit</source>
+        <translation>Astronomisk eining</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="75"/>
+        <source>Light-year</source>
+        <translation>Lysår</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="76"/>
+        <source>Parsec</source>
+        <translation>Parsec</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="77"/>
+        <source>Nominal solar radius</source>
+        <translation>Nominell solradius</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="78"/>
+        <source>Nominal Earth equatorial radius</source>
+        <translation>Nominell ekvatorradius for jorda</translation>
+    </message>
+</context>
+<context>
+    <name>ConverterPage</name>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="64"/>
+        <source>First unit</source>
+        <extracomment>The unit of the first of two values.</extracomment>
+        <translation>Første eining</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="66"/>
+        <source>Second unit</source>
+        <extracomment>The unit of the second of two values, not the unit of time.</extracomment>
+        <translation>Andre eining</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="150"/>
+        <source>Swap units</source>
+        <translation>Byt om einingar</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="152"/>
+        <source>Clear entry</source>
+        <translation>Tøm inntasting</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="156"/>
+        <source>Backspace</source>
+        <translation>Tilbaketast</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="170"/>
+        <source>Positive or negative</source>
+        <translation>Byt forteikn</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="181"/>
+        <source>Decimal separator</source>
+        <translation>Desimalskiljeteikn</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="250"/>
+        <source>About equal to %1</source>
+        <extracomment>%1 is the same value in other units: &quot;0.3 m 12 in&quot;.</extracomment>
+        <translation>Omtrent lik %1</translation>
+    </message>
+</context>
+<context>
+    <name>DatePage</name>
+    <message>
+        <location filename="../pages/datePage.cpp" line="78"/>
+        <source>Difference between dates</source>
+        <translation>Skilnad mellom datoar</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="79"/>
+        <source>Add or subtract time</source>
+        <translation>Legg til eller trekk frå tid</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="80"/>
+        <source>What to calculate</source>
+        <translation>Kva som skal reknast ut</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="110"/>
+        <location filename="../pages/datePage.cpp" line="113"/>
+        <location filename="../pages/datePage.cpp" line="135"/>
+        <location filename="../pages/datePage.cpp" line="136"/>
+        <source>From</source>
+        <extracomment>The first of two dates.</extracomment>
+        <translation>Frå</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="112"/>
+        <location filename="../pages/datePage.cpp" line="114"/>
+        <source>To</source>
+        <extracomment>The second of two dates.</extracomment>
+        <translation>Til</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="119"/>
+        <source>Difference</source>
+        <extracomment>The time between two dates.</extracomment>
+        <translation>Skilnad</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="139"/>
+        <source>Add</source>
+        <extracomment>Adds years, months and days to a date.</extracomment>
+        <translation>Legg til</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="141"/>
+        <source>Subtract</source>
+        <extracomment>Takes years, months and days off a date.</extracomment>
+        <translation>Trekk frå</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="142"/>
+        <source>Add or subtract</source>
+        <translation>Legg til eller trekk frå</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="159"/>
+        <source>Years</source>
+        <translation>År</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="160"/>
+        <source>Months</source>
+        <translation>Månader</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="161"/>
+        <source>Days</source>
+        <translation>Dagar</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="166"/>
+        <source>Date</source>
+        <translation>Dato</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="180"/>
+        <source>1 year</source>
+        <translation>1 år</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="180"/>
+        <source>%n years</source>
+        <translation>
+            <numerusform>%n år</numerusform>
+            <numerusform>%n år</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="184"/>
+        <source>1 month</source>
+        <translation>1 månad</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="184"/>
+        <source>%n months</source>
+        <translation>
+            <numerusform>%n månad</numerusform>
+            <numerusform>%n månader</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="188"/>
+        <source>1 week</source>
+        <translation>1 veke</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="188"/>
+        <source>%n weeks</source>
+        <translation>
+            <numerusform>%n veke</numerusform>
+            <numerusform>%n veker</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="192"/>
+        <source>1 day</source>
+        <translation>1 dag</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="192"/>
+        <source>%n days</source>
+        <translation>
+            <numerusform>%n dag</numerusform>
+            <numerusform>%n dagar</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="195"/>
+        <source>Same dates</source>
+        <translation>Same dato</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="195"/>
+        <source>, </source>
+        <comment>between the parts of a duration</comment>
+        <translation>, </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="198"/>
+        <source>%L1 days</source>
+        <translation>%L1 dagar</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="204"/>
+        <source>This date is out of range</source>
+        <translation>Datoen er utanfor gyldig område</translation>
+    </message>
+</context>
+<context>
+    <name>ExpressionPage</name>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="83"/>
+        <source>Functions</source>
+        <extracomment>Opens a menu with every mathematical function.</extracomment>
+        <translation>Funksjonar</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="84"/>
+        <source>Constants</source>
+        <translation>Konstantar</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="100"/>
+        <source>Type a calculation</source>
+        <translation>Skriv inn ei utrekning</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="101"/>
+        <source>Calculation</source>
+        <translation>Utrekning</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="169"/>
+        <source>Clear</source>
+        <translation>Tøm</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="174"/>
+        <source>Backspace</source>
+        <translation>Tilbaketast</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="179"/>
+        <source>Equals</source>
+        <translation>Er lik</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="183"/>
+        <source>The last result</source>
+        <translation>Det siste resultatet</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="269"/>
+        <source>Unknown name: %1</source>
+        <translation>Ukjent namn: %1</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="273"/>
+        <source>The calculation is incomplete</source>
+        <translation>Utrekninga er ufullstendig</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="277"/>
+        <source>This cannot be calculated</source>
+        <translation>Dette kan ikkje reknast ut</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="436"/>
+        <source>Angles in degrees</source>
+        <translation>Vinklar i grader</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="441"/>
+        <source>Angles in radians</source>
+        <translation>Vinklar i radianar</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="446"/>
+        <source>Angles in gradians</source>
+        <translation>Vinklar i gon</translation>
+    </message>
+</context>
+<context>
+    <name>GraphView</name>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="63"/>
+        <source>Zoom in</source>
+        <translation>Zoom inn</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="64"/>
+        <source>Zoom out</source>
+        <translation>Zoom ut</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="65"/>
+        <source>Reset view</source>
+        <translation>Tilbakestill visinga</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="56"/>
+        <source>Graph</source>
+        <translation>Graf</translation>
+    </message>
+</context>
+<context>
+    <name>GraphingPage</name>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="56"/>
+        <source>Remove equation</source>
+        <translation>Fjern likning</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="75"/>
+        <source>Enter an equation</source>
+        <translation>Skriv inn ei likning</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="90"/>
+        <source>Hide equation</source>
+        <translation>Gøym likning</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="91"/>
+        <source>Show equation</source>
+        <translation>Vis likning</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="141"/>
+        <source>Such as y = x^2 or x^2 + y^2 = 9</source>
+        <translation>Til dømes y = x^2 eller x^2 + y^2 = 9</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="290"/>
+        <source>This is not an equation</source>
+        <translation>Dette er ikkje ei likning</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="294"/>
+        <source>Unknown name: %1</source>
+        <translation>Ukjent namn: %1</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="331"/>
+        <source>Angles in radians</source>
+        <translation>Vinklar i radianar</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="336"/>
+        <source>Angles in degrees</source>
+        <translation>Vinklar i grader</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="341"/>
+        <source>Angles in gradians</source>
+        <translation>Vinklar i gon</translation>
+    </message>
+</context>
+<context>
+    <name>Localization</name>
+    <message>
+        <location filename="../localization.cpp" line="23"/>
+        <source>Afrikaans</source>
+        <translation>Afrikaans</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="24"/>
+        <source>Albanian</source>
+        <translation>Albansk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="25"/>
+        <source>Amharic</source>
+        <translation>Amharisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="26"/>
+        <source>Arabic</source>
+        <translation>Arabisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="27"/>
+        <source>Armenian</source>
+        <translation>Armensk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="28"/>
+        <source>Azerbaijani</source>
+        <translation>Aserbajdsjansk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="29"/>
+        <source>Basque</source>
+        <translation>Baskisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="30"/>
+        <source>Belarusian</source>
+        <translation>Belarusisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="31"/>
+        <source>Bengali</source>
+        <translation>Bengali</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="32"/>
+        <source>Bosnian</source>
+        <translation>Bosnisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="33"/>
+        <source>Bulgarian</source>
+        <translation>Bulgarsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="34"/>
+        <source>Burmese</source>
+        <translation>Burmesisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="35"/>
+        <source>Catalan</source>
+        <translation>Katalansk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="36"/>
+        <source>Chinese (Hong Kong)</source>
+        <translation>Kinesisk (Hongkong)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="37"/>
+        <source>Chinese (Simplified)</source>
+        <translation>Kinesisk (forenkla)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="38"/>
+        <source>Chinese (Traditional)</source>
+        <translation>Kinesisk (tradisjonell)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="39"/>
+        <source>Croatian</source>
+        <translation>Kroatisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="40"/>
+        <source>Czech</source>
+        <translation>Tsjekkisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="41"/>
+        <source>Danish</source>
+        <translation>Dansk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="42"/>
+        <source>Dutch</source>
+        <translation>Nederlandsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="43"/>
+        <source>English (United Kingdom)</source>
+        <translation>Engelsk (Storbritannia)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="44"/>
+        <source>English (United States)</source>
+        <translation>Engelsk (USA)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="45"/>
+        <source>Esperanto</source>
+        <translation>Esperanto</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="46"/>
+        <source>Estonian</source>
+        <translation>Estisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="47"/>
+        <source>Filipino</source>
+        <translation>Filipino</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="48"/>
+        <source>Finnish</source>
+        <translation>Finsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="49"/>
+        <source>French</source>
+        <translation>Fransk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="50"/>
+        <source>French (Canada)</source>
+        <translation>Fransk (Canada)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="51"/>
+        <source>Galician</source>
+        <translation>Galisisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="52"/>
+        <source>Georgian</source>
+        <translation>Georgisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="53"/>
+        <source>German</source>
+        <translation>Tysk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="54"/>
+        <source>German (Switzerland)</source>
+        <translation>Tysk (Sveits)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="55"/>
+        <source>Greek</source>
+        <translation>Gresk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="56"/>
+        <source>Gujarati</source>
+        <translation>Gujarati</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="57"/>
+        <source>Hebrew</source>
+        <translation>Hebraisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="58"/>
+        <source>Hindi</source>
+        <translation>Hindi</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="59"/>
+        <source>Hungarian</source>
+        <translation>Ungarsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="60"/>
+        <source>Icelandic</source>
+        <translation>Islandsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="61"/>
+        <source>Indonesian</source>
+        <translation>Indonesisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="62"/>
+        <source>Irish</source>
+        <translation>Irsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="63"/>
+        <source>Italian</source>
+        <translation>Italiensk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="64"/>
+        <source>Japanese</source>
+        <translation>Japansk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="65"/>
+        <source>Kannada</source>
+        <translation>Kannada</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="66"/>
+        <source>Kazakh</source>
+        <translation>Kasakhisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="67"/>
+        <source>Khmer</source>
+        <translation>Khmer</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="68"/>
+        <source>Korean</source>
+        <translation>Koreansk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="69"/>
+        <source>Latvian</source>
+        <translation>Latvisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="70"/>
+        <source>Lithuanian</source>
+        <translation>Litauisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="71"/>
+        <source>Macedonian</source>
+        <translation>Makedonsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="72"/>
+        <source>Malay</source>
+        <translation>Malayisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="73"/>
+        <source>Malayalam</source>
+        <translation>Malayalam</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="74"/>
+        <source>Marathi</source>
+        <translation>Marathi</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="75"/>
+        <source>Mongolian</source>
+        <translation>Mongolsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="76"/>
+        <source>Nepali</source>
+        <translation>Nepalsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="77"/>
+        <source>Norwegian Bokmål</source>
+        <translation>Norsk bokmål</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="78"/>
+        <source>Norwegian Nynorsk</source>
+        <translation>Norsk nynorsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="79"/>
+        <source>Persian</source>
+        <translation>Persisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="80"/>
+        <source>Polish</source>
+        <translation>Polsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="81"/>
+        <source>Portuguese (Brazil)</source>
+        <translation>Portugisisk (Brasil)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="82"/>
+        <source>Portuguese (Portugal)</source>
+        <translation>Portugisisk (Portugal)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="83"/>
+        <source>Punjabi</source>
+        <translation>Panjabi</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="84"/>
+        <source>Romanian</source>
+        <translation>Rumensk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="85"/>
+        <source>Russian</source>
+        <translation>Russisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="86"/>
+        <source>Serbian</source>
+        <translation>Serbisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="87"/>
+        <source>Serbian (Latin)</source>
+        <translation>Serbisk (latinsk)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="88"/>
+        <source>Sinhala</source>
+        <translation>Singalesisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="89"/>
+        <source>Slovak</source>
+        <translation>Slovakisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="90"/>
+        <source>Slovenian</source>
+        <translation>Slovensk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="91"/>
+        <source>Spanish</source>
+        <translation>Spansk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="92"/>
+        <source>Spanish (Latin America)</source>
+        <translation>Spansk (Latin-Amerika)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="93"/>
+        <source>Swahili</source>
+        <translation>Swahili</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="94"/>
+        <source>Swedish</source>
+        <translation>Svensk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="95"/>
+        <source>Tamil</source>
+        <translation>Tamil</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="96"/>
+        <source>Telugu</source>
+        <translation>Telugu</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="97"/>
+        <source>Thai</source>
+        <translation>Thai</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="98"/>
+        <source>Turkish</source>
+        <translation>Tyrkisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="99"/>
+        <source>Ukrainian</source>
+        <translation>Ukrainsk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="100"/>
+        <source>Urdu</source>
+        <translation>Urdu</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="101"/>
+        <source>Uzbek</source>
+        <translation>Usbekisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="102"/>
+        <source>Vietnamese</source>
+        <translation>Vietnamesisk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="103"/>
+        <source>Welsh</source>
+        <translation>Walisisk</translation>
+    </message>
+</context>
+<context>
+    <name>MainWindow</name>
+    <message>
+        <location filename="../mainWindow.cpp" line="138"/>
+        <source>Open menu</source>
+        <translation>Opne menyen</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="139"/>
+        <source>Keep on top</source>
+        <translation>Alltid øvst</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="140"/>
+        <source>Undo</source>
+        <translation>Angre</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="141"/>
+        <source>Redo</source>
+        <translation>Gjer om</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="142"/>
+        <source>History</source>
+        <translation>Historikk</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="328"/>
+        <source>Update to version %1</source>
+        <translation>Oppdater til versjon %1</translation>
+    </message>
+</context>
+<context>
+    <name>ModeInfo</name>
+    <message>
+        <location filename="../modeInfo.cpp" line="12"/>
+        <source>Volume</source>
+        <translation>Volum</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="15"/>
+        <source>Length</source>
+        <translation>Lengd</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="18"/>
+        <source>Weight and mass</source>
+        <translation>Vekt og masse</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="21"/>
+        <source>Temperature</source>
+        <translation>Temperatur</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="24"/>
+        <source>Energy</source>
+        <translation>Energi</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="27"/>
+        <source>Area</source>
+        <translation>Areal</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="30"/>
+        <source>Speed</source>
+        <translation>Fart</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="33"/>
+        <source>Time</source>
+        <translation>Tid</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="37"/>
+        <source>Power</source>
+        <extracomment>Power as in watts.</extracomment>
+        <translation>Effekt</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="41"/>
+        <source>Data</source>
+        <extracomment>Amounts of data, as in megabytes.</extracomment>
+        <translation>Data</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="44"/>
+        <source>Pressure</source>
+        <translation>Trykk</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="47"/>
+        <source>Angle</source>
+        <translation>Vinkel</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="104"/>
+        <source>Standard</source>
+        <extracomment>The calculator mode for everyday calculations.</extracomment>
+        <translation>Standard</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="107"/>
+        <source>Scientific</source>
+        <translation>Vitskapleg</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="111"/>
+        <source>Expression</source>
+        <extracomment>The calculator mode for typing whole expressions such as 2*(3+4).</extracomment>
+        <translation>Uttrykk</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="114"/>
+        <source>Graphing</source>
+        <translation>Grafisk</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="117"/>
+        <source>Programmer</source>
+        <translation>Programmerar</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="120"/>
+        <source>Date calculation</source>
+        <translation>Datoutrekning</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="123"/>
+        <source>Statistics</source>
+        <translation>Statistikk</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="129"/>
+        <source>Settings</source>
+        <translation>Innstillingar</translation>
+    </message>
+</context>
+<context>
+    <name>NavigationPane</name>
+    <message>
+        <location filename="../widgets/navigationPane.cpp" line="125"/>
+        <source>Close menu</source>
+        <translation>Lukk menyen</translation>
+    </message>
+    <message>
+        <location filename="../widgets/navigationPane.cpp" line="143"/>
+        <source>Calculator</source>
+        <translation>Kalkulator</translation>
+    </message>
+    <message>
+        <location filename="../widgets/navigationPane.cpp" line="150"/>
+        <source>Converter</source>
+        <translation>Omreknar</translation>
+    </message>
+</context>
+<context>
+    <name>ProgrammerPage</name>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="65"/>
+        <source>Arithmetic shift</source>
+        <translation>Aritmetisk skift</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="66"/>
+        <source>Logical shift</source>
+        <translation>Logisk skift</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="67"/>
+        <source>Rotate circular shift</source>
+        <translation>Sirkulært skift</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="69"/>
+        <source>Rotate through carry circular shift</source>
+        <translation>Sirkulært skift gjennom mente</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="152"/>
+        <source>Full keypad</source>
+        <translation>Fullt tastatur</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="154"/>
+        <source>Bit toggling keypad</source>
+        <translation>Tastatur for å slå bitar av og på</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="198"/>
+        <source>Show memory</source>
+        <translation>Vis minnet</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="157"/>
+        <source>Bitwise</source>
+        <translation>Bitvis</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="158"/>
+        <source>Bit shift</source>
+        <translation>Bitskift</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="180"/>
+        <source>Hexadecimal</source>
+        <translation>Heksadesimal</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="182"/>
+        <source>Decimal</source>
+        <extracomment>The number system with ten digits.</extracomment>
+        <translation>Desimal</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="183"/>
+        <source>Octal</source>
+        <translation>Oktal</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="184"/>
+        <source>Binary</source>
+        <translation>Binær</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="197"/>
+        <source>Memory store</source>
+        <translation>Lagre i minnet</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="279"/>
+        <location filename="../pages/programmerPage.cpp" line="479"/>
+        <source>Left shift</source>
+        <translation>Venstreskift</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="283"/>
+        <location filename="../pages/programmerPage.cpp" line="480"/>
+        <source>Right shift</source>
+        <translation>Høgreskift</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="291"/>
+        <source>Clear</source>
+        <translation>Tøm</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="292"/>
+        <source>Backspace</source>
+        <translation>Tilbaketast</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="299"/>
+        <source>Left parenthesis</source>
+        <translation>Venstreparentes</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="304"/>
+        <source>Right parenthesis</source>
+        <translation>Høgreparentes</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="308"/>
+        <source>Modulo</source>
+        <translation>Modulo</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="309"/>
+        <source>Divide by</source>
+        <translation>Del på</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="310"/>
+        <source>Multiply by</source>
+        <translation>Gong med</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="311"/>
+        <source>Minus</source>
+        <translation>Minus</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="312"/>
+        <source>Plus</source>
+        <translation>Pluss</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="318"/>
+        <source>Positive or negative</source>
+        <translation>Byt forteikn</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="320"/>
+        <source>Decimal separator</source>
+        <translation>Desimalskiljeteikn</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="322"/>
+        <source>Equals</source>
+        <translation>Er lik</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="479"/>
+        <source>Rotate left</source>
+        <translation>Roter til venstre</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="480"/>
+        <source>Rotate right</source>
+        <translation>Roter til høgre</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="501"/>
+        <source>%L1-bit numbers</source>
+        <extracomment>The size of the numbers in the Programmer mode; %L1 is 8, 16, 32 or 64.</extracomment>
+        <translation>%L1-bitars tal</translation>
+    </message>
+</context>
+<context>
+    <name>QAbstractSpinBox</name>
+    <message>
+        <location filename="../localization.cpp" line="122"/>
+        <source>&amp;Select All</source>
+        <translation>&amp;Merk alt</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="124"/>
+        <source>&amp;Step up</source>
+        <extracomment>Makes the number one larger.</extracomment>
+        <translation>A&amp;uk</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="126"/>
+        <source>Step &amp;down</source>
+        <extracomment>Makes the number one smaller.</extracomment>
+        <translation>&amp;Reduser</translation>
+    </message>
+</context>
+<context>
+    <name>QLineEdit</name>
+    <message>
+        <location filename="../localization.cpp" line="113"/>
+        <source>&amp;Undo</source>
+        <extracomment>In the menu of a text field. &quot;&amp;&quot; stands before the letter that is the shortcut.</extracomment>
+        <translation>&amp;Angre</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="114"/>
+        <source>&amp;Redo</source>
+        <translation>&amp;Gjer om</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="115"/>
+        <source>Cu&amp;t</source>
+        <translation>Klipp u&amp;t</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="116"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Kopier</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="117"/>
+        <source>&amp;Paste</source>
+        <translation>&amp;Lim inn</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="118"/>
+        <source>Delete</source>
+        <translation>Slett</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="119"/>
+        <source>Select All</source>
+        <translation>Merk alt</translation>
+    </message>
+</context>
+<context>
+    <name>QWidgetTextControl</name>
+    <message>
+        <location filename="../localization.cpp" line="120"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Kopier</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="121"/>
+        <source>Select All</source>
+        <translation>Merk alt</translation>
+    </message>
+</context>
+<context>
+    <name>SettingsPage</name>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="74"/>
+        <source>Appearance</source>
+        <translation>Utsjånad</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="93"/>
+        <source>Language</source>
+        <translation>Språk</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <source>Use system setting</source>
+        <translation>Bruk systeminnstillinga</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="96"/>
+        <source>Light</source>
+        <extracomment>The light color theme.</extracomment>
+        <translation>Lyst</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="98"/>
+        <source>Dark</source>
+        <extracomment>The dark color theme.</extracomment>
+        <translation>Mørkt</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="105"/>
+        <source>Theme</source>
+        <translation>Tema</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <source>Result in the title bar</source>
+        <translation>Resultat i tittellinja</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <source>Also shows it in the task switcher.</source>
+        <translation>Viser det også i oppgåvebytaren.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
+        <source>Calculation</source>
+        <extracomment>The heading over the settings about how the app calculates.</extracomment>
+        <translation>Utrekning</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="112"/>
+        <source>Automatic</source>
+        <translation>Automatisk</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <source>Decimal places</source>
+        <translation>Desimalar</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <source>Only rounds what is shown.</source>
+        <translation>Rundar berre av det som blir vist.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="123"/>
+        <source>Constant keys</source>
+        <translation>Konstanttastar</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="124"/>
+        <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
+        <translation>Viser tastane C1 til C6 i modusen Vitskapleg, til dine eigne tal.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <source>Keep the history</source>
+        <translation>Behald historikken</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <source>The history is still there after a restart.</source>
+        <translation>Historikken er der framleis etter ein omstart.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <source>Updates</source>
+        <translation>Oppdateringar</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="137"/>
+        <source>Check for updates at startup</source>
+        <translation>Sjå etter oppdateringar ved oppstart</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="211"/>
+        <source>About</source>
+        <translation>Om</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <source>Native</source>
+        <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
+        <translation>Systemspesifikk</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="222"/>
+        <source>Version %1 (%2)</source>
+        <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
+        <translation>Versjon %1 (%2)</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="236"/>
+        <source>Source code</source>
+        <translation>Kjeldekode</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="237"/>
+        <source>Report a problem</source>
+        <translation>Rapporter eit problem</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <source>Made with %1, %2, %3 and %4.</source>
+        <translation>Laga med %1, %2, %3 og %4.</translation>
+    </message>
+</context>
+<context>
+    <name>SidePanel</name>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="26"/>
+        <source>History</source>
+        <translation>Historikk</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="27"/>
+        <source>Memory</source>
+        <translation>Minne</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="28"/>
+        <source>There&apos;s no history yet.</source>
+        <translation>Det finst ingen historikk enno.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="28"/>
+        <source>Delete</source>
+        <translation>Slett</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="29"/>
+        <source>There&apos;s nothing saved in memory.</source>
+        <translation>Det er ikkje lagra noko i minnet.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="30"/>
+        <source>Clear memory item</source>
+        <translation>Tøm minneplass</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="31"/>
+        <source>Add to memory item</source>
+        <translation>Adder til minneplass</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="32"/>
+        <source>Subtract from memory item</source>
+        <translation>Subtraher frå minneplass</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <source>Clear all history</source>
+        <translation>Tøm heile historikken</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <source>Clear all memory</source>
+        <translation>Tøm heile minnet</translation>
+    </message>
+</context>
+<context>
+    <name>StatisticsPage</name>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="61"/>
+        <source>Add</source>
+        <extracomment>Puts the numbers typed beside it on the list.</extracomment>
+        <translation>Legg til</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="46"/>
+        <source>The numbers you add are listed here.</source>
+        <translation>Tala du legg til, blir viste her.</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="47"/>
+        <source>Remove</source>
+        <translation>Fjern</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <source>Clear</source>
+        <translation>Tøm</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <source>Copy results</source>
+        <translation>Kopier resultata</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="56"/>
+        <source>One or more numbers</source>
+        <translation>Eitt eller fleire tal</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="57"/>
+        <source>Numbers to add</source>
+        <translation>Tal som skal leggjast til</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="59"/>
+        <source>Separate several numbers with spaces, or paste a column of a spreadsheet.</source>
+        <translation>Skil fleire tal med mellomrom, eller lim inn ein kolonne frå eit rekneark.</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="97"/>
+        <source>Count</source>
+        <translation>Antal</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="98"/>
+        <source>Sum</source>
+        <translation>Sum</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="100"/>
+        <source>Mean</source>
+        <extracomment>The arithmetic mean, the average.</extracomment>
+        <translation>Gjennomsnitt</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="101"/>
+        <source>Median</source>
+        <translation>Median</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="102"/>
+        <source>Minimum</source>
+        <translation>Minimum</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="103"/>
+        <source>Maximum</source>
+        <translation>Maksimum</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="104"/>
+        <source>Standard deviation (sample)</source>
+        <translation>Standardavvik (utval)</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="105"/>
+        <source>Standard deviation (population)</source>
+        <translation>Standardavvik (populasjon)</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="106"/>
+        <source>Sum of squares</source>
+        <translation>Kvadratsum</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="137"/>
+        <source>“%1” is not a number.</source>
+        <translation>«%1» er ikkje eit tal.</translation>
+    </message>
+</context>
+<context>
+    <name>Units</name>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="24"/>
+        <source>Milliliters</source>
+        <translation>Milliliter</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="25"/>
+        <source>Cubic centimeters</source>
+        <translation>Kubikkcentimeter</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="26"/>
+        <source>Liters</source>
+        <translation>Liter</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="27"/>
+        <source>Cubic meters</source>
+        <translation>Kubikkmeter</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="28"/>
+        <source>Teaspoons (US)</source>
+        <translation>Teskeier (US)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="29"/>
+        <source>Tablespoons (US)</source>
+        <translation>Matskeier (US)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="30"/>
+        <source>Fluid ounces (US)</source>
+        <translation>Væskeunser (US)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="31"/>
+        <source>Cups (US)</source>
+        <translation>Koppar (US)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="32"/>
+        <source>Pints (US)</source>
+        <translation>Pint (US)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="33"/>
+        <source>Quarts (US)</source>
+        <translation>Quart (US)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="34"/>
+        <source>Gallons (US)</source>
+        <translation>Gallon (US)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="35"/>
+        <source>Cubic inches</source>
+        <translation>Kubikktommar</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="36"/>
+        <source>Cubic feet</source>
+        <translation>Kubikkfot</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="37"/>
+        <source>Cubic yards</source>
+        <translation>Kubikkyard</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="38"/>
+        <source>Teaspoons (UK)</source>
+        <translation>Teskeier (UK)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="39"/>
+        <source>Tablespoons (UK)</source>
+        <translation>Matskeier (UK)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="40"/>
+        <source>Fluid ounces (UK)</source>
+        <translation>Væskeunser (UK)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="41"/>
+        <source>Pints (UK)</source>
+        <translation>Pint (UK)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="42"/>
+        <source>Quarts (UK)</source>
+        <translation>Quart (UK)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="43"/>
+        <source>Gallons (UK)</source>
+        <translation>Gallon (UK)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="47"/>
+        <source>Angstroms</source>
+        <translation>Ångstrøm</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="48"/>
+        <source>Nanometers</source>
+        <translation>Nanometer</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="49"/>
+        <source>Microns</source>
+        <translation>Mikrometer</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="50"/>
+        <source>Millimeters</source>
+        <translation>Millimeter</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="51"/>
+        <source>Centimeters</source>
+        <translation>Centimeter</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="52"/>
+        <source>Meters</source>
+        <translation>Meter</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="53"/>
+        <source>Kilometers</source>
+        <translation>Kilometer</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="54"/>
+        <source>Inches</source>
+        <translation>Tommar</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="55"/>
+        <source>Feet</source>
+        <translation>Fot</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="56"/>
+        <source>Yards</source>
+        <translation>Yard</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="57"/>
+        <source>Miles</source>
+        <translation>Engelske mil</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="58"/>
+        <source>Nautical miles</source>
+        <translation>Nautiske mil</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="59"/>
+        <source>Light-years</source>
+        <translation>Lysår</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="63"/>
+        <source>Carats</source>
+        <translation>Karat</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="64"/>
+        <source>Milligrams</source>
+        <translation>Milligram</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="65"/>
+        <source>Centigrams</source>
+        <translation>Centigram</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="66"/>
+        <source>Decigrams</source>
+        <translation>Desigram</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="67"/>
+        <source>Grams</source>
+        <translation>Gram</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="68"/>
+        <source>Dekagrams</source>
+        <translation>Dekagram</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="69"/>
+        <source>Hectograms</source>
+        <translation>Hektogram</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="70"/>
+        <source>Kilograms</source>
+        <translation>Kilogram</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="71"/>
+        <source>Metric tonnes</source>
+        <translation>Metriske tonn</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="72"/>
+        <source>Ounces</source>
+        <translation>Unser</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="73"/>
+        <source>Pounds</source>
+        <translation>Pund</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="74"/>
+        <source>Stone</source>
+        <translation>Stone</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="75"/>
+        <source>Short tons (US)</source>
+        <translation>Short ton (US)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="76"/>
+        <source>Long tons (UK)</source>
+        <translation>Long ton (UK)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="80"/>
+        <source>Celsius</source>
+        <translation>Celsius</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="81"/>
+        <source>Fahrenheit</source>
+        <translation>Fahrenheit</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="82"/>
+        <source>Kelvin</source>
+        <translation>Kelvin</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="88"/>
+        <source>Electronvolts</source>
+        <translation>Elektronvolt</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="89"/>
+        <source>Joules</source>
+        <translation>Joule</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="90"/>
+        <source>Kilojoules</source>
+        <translation>Kilojoule</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="91"/>
+        <source>Thermal calories</source>
+        <translation>Kaloriar (termokjemiske)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="92"/>
+        <source>Food calories</source>
+        <translation>Kilokaloriar (mat)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="93"/>
+        <source>Foot-pounds</source>
+        <translation>Fotpund</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="94"/>
+        <source>British thermal units</source>
+        <translation>British thermal units (BTU)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="95"/>
+        <source>Watt-hours</source>
+        <translation>Wattimar</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="96"/>
+        <source>Kilowatt-hours</source>
+        <translation>Kilowattimar</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="100"/>
+        <source>Square millimeters</source>
+        <translation>Kvadratmillimeter</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="101"/>
+        <source>Square centimeters</source>
+        <translation>Kvadratcentimeter</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="102"/>
+        <source>Square meters</source>
+        <translation>Kvadratmeter</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="103"/>
+        <source>Hectares</source>
+        <translation>Hektar</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="104"/>
+        <source>Square kilometers</source>
+        <translation>Kvadratkilometer</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="105"/>
+        <source>Square inches</source>
+        <translation>Kvadrattommar</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="106"/>
+        <source>Square feet</source>
+        <translation>Kvadratfot</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="107"/>
+        <source>Square yards</source>
+        <translation>Kvadratyard</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="108"/>
+        <source>Acres</source>
+        <translation>Acre</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="109"/>
+        <source>Square miles</source>
+        <translation>Engelske kvadratmil</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="113"/>
+        <source>Centimeters per second</source>
+        <translation>Centimeter per sekund</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="114"/>
+        <source>Meters per second</source>
+        <translation>Meter per sekund</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="115"/>
+        <source>Kilometers per hour</source>
+        <translation>Kilometer per time</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="116"/>
+        <source>Feet per second</source>
+        <translation>Fot per sekund</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="117"/>
+        <source>Miles per hour</source>
+        <translation>Engelske mil per time</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="118"/>
+        <source>Knots</source>
+        <translation>Knop</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="120"/>
+        <source>Mach</source>
+        <extracomment>The speed of sound, at sea level and 20 °C.</extracomment>
+        <translation>Mach</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="124"/>
+        <source>Microseconds</source>
+        <translation>Mikrosekund</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="125"/>
+        <source>Milliseconds</source>
+        <translation>Millisekund</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="126"/>
+        <source>Seconds</source>
+        <translation>Sekund</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="127"/>
+        <source>Minutes</source>
+        <translation>Minutt</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="128"/>
+        <source>Hours</source>
+        <translation>Timar</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="129"/>
+        <source>Days</source>
+        <translation>Dagar</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="130"/>
+        <source>Weeks</source>
+        <translation>Veker</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="131"/>
+        <source>Years</source>
+        <translation>År</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="135"/>
+        <source>Watts</source>
+        <translation>Watt</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="136"/>
+        <source>Kilowatts</source>
+        <translation>Kilowatt</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="137"/>
+        <source>Horsepower (US)</source>
+        <translation>Hestekrefter (US)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="138"/>
+        <source>Horsepower (metric)</source>
+        <translation>Hestekrefter (metriske)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="139"/>
+        <source>Foot-pounds/minute</source>
+        <translation>Fotpund per minutt</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="140"/>
+        <source>BTUs/minute</source>
+        <translation>BTU per minutt</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="144"/>
+        <source>Bits</source>
+        <translation>Bit</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="145"/>
+        <source>Nibbles</source>
+        <translation>Nibble</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="146"/>
+        <source>Bytes</source>
+        <translation>Byte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="147"/>
+        <source>Kilobits</source>
+        <translation>Kilobit</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="148"/>
+        <source>Kibibits</source>
+        <translation>Kibibit</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="149"/>
+        <source>Kilobytes</source>
+        <translation>Kilobyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="150"/>
+        <source>Kibibytes</source>
+        <translation>Kibibyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="151"/>
+        <source>Megabits</source>
+        <translation>Megabit</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="152"/>
+        <source>Mebibits</source>
+        <translation>Mebibit</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="153"/>
+        <source>Megabytes</source>
+        <translation>Megabyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="154"/>
+        <source>Mebibytes</source>
+        <translation>Mebibyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="155"/>
+        <source>Gigabits</source>
+        <translation>Gigabit</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="156"/>
+        <source>Gibibits</source>
+        <translation>Gibibit</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="157"/>
+        <source>Gigabytes</source>
+        <translation>Gigabyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="158"/>
+        <source>Gibibytes</source>
+        <translation>Gibibyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="159"/>
+        <source>Terabits</source>
+        <translation>Terabit</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="160"/>
+        <source>Tebibits</source>
+        <translation>Tebibit</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="161"/>
+        <source>Terabytes</source>
+        <translation>Terabyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="162"/>
+        <source>Tebibytes</source>
+        <translation>Tebibyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="163"/>
+        <source>Petabytes</source>
+        <translation>Petabyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="164"/>
+        <source>Pebibytes</source>
+        <translation>Pebibyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="165"/>
+        <source>Exabytes</source>
+        <translation>Exabyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="166"/>
+        <source>Exbibytes</source>
+        <translation>Exbibyte</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="170"/>
+        <source>Atmospheres</source>
+        <translation>Atmosfærar</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="171"/>
+        <source>Bars</source>
+        <translation>Bar</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="172"/>
+        <source>Kilopascals</source>
+        <translation>Kilopascal</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="173"/>
+        <source>Millimeters of mercury</source>
+        <translation>Millimeter kvikksølv</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="174"/>
+        <source>Pascals</source>
+        <translation>Pascal</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="175"/>
+        <source>Pounds per square inch</source>
+        <translation>Pund per kvadrattomme</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="179"/>
+        <source>Degrees</source>
+        <translation>Grader</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="180"/>
+        <source>Radians</source>
+        <translation>Radianar</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="181"/>
+        <source>Gradians</source>
+        <translation>Gon</translation>
+    </message>
+</context>
+<context>
+    <name>UpdatePanel</name>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="22"/>
+        <source>What&apos;s new</source>
+        <translation>Nytt</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="89"/>
+        <source>You have version %1.</source>
+        <translation>Du har versjon %1.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="90"/>
+        <location filename="../widgets/updatePanel.cpp" line="95"/>
+        <location filename="../widgets/updatePanel.cpp" line="100"/>
+        <source>Check for updates</source>
+        <translation>Sjå etter oppdateringar</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="94"/>
+        <source>Checking for updates…</source>
+        <translation>Ser etter oppdateringar…</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="99"/>
+        <source>You have the newest version, %1.</source>
+        <translation>Du har den nyaste versjonen, %1.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="104"/>
+        <source>Could not check for updates.</source>
+        <translation>Kunne ikkje sjå etter oppdateringar.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="105"/>
+        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <source>Try again</source>
+        <translation>Prøv igjen</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <source>Version %1 is available. You have version %2.</source>
+        <translation>Versjon %1 er tilgjengeleg. Du har versjon %2.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="111"/>
+        <source>Update</source>
+        <translation>Oppdater</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="111"/>
+        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <source>Download page</source>
+        <translation>Nedlastingsside</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="117"/>
+        <source>Downloading version %1…</source>
+        <translation>Lastar ned versjon %1…</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="118"/>
+        <source>Cancel</source>
+        <translation>Avbryt</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="122"/>
+        <source>Version %1 is installed. Restart the calculator to use it.</source>
+        <translation>Versjon %1 er installert. Start kalkulatoren på nytt for å bruke han.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="123"/>
+        <source>Restart</source>
+        <translation>Start på nytt</translation>
+    </message>
+</context>
+<context>
+    <name>Updater</name>
+    <message>
+        <location filename="../update/updater.cpp" line="109"/>
+        <source>The folder of the AppImage cannot be written to.</source>
+        <translation>Kan ikkje skrive til mappa der AppImage-fila ligg.</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="162"/>
+        <source>The download was interrupted. Check your internet connection.</source>
+        <translation>Nedlastinga vart avbroten. Kontroller internettilkoplinga.</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="168"/>
+        <source>The download could not be saved. The disk may be full.</source>
+        <translation>Nedlastinga kunne ikkje lagrast. Disken kan vere full.</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="182"/>
+        <source>The AppImage cannot be replaced. You may not have the permission to change it.</source>
+        <translation>AppImage-fila kan ikkje bytast ut. Du har kanskje ikkje løyve til å endre fila.</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="186"/>
+        <source>The download is damaged and was not installed.</source>
+        <translation>Nedlastinga er skadd og vart ikkje installert.</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="190"/>
+        <source>The new version could not be put in place.</source>
+        <translation>Den nye versjonen kunne ikkje setjast på plass.</translation>
+    </message>
+</context>
+<context>
+    <name>main</name>
+    <message>
+        <location filename="../localization.cpp" line="249"/>
+        <source>Calculator</source>
+        <extracomment>The name of the app.</extracomment>
+        <translation>Kalkulator</translation>
+    </message>
+</context>
+</TS>

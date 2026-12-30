@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  pull_request:
+    branches:
+      - main
+      - dev
+  workflow_dispatch:
+
+# CI only reads: the build jobs run third-party tools that can see the token.
+permissions:
+  contents: read
+
+# A new push to a pull request replaces the run of the one before.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build
+    uses: ./.github/workflows/build.yml
+
+  scripts:
+    name: Shell Scripts
+    runs-on: ubuntu-26.04
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Install ShellCheck
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y shellcheck
+
+      - name: Check the scripts
+        run: shellcheck build-appimage.sh build-flatpak.sh install.sh appimage/AppRun

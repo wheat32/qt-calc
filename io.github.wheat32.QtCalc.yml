@@ -1,0 +1,32 @@
+id: io.github.wheat32.QtCalc
+runtime: org.kde.Platform
+# build-flatpak.sh builds with the newest version on Flathub instead.
+runtime-version: '6.11'
+sdk: org.kde.Sdk
+command: qt-calc
+finish-args:
+  # Display
+  - --share=ipc
+  - --socket=fallback-x11
+  - --socket=wayland
+  # The update check
+  - --share=network
+
+modules:
+  # MPFR and GMP are part of the runtime.
+  - name: qt-calc
+    buildsystem: cmake-ninja
+    builddir: true
+    config-opts:
+      - -DCMAKE_BUILD_TYPE=Release
+      - -DBUILD_TESTING=OFF
+      - -DREQUIRE_TRANSLATIONS=ON
+    subdir: src
+    sources:
+      - type: dir
+        path: .
+        skip:
+          - .appimage-build
+          - dist
+          - src/cmake-build-debug
+          - src/cmake-build-release

@@ -1,0 +1,262 @@
+/*  The controls Qt draws itself. The calculator's keys, displays and menus
+    paint themselves with ThemeManager::colors(). The @names are filled in by
+    themeManager.cpp.  */
+
+QToolTip
+{
+    background-color: @sheet;
+    color: @text;
+    border: 1px solid @border;
+    padding: 4px 6px;
+}
+
+/*  Fields  */
+QLineEdit, QComboBox, QDateEdit, QSpinBox
+{
+    background-color: @field;
+    color: @text;
+    border: 1px solid @border;
+    border-radius: 4px;
+    padding: 5px 8px;
+    min-height: 20px;
+    selection-background-color: @accent;
+    selection-color: @accentText;
+}
+QComboBox:hover, QDateEdit:hover, QSpinBox:hover
+{
+    background-color: @fieldHover;
+}
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QSpinBox:focus
+{
+    border-color: @accentOnWindow;
+}
+QLineEdit:disabled, QComboBox:disabled, QSpinBox:disabled
+{
+    color: @textDisabled;
+}
+
+QComboBox::drop-down, QDateEdit::drop-down
+{
+    border: none;
+    width: 24px;
+}
+QComboBox::down-arrow, QDateEdit::down-arrow
+{
+    image: url(@chevron);
+    width: 14px;
+    height: 14px;
+}
+QComboBox QAbstractItemView
+{
+    background-color: @sheet;
+    color: @text;
+    border: 1px solid @border;
+    outline: none;
+    padding: 3px;
+    selection-background-color: @subtleHover;
+    selection-color: @text;
+}
+QComboBox QAbstractItemView::item
+{
+    min-height: 30px;
+    padding: 0 6px;
+}
+
+/*  A list with a scroll bar below the box, not a menu as tall as the screen  */
+QComboBox#longList
+{
+    combobox-popup: 0;
+}
+
+/*  A converter's unit: a combo box that looks like a line of text  */
+QComboBox#unitCombo
+{
+    background-color: transparent;
+    border-color: transparent;
+    padding-left: 2px;
+}
+QComboBox#unitCombo:hover
+{
+    background-color: @subtleHover;
+}
+
+/*  The expression being typed takes the display's place  */
+QLineEdit#expressionEdit
+{
+    background-color: transparent;
+    border: none;
+    padding: 0;
+}
+
+/*  Lists  */
+QListView
+{
+    background-color: transparent;
+    color: @text;
+    border: none;
+    outline: none;
+}
+QListView::item
+{
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+QListView::item:hover
+{
+    background-color: @subtleHover;
+}
+QListView::item:selected
+{
+    background-color: @subtleHover;
+    color: @text;
+}
+
+/*  Menus  */
+QMenu
+{
+    background-color: @sheet;
+    color: @text;
+    border: 1px solid @border;
+    padding: 4px;
+}
+QMenu::item
+{
+    padding: 6px 24px 6px 12px;
+    border-radius: 4px;
+}
+QMenu::item:selected
+{
+    background-color: @subtleHover;
+}
+QMenu::item:disabled
+{
+    color: @textDisabled;
+}
+QMenu::separator
+{
+    height: 1px;
+    background-color: @border;
+    margin: 4px 8px;
+}
+
+/*  The date fields' calendar  */
+QCalendarWidget QWidget#qt_calendar_navigationbar
+{
+    background-color: @sheet;
+}
+QCalendarWidget QToolButton
+{
+    color: @text;
+    background-color: transparent;
+    border-radius: 4px;
+    padding: 4px 8px;
+}
+QCalendarWidget QToolButton:hover
+{
+    background-color: @subtleHover;
+}
+QCalendarWidget QAbstractItemView
+{
+    background-color: @sheet;
+    selection-background-color: @accent;
+    selection-color: @accentText;
+    outline: none;
+}
+
+/*  Scroll bars  */
+QScrollBar:vertical
+{
+    background: transparent;
+    width: 10px;
+    margin: 0;
+}
+QScrollBar:horizontal
+{
+    background: transparent;
+    height: 10px;
+    margin: 0;
+}
+QScrollBar::handle
+{
+    background-color: @textDisabled;
+    border-radius: 3px;
+    margin: 2px;
+}
+QScrollBar::handle:vertical
+{
+    min-height: 24px;
+}
+QScrollBar::handle:horizontal
+{
+    min-width: 24px;
+}
+QScrollBar::handle:hover
+{
+    background-color: @textSecondary;
+}
+QScrollBar::add-line, QScrollBar::sub-line, QScrollBar::add-page, QScrollBar::sub-page
+{
+    background: none;
+    border: none;
+    width: 0;
+    height: 0;
+}
+
+/*  Text and buttons of the settings, dialogs and pages  */
+/*  In many scripts the signs above the letters are taller than the font says  */
+QLabel
+{
+    padding-top: 1px;
+}
+QLabel#secondary
+{
+    color: @textSecondary;
+}
+QLabel#error
+{
+    color: @error;
+}
+QFrame#card
+{
+    background-color: @card;
+    border: 1px solid @border;
+    border-radius: 6px;
+}
+QPushButton
+{
+    background-color: @field;
+    color: @text;
+    border: 1px solid @border;
+    border-radius: 4px;
+    padding: 6px 14px;
+}
+QPushButton:hover
+{
+    background-color: @fieldHover;
+}
+QPushButton:focus
+{
+    border-color: @accentOnWindow;
+}
+QPushButton:disabled
+{
+    color: @textDisabled;
+}
+QPushButton#primary
+{
+    background-color: @accent;
+    color: @accentText;
+    border-color: @accent;
+}
+QProgressBar
+{
+    background-color: @field;
+    border: 1px solid @border;
+    border-radius: 3px;
+    max-height: 6px;
+}
+QProgressBar::chunk
+{
+    background-color: @accent;
+    border-radius: 2px;
+}

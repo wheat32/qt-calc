@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.wheat32.QtCalc</id>
+  <name>Calculator</name>
+  <name xml:lang="af">Sakrekenaar</name>
+  <name xml:lang="am">ካልኩሌተር</name>
+  <name xml:lang="ar">الحاسبة</name>
+  <name xml:lang="az">Kalkulyator</name>
+  <name xml:lang="be">Калькулятар</name>
+  <name xml:lang="bg">Калкулатор</name>
+  <name xml:lang="bn">ক্যালকুলেটর</name>
+  <name xml:lang="bs">Kalkulator</name>
+  <name xml:lang="ca">Calculadora</name>
+  <name xml:lang="cs">Kalkulačka</name>
+  <name xml:lang="cy">Cyfrifiannell</name>
+  <name xml:lang="da">Lommeregner</name>
+  <name xml:lang="de">Rechner</name>
+  <name xml:lang="el">Αριθμομηχανή</name>
+  <name xml:lang="eo">Kalkulilo</name>
+  <name xml:lang="es">Calculadora</name>
+  <name xml:lang="et">Kalkulaator</name>
+  <name xml:lang="eu">Kalkulagailua</name>
+  <name xml:lang="fa">ماشین‌حساب</name>
+  <name xml:lang="fi">Laskin</name>
+  <name xml:lang="fr">Calculatrice</name>
+  <name xml:lang="ga">Áireamhán</name>
+  <name xml:lang="gl">Calculadora</name>
+  <name xml:lang="gu">કૅલ્ક્યુલેટર</name>
+  <name xml:lang="he">מחשבון</name>
+  <name xml:lang="hi">कैलकुलेटर</name>
+  <name xml:lang="hr">Kalkulator</name>
+  <name xml:lang="hu">Számológép</name>
+  <name xml:lang="hy">Հաշվիչ</name>
+  <name xml:lang="id">Kalkulator</name>
+  <name xml:lang="is">Reiknivél</name>
+  <name xml:lang="it">Calcolatrice</name>
+  <name xml:lang="ja">電卓</name>
+  <name xml:lang="ka">კალკულატორი</name>
+  <name xml:lang="kk">Калькулятор</name>
+  <name xml:lang="km">ម៉ាស៊ីនគិតលេខ</name>
+  <name xml:lang="kn">ಕ್ಯಾಲ್ಕುಲೇಟರ್</name>
+  <name xml:lang="ko">계산기</name>
+  <name xml:lang="lt">Skaičiuotuvas</name>
+  <name xml:lang="lv">Kalkulators</name>
+  <name xml:lang="mk">Калкулатор</name>
+  <name xml:lang="ml">കാൽക്കുലേറ്റർ</name>
+  <name xml:lang="mn">Тооны машин</name>
+  <name xml:lang="mr">कॅल्क्युलेटर</name>
+  <name xml:lang="ms">Kalkulator</name>
+  <name xml:lang="my">ဂဏန်းတွက်စက်</name>
+  <name xml:lang="nb">Kalkulator</name>
+  <name xml:lang="ne">क्याल्कुलेटर</name>
+  <name xml:lang="nl">Rekenmachine</name>
+  <name xml:lang="nn">Kalkulator</name>
+  <name xml:lang="pa">ਕੈਲਕੂਲੇਟਰ</name>
+  <name xml:lang="pl">Kalkulator</name>
+  <name xml:lang="pt-BR">Calculadora</name>
+  <name xml:lang="pt-PT">Calculadora</name>
+  <name xml:lang="ru">Калькулятор</name>
+  <name xml:lang="si">ගණක යන්ත්‍රය</name>
+  <name xml:lang="sk">Kalkulačka</name>
+  <name xml:lang="sl">Kalkulator</name>
+  <name xml:lang="sq">Makina llogaritëse</name>
+  <name xml:lang="sr">Калкулатор</name>
+  <name xml:lang="sr@latin">Kalkulator</name>
+  <name xml:lang="sv">Kalkylator</name>
+  <name xml:lang="sw">Kikokotoo</name>
+  <name xml:lang="ta">கால்குலேட்டர்</name>
+  <name xml:lang="te">కాలిక్యులేటర్</name>
+  <name xml:lang="th">เครื่องคิดเลข</name>
+  <name xml:lang="tr">Hesap Makinesi</name>
+  <name xml:lang="uk">Калькулятор</name>
+  <name xml:lang="ur">کیلکولیٹر</name>
+  <name xml:lang="uz">Kalkulyator</name>
+  <name xml:lang="vi">Máy tính</name>
+  <name xml:lang="zh-CN">计算器</name>
+  <name xml:lang="zh-HK">計數機</name>
+  <name xml:lang="zh-TW">計算機</name>
+  <summary>Calculate, convert units and plot graphs</summary>
+  <summary xml:lang="af">Bereken, skakel eenhede om en teken grafieke</summary>
+  <summary xml:lang="am">አስላ፣ አሃዶችን ለውጥ እና ግራፎችን ሣል</summary>
+  <summary xml:lang="ar">إجراء الحسابات وتحويل الوحدات ورسم المنحنيات البيانية</summary>
+  <summary xml:lang="az">Hesablayın, vahidləri çevirin və qrafik qurun</summary>
+  <summary xml:lang="be">Вылічэнні, пераўтварэнне адзінак і пабудова графікаў</summary>
+  <summary xml:lang="bg">Изчисления, преобразуване на мерни единици и чертане на графики</summary>
+  <summary xml:lang="bn">গণনা করুন, একক রূপান্তর করুন ও গ্রাফ আঁকুন</summary>
+  <summary xml:lang="bs">Računanje, pretvaranje jedinica i crtanje grafika</summary>
+  <summary xml:lang="ca">Feu càlculs, convertiu unitats i dibuixeu gràfics</summary>
+  <summary xml:lang="cs">Výpočty, převody jednotek a vykreslování grafů</summary>
+  <summary xml:lang="cy">Cyfrifo, trosi unedau a phlotio graffiau</summary>
+  <summary xml:lang="da">Beregn, omregn enheder og tegn grafer</summary>
+  <summary xml:lang="de">Rechnen, Einheiten umrechnen und Graphen zeichnen</summary>
+  <summary xml:lang="el">Υπολογισμοί, μετατροπή μονάδων και γραφικές παραστάσεις</summary>
+  <summary xml:lang="eo">Kalkuli, konverti mezurunuojn kaj desegni grafikaĵojn</summary>
+  <summary xml:lang="es">Hacer cálculos, convertir unidades y dibujar gráficas</summary>
+  <summary xml:lang="et">Arvuta, teisenda ühikuid ja joonista graafikuid</summary>
+  <summary xml:lang="eu">Egin kalkuluak, bihurtu unitateak eta marraztu grafikoak</summary>
+  <summary xml:lang="fa">محاسبه، تبدیل واحدها و رسم نمودار</summary>
+  <summary xml:lang="fi">Laske, muunna yksiköitä ja piirrä kuvaajia</summary>
+  <summary xml:lang="fil">Magkalkula, mag-convert ng mga unit at mag-plot ng mga graph</summary>
+  <summary xml:lang="fr">Calculer, convertir des unités et tracer des graphiques</summary>
+  <summary xml:lang="ga">Ríomh, tiontaigh aonaid agus tarraing graif</summary>
+  <summary xml:lang="gl">Facer cálculos, converter unidades e debuxar gráficas</summary>
+  <summary xml:lang="gu">ગણતરી કરો, એકમો બદલો અને ગ્રાફ દોરો</summary>
+  <summary xml:lang="he">חישובים, המרת יחידות ושרטוט גרפים</summary>
+  <summary xml:lang="hi">गणना करें, इकाइयाँ बदलें और ग्राफ़ बनाएँ</summary>
+  <summary xml:lang="hr">Izračuni, pretvorba jedinica i crtanje grafova</summary>
+  <summary xml:lang="hu">Számolás, mértékegységek átváltása és grafikonok rajzolása</summary>
+  <summary xml:lang="hy">Հաշվարկել, փոխարկել միավորներ և կառուցել գրաֆիկներ</summary>
+  <summary xml:lang="id">Menghitung, mengonversi satuan, dan membuat grafik</summary>
+  <summary xml:lang="is">Reikna, umreikna einingar og teikna gröf</summary>
+  <summary xml:lang="it">Esegui calcoli, converti unità e traccia grafici</summary>
+  <summary xml:lang="ja">計算、単位の換算、グラフの描画</summary>
+  <summary xml:lang="ka">გამოთვლა, ერთეულების გარდაქმნა და გრაფიკების აგება</summary>
+  <summary xml:lang="kk">Есептеу, бірліктерді түрлендіру және графиктер салу</summary>
+  <summary xml:lang="km">គណនា បម្លែងឯកតា និងគូសក្រាប</summary>
+  <summary xml:lang="kn">ಲೆಕ್ಕಹಾಕಿ, ಏಕಮಾನಗಳನ್ನು ಪರಿವರ್ತಿಸಿ ಮತ್ತು ಗ್ರಾಫ್‌ಗಳನ್ನು ರಚಿಸಿ</summary>
+  <summary xml:lang="ko">계산, 단위 변환 및 그래프 그리기</summary>
+  <summary xml:lang="lt">Skaičiuokite, keiskite matavimo vienetus ir braižykite grafikus</summary>
+  <summary xml:lang="lv">Rēķiniet, pārveidojiet mērvienības un zīmējiet grafikus</summary>
+  <summary xml:lang="mk">Пресметувајте, претворајте единици и цртајте графици</summary>
+  <summary xml:lang="ml">കണക്കുകൂട്ടുക, യൂണിറ്റുകൾ മാറ്റുക, ഗ്രാഫുകൾ വരയ്ക്കുക</summary>
+  <summary xml:lang="mn">Тооцоолох, нэгж хөрвүүлэх, график зурах</summary>
+  <summary xml:lang="mr">गणना करा, एकके रूपांतरित करा आणि आलेख काढा</summary>
+  <summary xml:lang="ms">Mengira, menukar unit dan memplot graf</summary>
+  <summary xml:lang="my">တွက်ချက်ရန်၊ ယူနစ်ပြောင်းရန်နှင့် ဂရပ်ဆွဲရန်</summary>
+  <summary xml:lang="nb">Regn, gjør om enheter og tegn grafer</summary>
+  <summary xml:lang="ne">गणना गर्नुहोस्, एकाइ रूपान्तरण गर्नुहोस् र ग्राफ बनाउनुहोस्</summary>
+  <summary xml:lang="nl">Rekenen, eenheden omrekenen en grafieken tekenen</summary>
+  <summary xml:lang="nn">Rekn, gjer om einingar og teikn grafar</summary>
+  <summary xml:lang="pa">ਗਣਨਾ ਕਰੋ, ਇਕਾਈਆਂ ਬਦਲੋ ਅਤੇ ਗ੍ਰਾਫ਼ ਬਣਾਓ</summary>
+  <summary xml:lang="pl">Obliczenia, przeliczanie jednostek i rysowanie wykresów</summary>
+  <summary xml:lang="pt-BR">Fazer cálculos, converter unidades e traçar gráficos</summary>
+  <summary xml:lang="pt-PT">Fazer cálculos, converter unidades e traçar gráficos</summary>
+  <summary xml:lang="ro">Calculează, convertește unități și trasează grafice</summary>
+  <summary xml:lang="ru">Вычисления, преобразование единиц и построение графиков</summary>
+  <summary xml:lang="si">ගණනය කරන්න, ඒකක පරිවර්තනය කරන්න සහ ප්‍රස්තාර අඳින්න</summary>
+  <summary xml:lang="sk">Výpočty, prevody jednotiek a kreslenie grafov</summary>
+  <summary xml:lang="sl">Računanje, pretvarjanje enot in risanje grafov</summary>
+  <summary xml:lang="sq">Llogaritni, konvertoni njësi dhe vizatoni grafikë</summary>
+  <summary xml:lang="sr">Рачунајте, претварајте јединице и цртајте графике</summary>
+  <summary xml:lang="sr@latin">Računajte, pretvarajte jedinice i crtajte grafike</summary>
+  <summary xml:lang="sv">Räkna, omvandla enheter och rita grafer</summary>
+  <summary xml:lang="sw">Kokotoa, geuza vipimo na uchore grafu</summary>
+  <summary xml:lang="ta">கணக்கிடவும், அலகுகளை மாற்றவும், வரைபடங்களை வரையவும்</summary>
+  <summary xml:lang="te">లెక్కించండి, యూనిట్లను మార్చండి, గ్రాఫ్‌లు గీయండి</summary>
+  <summary xml:lang="th">คำนวณ แปลงหน่วย และสร้างกราฟ</summary>
+  <summary xml:lang="tr">Hesaplama yapın, birimleri dönüştürün ve grafik çizin</summary>
+  <summary xml:lang="uk">Обчислення, перетворення одиниць і побудова графіків</summary>
+  <summary xml:lang="ur">حساب کریں، اکائیاں تبدیل کریں اور گراف بنائیں</summary>
+  <summary xml:lang="uz">Hisoblash, birliklarni oʻgirish va grafik chizish</summary>
+  <summary xml:lang="vi">Tính toán, chuyển đổi đơn vị và vẽ đồ thị</summary>
+  <summary xml:lang="zh-CN">计算、换算单位和绘制图形</summary>
+  <summary xml:lang="zh-HK">計算、換算單位及繪製圖形</summary>
+  <summary xml:lang="zh-TW">計算、換算單位及繪製圖形</summary>
+  <developer id="io.github.wheat32">
+    <name>wheat32</name>
+  </developer>
+  <metadata_license>MIT</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+
+  <description>
+    <p>
+      A clean, simple calculator with a familiar layout. It follows the light or
+      dark style and the accent color of your desktop.
+    </p>
+    <ul>
+      <li>Standard and scientific calculators with history and memory</li>
+      <li>A programmer calculator with hexadecimal, decimal, octal and binary numbers, and bit shifts</li>
+      <li>An expression mode, for typing a whole calculation at once</li>
+      <li>Graphing, statistics and date calculation</li>
+      <li>Converters for length, weight, temperature, data, energy and more</li>
+      <li>A library of mathematical and physical constants, and your own constant keys</li>
+      <li>Undo and redo</li>
+    </ul>
+  </description>
+
+  <categories>
+    <category>Utility</category>
+    <category>Calculator</category>
+  </categories>
+  <icon type="stock">io.github.wheat32.QtCalc</icon>
+  <launchable type="desktop-id">io.github.wheat32.QtCalc.desktop</launchable>
+  <provides>
+    <binary>qt-calc</binary>
+  </provides>
+
+  <url type="homepage">https://github.com/wheat32/qt-calc</url>
+  <url type="bugtracker">https://github.com/wheat32/qt-calc/issues</url>
+  <url type="vcs-browser">https://github.com/wheat32/qt-calc</url>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>The standard calculator with its history</caption>
+      <image>https://raw.githubusercontent.com/wheat32/qt-calc/main/screenshots/standard.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The scientific calculator</caption>
+      <image>https://raw.githubusercontent.com/wheat32/qt-calc/main/screenshots/scientific.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The programmer calculator</caption>
+      <image>https://raw.githubusercontent.com/wheat32/qt-calc/main/screenshots/programmer.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Graphing</caption>
+      <image>https://raw.githubusercontent.com/wheat32/qt-calc/main/screenshots/graphing.png</image>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="@APP_FULL_VERSION@" date="@APP_RELEASE_DATE@" type="@APP_RELEASE_TYPE@">
+      <url type="details">https://github.com/wheat32/qt-calc/releases/tag/v@APP_FULL_VERSION@</url>
+    </release>
+  </releases>
+
+  <content_rating type="oars-1.1"/>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+  </supports>
+</component>

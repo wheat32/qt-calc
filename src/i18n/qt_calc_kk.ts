@@ -1,0 +1,2924 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE TS>
+<TS version="2.1" language="kk" sourcelanguage="en">
+<context>
+    <name>Browser</name>
+    <message>
+        <location filename="../browser.h" line="23"/>
+        <source>Open Manually</source>
+        <translation>Қолмен ашу</translation>
+    </message>
+    <message>
+        <location filename="../browser.h" line="24"/>
+        <source>Your browser could not be opened. Visit this page:
+
+%1</source>
+        <translation>Браузерді ашу мүмкін болмады. Мына бетке өтіңіз:
+
+%1</translation>
+    </message>
+</context>
+<context>
+    <name>CalcPage</name>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="60"/>
+        <source>Cannot divide by zero</source>
+        <translation>Нөлге бөлуге болмайды</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="63"/>
+        <source>Result is undefined</source>
+        <translation>Нәтиже анықталмаған</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="66"/>
+        <source>Invalid input</source>
+        <translation>Енгізілген мән жарамсыз</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="70"/>
+        <source>Overflow</source>
+        <extracomment>Shown in place of a result that is too large.</extracomment>
+        <translation>Толып кету</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="81"/>
+        <source>Copy</source>
+        <translation>Көшіру</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="87"/>
+        <source>Paste</source>
+        <translation>Кірістіру</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="96"/>
+        <source>Undo</source>
+        <translation>Болдырмау</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="99"/>
+        <source>Redo</source>
+        <translation>Қайталау</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="122"/>
+        <source>Clear all memory</source>
+        <translation>Бүкіл жадты тазалау</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="124"/>
+        <source>Memory recall</source>
+        <translation>Жадтан шақыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="126"/>
+        <source>Memory add</source>
+        <translation>Жадқа қосу</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="127"/>
+        <source>Memory subtract</source>
+        <translation>Жадтан азайту</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="128"/>
+        <source>Memory store</source>
+        <translation>Жадқа сақтау</translation>
+    </message>
+    <message>
+        <location filename="../pages/calcPage.cpp" line="129"/>
+        <source>Show memory</source>
+        <translation>Жадты көрсету</translation>
+    </message>
+</context>
+<context>
+    <name>CalculatorPage</name>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="61"/>
+        <source>Sine</source>
+        <translation>Синус</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="61"/>
+        <source>Arcsine</source>
+        <translation>Арксинус</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="62"/>
+        <source>Hyperbolic sine</source>
+        <translation>Гиперболалық синус</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="63"/>
+        <source>Inverse hyperbolic sine</source>
+        <translation>Кері гиперболалық синус</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="66"/>
+        <source>Cosine</source>
+        <translation>Косинус</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="66"/>
+        <source>Arccosine</source>
+        <translation>Арккосинус</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="67"/>
+        <source>Hyperbolic cosine</source>
+        <translation>Гиперболалық косинус</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="68"/>
+        <source>Inverse hyperbolic cosine</source>
+        <translation>Кері гиперболалық косинус</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="71"/>
+        <source>Tangent</source>
+        <translation>Тангенс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="71"/>
+        <source>Arctangent</source>
+        <translation>Арктангенс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="72"/>
+        <source>Hyperbolic tangent</source>
+        <translation>Гиперболалық тангенс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="73"/>
+        <source>Inverse hyperbolic tangent</source>
+        <translation>Кері гиперболалық тангенс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="76"/>
+        <source>Secant</source>
+        <translation>Секанс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="76"/>
+        <source>Arcsecant</source>
+        <translation>Арксеканс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="77"/>
+        <source>Hyperbolic secant</source>
+        <translation>Гиперболалық секанс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="78"/>
+        <source>Inverse hyperbolic secant</source>
+        <translation>Кері гиперболалық секанс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="81"/>
+        <source>Cosecant</source>
+        <translation>Косеканс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="81"/>
+        <source>Arccosecant</source>
+        <translation>Арккосеканс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="82"/>
+        <source>Hyperbolic cosecant</source>
+        <translation>Гиперболалық косеканс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="83"/>
+        <source>Inverse hyperbolic cosecant</source>
+        <translation>Кері гиперболалық косеканс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="87"/>
+        <source>Cotangent</source>
+        <translation>Котангенс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="87"/>
+        <source>Arccotangent</source>
+        <translation>Арккотангенс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="88"/>
+        <source>Hyperbolic cotangent</source>
+        <translation>Гиперболалық котангенс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="89"/>
+        <source>Inverse hyperbolic cotangent</source>
+        <translation>Кері гиперболалық котангенс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="207"/>
+        <source>Positive or negative</source>
+        <translation>Таңбаны өзгерту</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="215"/>
+        <source>Decimal separator</source>
+        <translation>Ондық бөлгіш</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="221"/>
+        <source>Divide by</source>
+        <translation>Бөлу</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="223"/>
+        <source>Multiply by</source>
+        <translation>Көбейту</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="225"/>
+        <source>Minus</source>
+        <translation>Минус</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="227"/>
+        <source>Plus</source>
+        <translation>Плюс</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="229"/>
+        <source>Equals</source>
+        <translation>Тең</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="238"/>
+        <source>Percent</source>
+        <translation>Пайыз</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="249"/>
+        <source>Clear entry</source>
+        <translation>Енгізілгенді тазалау</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="254"/>
+        <location filename="../pages/calculatorPage.cpp" line="308"/>
+        <location filename="../pages/calculatorPage.cpp" line="527"/>
+        <source>Clear</source>
+        <translation>Тазалау</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="256"/>
+        <location filename="../pages/calculatorPage.cpp" line="309"/>
+        <source>Backspace</source>
+        <translation>Соңғы таңбаны өшіру</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="263"/>
+        <location filename="../pages/calculatorPage.cpp" line="322"/>
+        <source>Reciprocal</source>
+        <translation>Кері сан</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="265"/>
+        <location filename="../pages/calculatorPage.cpp" line="318"/>
+        <source>Square</source>
+        <extracomment>The key that multiplies a number by itself.</extracomment>
+        <translation>Квадрат</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="266"/>
+        <location filename="../pages/calculatorPage.cpp" line="336"/>
+        <source>Square root</source>
+        <translation>Квадрат түбір</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="287"/>
+        <source>More functions on the keys below</source>
+        <translation>Төмендегі түймелердегі қосымша функциялар</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="294"/>
+        <source>Pi</source>
+        <translation>Пи саны</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="299"/>
+        <source>Euler&apos;s number</source>
+        <translation>Эйлер саны</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="317"/>
+        <source>Cube</source>
+        <extracomment>The key for the third power of a number.</extracomment>
+        <translation>Куб</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="323"/>
+        <location filename="../pages/calculatorPage.cpp" line="602"/>
+        <source>Absolute value</source>
+        <translation>Абсолют мән</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="325"/>
+        <source>Exponent of ten</source>
+        <translation>10 санының дәреже көрсеткіші</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="332"/>
+        <source>Modulo</source>
+        <translation>Бөлгендегі қалдық</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="336"/>
+        <source>Cube root</source>
+        <translation>Куб түбір</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="342"/>
+        <source>Left parenthesis</source>
+        <translation>Сол жақша</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="348"/>
+        <source>Right parenthesis</source>
+        <translation>Оң жақша</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="355"/>
+        <source>Factorial</source>
+        <translation>Факториал</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="359"/>
+        <source>x to the power of y</source>
+        <translation>x санының y дәрежесі</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="359"/>
+        <source>y root of x</source>
+        <translation>x санының y дәрежелі түбірі</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="365"/>
+        <source>Ten to the power of x</source>
+        <translation>10 санының x дәрежесі</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="366"/>
+        <source>Two to the power of x</source>
+        <translation>2 санының x дәрежесі</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="371"/>
+        <source>Logarithm</source>
+        <translation>Ондық логарифм</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="371"/>
+        <source>Logarithm of x to base y</source>
+        <translation>y негізі бойынша x логарифмі</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="382"/>
+        <source>Natural logarithm</source>
+        <translation>Натурал логарифм</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="383"/>
+        <source>e to the power of x</source>
+        <translation>e санының x дәрежесі</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="396"/>
+        <source>Scientific notation</source>
+        <translation>Экспоненциалды жазылым</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="407"/>
+        <source>Trigonometry</source>
+        <translation>Тригонометрия</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="410"/>
+        <source>Function</source>
+        <extracomment>Opens a menu with more mathematical functions.</extracomment>
+        <translation>Функциялар</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="412"/>
+        <source>Constants</source>
+        <translation>Тұрақтылар</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="487"/>
+        <source>%1: %2</source>
+        <translation>%1: %2</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="488"/>
+        <source>%1: empty, click to store a number</source>
+        <translation>%1: бос, санды сақтау үшін басыңыз</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="498"/>
+        <source>Store %1</source>
+        <translation>Сақтау: %1</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="503"/>
+        <source>Choose from the constants…</source>
+        <translation>Тұрақтылардан таңдау…</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="513"/>
+        <source>Rename…</source>
+        <translation>Атын өзгерту…</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="516"/>
+        <source>Rename Key</source>
+        <translation>Түйме атын өзгерту</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="517"/>
+        <source>Name:</source>
+        <translation>Аты:</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="520"/>
+        <source>Rename</source>
+        <translation>Атын өзгерту</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="521"/>
+        <source>Cancel</source>
+        <translation>Бас тарту</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="564"/>
+        <source>Inverse functions</source>
+        <translation>Кері функциялар</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="570"/>
+        <source>Hyperbolic functions</source>
+        <translation>Гиперболалық функциялар</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="603"/>
+        <source>Round down</source>
+        <translation>Төмен қарай дөңгелектеу</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="604"/>
+        <source>Round up</source>
+        <translation>Жоғары қарай дөңгелектеу</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="605"/>
+        <source>Random number</source>
+        <translation>Кездейсоқ сан</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="610"/>
+        <source>Decimal degrees to degrees, minutes and seconds</source>
+        <translation>Ондық градусты градус, минут және секундқа түрлендіру</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="611"/>
+        <source>Degrees, minutes and seconds to decimal degrees</source>
+        <translation>Градус, минут және секундты ондық градусқа түрлендіру</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="718"/>
+        <source>Angles in degrees</source>
+        <translation>Бұрыштар градуспен</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="723"/>
+        <source>Angles in radians</source>
+        <translation>Бұрыштар радианмен</translation>
+    </message>
+    <message>
+        <location filename="../pages/calculatorPage.cpp" line="728"/>
+        <source>Angles in gradians</source>
+        <translation>Бұрыштар градпен</translation>
+    </message>
+</context>
+<context>
+    <name>ConstantPicker</name>
+    <message>
+        <location filename="../widgets/constantPicker.cpp" line="112"/>
+        <source>Constants</source>
+        <translation>Тұрақтылар</translation>
+    </message>
+    <message>
+        <location filename="../widgets/constantPicker.cpp" line="117"/>
+        <source>Search constants</source>
+        <translation>Тұрақтыларды іздеу</translation>
+    </message>
+    <message>
+        <location filename="../widgets/constantPicker.cpp" line="178"/>
+        <source>No constants found.</source>
+        <translation>Тұрақтылар табылмады.</translation>
+    </message>
+</context>
+<context>
+    <name>Constants</name>
+    <message>
+        <location filename="../math/constants.cpp" line="9"/>
+        <source>Mathematics</source>
+        <translation>Математика</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="10"/>
+        <source>Universal</source>
+        <translation>Әмбебап</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="11"/>
+        <source>Electromagnetism</source>
+        <translation>Электромагнетизм</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="12"/>
+        <source>Atomic and nuclear</source>
+        <translation>Атомдық және ядролық</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="13"/>
+        <source>Thermodynamics</source>
+        <translation>Термодинамика</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="14"/>
+        <source>Gravitation and astronomy</source>
+        <translation>Гравитация және астрономия</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="19"/>
+        <source>Pi</source>
+        <translation>Пи саны</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="21"/>
+        <source>Euler&apos;s number</source>
+        <translation>Эйлер саны</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="23"/>
+        <source>Golden ratio</source>
+        <translation>Алтын қима</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="25"/>
+        <source>Euler-Mascheroni constant</source>
+        <translation>Эйлер – Маскерони тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="27"/>
+        <source>Square root of 2</source>
+        <translation>2 санының квадрат түбірі</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="30"/>
+        <source>Speed of light in vacuum</source>
+        <translation>Жарықтың вакуумдағы жылдамдығы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="31"/>
+        <source>Planck constant</source>
+        <translation>Планк тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="32"/>
+        <source>Reduced Planck constant</source>
+        <translation>Келтірілген Планк тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="34"/>
+        <source>Planck length</source>
+        <translation>Планк ұзындығы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="35"/>
+        <source>Planck mass</source>
+        <translation>Планк массасы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="36"/>
+        <source>Planck time</source>
+        <translation>Планк уақыты</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="38"/>
+        <source>Elementary charge</source>
+        <translation>Элементар заряд</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="39"/>
+        <source>Vacuum permittivity</source>
+        <translation>Электрлік тұрақты</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="40"/>
+        <source>Vacuum permeability</source>
+        <translation>Магниттік тұрақты</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="41"/>
+        <source>Impedance of vacuum</source>
+        <translation>Вакуумның толқындық кедергісі</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="42"/>
+        <source>Conductance quantum</source>
+        <translation>Өткізгіштік кванты</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="44"/>
+        <source>Magnetic flux quantum</source>
+        <translation>Магнит ағынының кванты</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="46"/>
+        <source>Josephson constant</source>
+        <translation>Джозефсон тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="48"/>
+        <source>Von Klitzing constant</source>
+        <translation>Фон Клитцинг тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="51"/>
+        <source>Fine-structure constant</source>
+        <translation>Нәзік түзіліс тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="52"/>
+        <source>Electron mass</source>
+        <translation>Электрон массасы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="53"/>
+        <source>Proton mass</source>
+        <translation>Протон массасы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="54"/>
+        <source>Neutron mass</source>
+        <translation>Нейтрон массасы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="55"/>
+        <source>Atomic mass constant</source>
+        <translation>Массаның атомдық бірлігі</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="56"/>
+        <source>Bohr radius</source>
+        <translation>Бор радиусы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="57"/>
+        <source>Bohr magneton</source>
+        <translation>Бор магнетоны</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="58"/>
+        <source>Rydberg constant</source>
+        <translation>Ридберг тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="59"/>
+        <source>Electronvolt</source>
+        <translation>Электронвольт</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="61"/>
+        <source>Avogadro constant</source>
+        <translation>Авогадро тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="62"/>
+        <source>Boltzmann constant</source>
+        <translation>Больцман тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="63"/>
+        <source>Molar gas constant</source>
+        <translation>Әмбебап газ тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="65"/>
+        <source>Faraday constant</source>
+        <translation>Фарадей тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="66"/>
+        <source>Stefan-Boltzmann constant</source>
+        <translation>Стефан – Больцман тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="68"/>
+        <source>Wien wavelength displacement constant</source>
+        <translation>Толқын ұзындығына арналған Вин тұрақтысы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="70"/>
+        <source>Standard atmosphere</source>
+        <translation>Қалыпты атмосфера</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="72"/>
+        <source>Gravitational constant</source>
+        <translation>Гравитациялық тұрақты</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="73"/>
+        <source>Standard gravity</source>
+        <translation>Еркін түсудің стандартты үдеуі</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="74"/>
+        <source>Astronomical unit</source>
+        <translation>Астрономиялық бірлік</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="75"/>
+        <source>Light-year</source>
+        <translation>Жарық жылы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="76"/>
+        <source>Parsec</source>
+        <translation>Парсек</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="77"/>
+        <source>Nominal solar radius</source>
+        <translation>Күннің номинал радиусы</translation>
+    </message>
+    <message>
+        <location filename="../math/constants.cpp" line="78"/>
+        <source>Nominal Earth equatorial radius</source>
+        <translation>Жердің номинал экваторлық радиусы</translation>
+    </message>
+</context>
+<context>
+    <name>ConverterPage</name>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="64"/>
+        <source>First unit</source>
+        <extracomment>The unit of the first of two values.</extracomment>
+        <translation>Бірінші өлшем бірлігі</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="66"/>
+        <source>Second unit</source>
+        <extracomment>The unit of the second of two values, not the unit of time.</extracomment>
+        <translation>Екінші өлшем бірлігі</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="150"/>
+        <source>Swap units</source>
+        <translation>Бірліктерді алмастыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="152"/>
+        <source>Clear entry</source>
+        <translation>Енгізілгенді тазалау</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="156"/>
+        <source>Backspace</source>
+        <translation>Соңғы таңбаны өшіру</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="170"/>
+        <source>Positive or negative</source>
+        <translation>Таңбаны өзгерту</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="181"/>
+        <source>Decimal separator</source>
+        <translation>Ондық бөлгіш</translation>
+    </message>
+    <message>
+        <location filename="../pages/converterPage.cpp" line="250"/>
+        <source>About equal to %1</source>
+        <extracomment>%1 is the same value in other units: &quot;0.3 m 12 in&quot;.</extracomment>
+        <translation>Шамамен тең: %1</translation>
+    </message>
+</context>
+<context>
+    <name>DatePage</name>
+    <message>
+        <location filename="../pages/datePage.cpp" line="78"/>
+        <source>Difference between dates</source>
+        <translation>Күндер арасындағы айырма</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="79"/>
+        <source>Add or subtract time</source>
+        <translation>Уақыт қосу немесе азайту</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="80"/>
+        <source>What to calculate</source>
+        <translation>Нені есептеу керек</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="110"/>
+        <location filename="../pages/datePage.cpp" line="113"/>
+        <location filename="../pages/datePage.cpp" line="135"/>
+        <location filename="../pages/datePage.cpp" line="136"/>
+        <source>From</source>
+        <extracomment>The first of two dates.</extracomment>
+        <translation>Бастапқы күн</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="112"/>
+        <location filename="../pages/datePage.cpp" line="114"/>
+        <source>To</source>
+        <extracomment>The second of two dates.</extracomment>
+        <translation>Соңғы күн</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="119"/>
+        <source>Difference</source>
+        <extracomment>The time between two dates.</extracomment>
+        <translation>Айырма</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="139"/>
+        <source>Add</source>
+        <extracomment>Adds years, months and days to a date.</extracomment>
+        <translation>Қосу</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="141"/>
+        <source>Subtract</source>
+        <extracomment>Takes years, months and days off a date.</extracomment>
+        <translation>Азайту</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="142"/>
+        <source>Add or subtract</source>
+        <translation>Қосу немесе азайту</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="159"/>
+        <source>Years</source>
+        <translation>Жыл</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="160"/>
+        <source>Months</source>
+        <translation>Ай</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="161"/>
+        <source>Days</source>
+        <translation>Күн</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="166"/>
+        <source>Date</source>
+        <translation>Күні</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="180"/>
+        <source>1 year</source>
+        <translation>1 жыл</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="180"/>
+        <source>%n years</source>
+        <translation>
+            <numerusform>%n жыл</numerusform>
+            <numerusform>%n жыл</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="184"/>
+        <source>1 month</source>
+        <translation>1 ай</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="184"/>
+        <source>%n months</source>
+        <translation>
+            <numerusform>%n ай</numerusform>
+            <numerusform>%n ай</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="188"/>
+        <source>1 week</source>
+        <translation>1 апта</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="188"/>
+        <source>%n weeks</source>
+        <translation>
+            <numerusform>%n апта</numerusform>
+            <numerusform>%n апта</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="192"/>
+        <source>1 day</source>
+        <translation>1 күн</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../pages/datePage.cpp" line="192"/>
+        <source>%n days</source>
+        <translation>
+            <numerusform>%n күн</numerusform>
+            <numerusform>%n күн</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="195"/>
+        <source>Same dates</source>
+        <translation>Бірдей күндер</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="195"/>
+        <source>, </source>
+        <comment>between the parts of a duration</comment>
+        <translation>, </translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="198"/>
+        <source>%L1 days</source>
+        <translation>%L1 күн</translation>
+    </message>
+    <message>
+        <location filename="../pages/datePage.cpp" line="204"/>
+        <source>This date is out of range</source>
+        <translation>Бұл күн рұқсат етілген ауқымнан тыс</translation>
+    </message>
+</context>
+<context>
+    <name>ExpressionPage</name>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="83"/>
+        <source>Functions</source>
+        <extracomment>Opens a menu with every mathematical function.</extracomment>
+        <translation>Функциялар</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="84"/>
+        <source>Constants</source>
+        <translation>Тұрақтылар</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="100"/>
+        <source>Type a calculation</source>
+        <translation>Өрнекті енгізіңіз</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="101"/>
+        <source>Calculation</source>
+        <translation>Есептеу</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="169"/>
+        <source>Clear</source>
+        <translation>Тазалау</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="174"/>
+        <source>Backspace</source>
+        <translation>Соңғы таңбаны өшіру</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="179"/>
+        <source>Equals</source>
+        <translation>Тең</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="183"/>
+        <source>The last result</source>
+        <translation>Соңғы нәтиже</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="269"/>
+        <source>Unknown name: %1</source>
+        <translation>Белгісіз атау: %1</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="273"/>
+        <source>The calculation is incomplete</source>
+        <translation>Өрнек аяқталмаған</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="277"/>
+        <source>This cannot be calculated</source>
+        <translation>Мұны есептеу мүмкін емес</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="436"/>
+        <source>Angles in degrees</source>
+        <translation>Бұрыштар градуспен</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="441"/>
+        <source>Angles in radians</source>
+        <translation>Бұрыштар радианмен</translation>
+    </message>
+    <message>
+        <location filename="../pages/expressionPage.cpp" line="446"/>
+        <source>Angles in gradians</source>
+        <translation>Бұрыштар градпен</translation>
+    </message>
+</context>
+<context>
+    <name>GraphView</name>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="63"/>
+        <source>Zoom in</source>
+        <translation>Үлкейту</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="64"/>
+        <source>Zoom out</source>
+        <translation>Кішірейту</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="65"/>
+        <source>Reset view</source>
+        <translation>Көріністі қалпына келтіру</translation>
+    </message>
+    <message>
+        <location filename="../widgets/graphView.cpp" line="56"/>
+        <source>Graph</source>
+        <translation>График</translation>
+    </message>
+</context>
+<context>
+    <name>GraphingPage</name>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="56"/>
+        <source>Remove equation</source>
+        <translation>Теңдеуді жою</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="75"/>
+        <source>Enter an equation</source>
+        <translation>Теңдеуді енгізіңіз</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="90"/>
+        <source>Hide equation</source>
+        <translation>Теңдеуді жасыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="91"/>
+        <source>Show equation</source>
+        <translation>Теңдеуді көрсету</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="141"/>
+        <source>Such as y = x^2 or x^2 + y^2 = 9</source>
+        <translation>Мысалы, y = x^2 немесе x^2 + y^2 = 9</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="290"/>
+        <source>This is not an equation</source>
+        <translation>Бұл теңдеу емес</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="294"/>
+        <source>Unknown name: %1</source>
+        <translation>Белгісіз атау: %1</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="331"/>
+        <source>Angles in radians</source>
+        <translation>Бұрыштар радианмен</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="336"/>
+        <source>Angles in degrees</source>
+        <translation>Бұрыштар градуспен</translation>
+    </message>
+    <message>
+        <location filename="../pages/graphingPage.cpp" line="341"/>
+        <source>Angles in gradians</source>
+        <translation>Бұрыштар градпен</translation>
+    </message>
+</context>
+<context>
+    <name>Localization</name>
+    <message>
+        <location filename="../localization.cpp" line="23"/>
+        <source>Afrikaans</source>
+        <translation>Африкаанс тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="24"/>
+        <source>Albanian</source>
+        <translation>Албан тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="25"/>
+        <source>Amharic</source>
+        <translation>Амхар тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="26"/>
+        <source>Arabic</source>
+        <translation>Араб тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="27"/>
+        <source>Armenian</source>
+        <translation>Армян тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="28"/>
+        <source>Azerbaijani</source>
+        <translation>Әзірбайжан тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="29"/>
+        <source>Basque</source>
+        <translation>Баск тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="30"/>
+        <source>Belarusian</source>
+        <translation>Беларусь тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="31"/>
+        <source>Bengali</source>
+        <translation>Бенгал тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="32"/>
+        <source>Bosnian</source>
+        <translation>Босния тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="33"/>
+        <source>Bulgarian</source>
+        <translation>Болгар тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="34"/>
+        <source>Burmese</source>
+        <translation>Бирма тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="35"/>
+        <source>Catalan</source>
+        <translation>Каталан тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="36"/>
+        <source>Chinese (Hong Kong)</source>
+        <translation>Қытай тілі (Сянган)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="37"/>
+        <source>Chinese (Simplified)</source>
+        <translation>Қытай тілі (жеңілдетілген жазу)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="38"/>
+        <source>Chinese (Traditional)</source>
+        <translation>Қытай тілі (дәстүрлі жазу)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="39"/>
+        <source>Croatian</source>
+        <translation>Хорват тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="40"/>
+        <source>Czech</source>
+        <translation>Чех тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="41"/>
+        <source>Danish</source>
+        <translation>Дат тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="42"/>
+        <source>Dutch</source>
+        <translation>Нидерланд тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="43"/>
+        <source>English (United Kingdom)</source>
+        <translation>Ағылшын тілі (Ұлыбритания)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="44"/>
+        <source>English (United States)</source>
+        <translation>Ағылшын тілі (Америка Құрама Штаттары)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="45"/>
+        <source>Esperanto</source>
+        <translation>Эсперанто тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="46"/>
+        <source>Estonian</source>
+        <translation>Эстон тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="47"/>
+        <source>Filipino</source>
+        <translation>Филиппин тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="48"/>
+        <source>Finnish</source>
+        <translation>Фин тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="49"/>
+        <source>French</source>
+        <translation>Француз тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="50"/>
+        <source>French (Canada)</source>
+        <translation>Француз тілі (Канада)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="51"/>
+        <source>Galician</source>
+        <translation>Галисия тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="52"/>
+        <source>Georgian</source>
+        <translation>Грузин тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="53"/>
+        <source>German</source>
+        <translation>Неміс тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="54"/>
+        <source>German (Switzerland)</source>
+        <translation>Неміс тілі (Швейцария)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="55"/>
+        <source>Greek</source>
+        <translation>Грек тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="56"/>
+        <source>Gujarati</source>
+        <translation>Гуджарати тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="57"/>
+        <source>Hebrew</source>
+        <translation>Иврит тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="58"/>
+        <source>Hindi</source>
+        <translation>Хинди тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="59"/>
+        <source>Hungarian</source>
+        <translation>Венгр тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="60"/>
+        <source>Icelandic</source>
+        <translation>Исланд тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="61"/>
+        <source>Indonesian</source>
+        <translation>Индонезия тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="62"/>
+        <source>Irish</source>
+        <translation>Ирланд тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="63"/>
+        <source>Italian</source>
+        <translation>Итальян тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="64"/>
+        <source>Japanese</source>
+        <translation>Жапон тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="65"/>
+        <source>Kannada</source>
+        <translation>Каннада тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="66"/>
+        <source>Kazakh</source>
+        <translation>Қазақ тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="67"/>
+        <source>Khmer</source>
+        <translation>Кхмер тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="68"/>
+        <source>Korean</source>
+        <translation>Корей тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="69"/>
+        <source>Latvian</source>
+        <translation>Латыш тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="70"/>
+        <source>Lithuanian</source>
+        <translation>Литва тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="71"/>
+        <source>Macedonian</source>
+        <translation>Македон тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="72"/>
+        <source>Malay</source>
+        <translation>Малай тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="73"/>
+        <source>Malayalam</source>
+        <translation>Малаялам тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="74"/>
+        <source>Marathi</source>
+        <translation>Маратхи тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="75"/>
+        <source>Mongolian</source>
+        <translation>Моңғол тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="76"/>
+        <source>Nepali</source>
+        <translation>Непал тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="77"/>
+        <source>Norwegian Bokmål</source>
+        <translation>Норвегиялық букмол тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="78"/>
+        <source>Norwegian Nynorsk</source>
+        <translation>Норвегиялық нюнорск тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="79"/>
+        <source>Persian</source>
+        <translation>Парсы тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="80"/>
+        <source>Polish</source>
+        <translation>Поляк тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="81"/>
+        <source>Portuguese (Brazil)</source>
+        <translation>Португал тілі (Бразилия)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="82"/>
+        <source>Portuguese (Portugal)</source>
+        <translation>Португал тілі (Португалия)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="83"/>
+        <source>Punjabi</source>
+        <translation>Пенджаб тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="84"/>
+        <source>Romanian</source>
+        <translation>Румын тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="85"/>
+        <source>Russian</source>
+        <translation>Орыс тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="86"/>
+        <source>Serbian</source>
+        <translation>Серб тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="87"/>
+        <source>Serbian (Latin)</source>
+        <translation>Серб тілі (латын жазуы)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="88"/>
+        <source>Sinhala</source>
+        <translation>Сингал тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="89"/>
+        <source>Slovak</source>
+        <translation>Словак тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="90"/>
+        <source>Slovenian</source>
+        <translation>Словен тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="91"/>
+        <source>Spanish</source>
+        <translation>Испан тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="92"/>
+        <source>Spanish (Latin America)</source>
+        <translation>Испан тілі (Латын Америкасы)</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="93"/>
+        <source>Swahili</source>
+        <translation>Суахили тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="94"/>
+        <source>Swedish</source>
+        <translation>Швед тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="95"/>
+        <source>Tamil</source>
+        <translation>Тамил тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="96"/>
+        <source>Telugu</source>
+        <translation>Телугу тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="97"/>
+        <source>Thai</source>
+        <translation>Тай тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="98"/>
+        <source>Turkish</source>
+        <translation>Түрік тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="99"/>
+        <source>Ukrainian</source>
+        <translation>Украин тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="100"/>
+        <source>Urdu</source>
+        <translation>Урду тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="101"/>
+        <source>Uzbek</source>
+        <translation>Өзбек тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="102"/>
+        <source>Vietnamese</source>
+        <translation>Вьетнам тілі</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="103"/>
+        <source>Welsh</source>
+        <translation>Валлий тілі</translation>
+    </message>
+</context>
+<context>
+    <name>MainWindow</name>
+    <message>
+        <location filename="../mainWindow.cpp" line="138"/>
+        <source>Open menu</source>
+        <translation>Мәзірді ашу</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="139"/>
+        <source>Keep on top</source>
+        <translation>Басқа терезелердің үстінде ұстау</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="140"/>
+        <source>Undo</source>
+        <translation>Болдырмау</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="141"/>
+        <source>Redo</source>
+        <translation>Қайталау</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="142"/>
+        <source>History</source>
+        <translation>Журнал</translation>
+    </message>
+    <message>
+        <location filename="../mainWindow.cpp" line="328"/>
+        <source>Update to version %1</source>
+        <translation>%1 нұсқасына жаңарту</translation>
+    </message>
+</context>
+<context>
+    <name>ModeInfo</name>
+    <message>
+        <location filename="../modeInfo.cpp" line="12"/>
+        <source>Volume</source>
+        <translation>Көлем</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="15"/>
+        <source>Length</source>
+        <translation>Ұзындық</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="18"/>
+        <source>Weight and mass</source>
+        <translation>Салмақ және масса</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="21"/>
+        <source>Temperature</source>
+        <translation>Температура</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="24"/>
+        <source>Energy</source>
+        <translation>Энергия</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="27"/>
+        <source>Area</source>
+        <translation>Аудан</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="30"/>
+        <source>Speed</source>
+        <translation>Жылдамдық</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="33"/>
+        <source>Time</source>
+        <translation>Уақыт</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="37"/>
+        <source>Power</source>
+        <extracomment>Power as in watts.</extracomment>
+        <translation>Қуат</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="41"/>
+        <source>Data</source>
+        <extracomment>Amounts of data, as in megabytes.</extracomment>
+        <translation>Деректер</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="44"/>
+        <source>Pressure</source>
+        <translation>Қысым</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="47"/>
+        <source>Angle</source>
+        <translation>Бұрыш</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="104"/>
+        <source>Standard</source>
+        <extracomment>The calculator mode for everyday calculations.</extracomment>
+        <translation>Стандартты</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="107"/>
+        <source>Scientific</source>
+        <translation>Инженерлік</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="111"/>
+        <source>Expression</source>
+        <extracomment>The calculator mode for typing whole expressions such as 2*(3+4).</extracomment>
+        <translation>Өрнек</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="114"/>
+        <source>Graphing</source>
+        <translation>Графиктер</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="117"/>
+        <source>Programmer</source>
+        <translation>Бағдарламашы</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="120"/>
+        <source>Date calculation</source>
+        <translation>Күнді есептеу</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="123"/>
+        <source>Statistics</source>
+        <translation>Статистика</translation>
+    </message>
+    <message>
+        <location filename="../modeInfo.cpp" line="129"/>
+        <source>Settings</source>
+        <translation>Параметрлер</translation>
+    </message>
+</context>
+<context>
+    <name>NavigationPane</name>
+    <message>
+        <location filename="../widgets/navigationPane.cpp" line="125"/>
+        <source>Close menu</source>
+        <translation>Мәзірді жабу</translation>
+    </message>
+    <message>
+        <location filename="../widgets/navigationPane.cpp" line="143"/>
+        <source>Calculator</source>
+        <translation>Калькулятор</translation>
+    </message>
+    <message>
+        <location filename="../widgets/navigationPane.cpp" line="150"/>
+        <source>Converter</source>
+        <translation>Түрлендіргіш</translation>
+    </message>
+</context>
+<context>
+    <name>ProgrammerPage</name>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="65"/>
+        <source>Arithmetic shift</source>
+        <translation>Арифметикалық ығыстыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="66"/>
+        <source>Logical shift</source>
+        <translation>Логикалық ығыстыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="67"/>
+        <source>Rotate circular shift</source>
+        <translation>Циклдік ығыстыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="69"/>
+        <source>Rotate through carry circular shift</source>
+        <translation>Тасымал арқылы циклдік ығыстыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="152"/>
+        <source>Full keypad</source>
+        <translation>Толық пернетақта</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="154"/>
+        <source>Bit toggling keypad</source>
+        <translation>Биттер пернетақтасы</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="198"/>
+        <source>Show memory</source>
+        <translation>Жадты көрсету</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="157"/>
+        <source>Bitwise</source>
+        <translation>Биттік</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="158"/>
+        <source>Bit shift</source>
+        <translation>Бит ығыстыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="180"/>
+        <source>Hexadecimal</source>
+        <translation>Он алтылық</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="182"/>
+        <source>Decimal</source>
+        <extracomment>The number system with ten digits.</extracomment>
+        <translation>Ондық</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="183"/>
+        <source>Octal</source>
+        <translation>Сегіздік</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="184"/>
+        <source>Binary</source>
+        <translation>Екілік</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="197"/>
+        <source>Memory store</source>
+        <translation>Жадқа сақтау</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="279"/>
+        <location filename="../pages/programmerPage.cpp" line="479"/>
+        <source>Left shift</source>
+        <translation>Солға ығыстыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="283"/>
+        <location filename="../pages/programmerPage.cpp" line="480"/>
+        <source>Right shift</source>
+        <translation>Оңға ығыстыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="291"/>
+        <source>Clear</source>
+        <translation>Тазалау</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="292"/>
+        <source>Backspace</source>
+        <translation>Соңғы таңбаны өшіру</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="299"/>
+        <source>Left parenthesis</source>
+        <translation>Сол жақша</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="304"/>
+        <source>Right parenthesis</source>
+        <translation>Оң жақша</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="308"/>
+        <source>Modulo</source>
+        <translation>Бөлгендегі қалдық</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="309"/>
+        <source>Divide by</source>
+        <translation>Бөлу</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="310"/>
+        <source>Multiply by</source>
+        <translation>Көбейту</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="311"/>
+        <source>Minus</source>
+        <translation>Минус</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="312"/>
+        <source>Plus</source>
+        <translation>Плюс</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="318"/>
+        <source>Positive or negative</source>
+        <translation>Таңбаны өзгерту</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="320"/>
+        <source>Decimal separator</source>
+        <translation>Ондық бөлгіш</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="322"/>
+        <source>Equals</source>
+        <translation>Тең</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="479"/>
+        <source>Rotate left</source>
+        <translation>Солға циклдік ығыстыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="480"/>
+        <source>Rotate right</source>
+        <translation>Оңға циклдік ығыстыру</translation>
+    </message>
+    <message>
+        <location filename="../pages/programmerPage.cpp" line="501"/>
+        <source>%L1-bit numbers</source>
+        <extracomment>The size of the numbers in the Programmer mode; %L1 is 8, 16, 32 or 64.</extracomment>
+        <translation>%L1 биттік сандар</translation>
+    </message>
+</context>
+<context>
+    <name>QAbstractSpinBox</name>
+    <message>
+        <location filename="../localization.cpp" line="122"/>
+        <source>&amp;Select All</source>
+        <translation>Барлығын &amp;таңдау</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="124"/>
+        <source>&amp;Step up</source>
+        <extracomment>Makes the number one larger.</extracomment>
+        <translation>&amp;Арттыру</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="126"/>
+        <source>Step &amp;down</source>
+        <extracomment>Makes the number one smaller.</extracomment>
+        <translation>К&amp;еміту</translation>
+    </message>
+</context>
+<context>
+    <name>QLineEdit</name>
+    <message>
+        <location filename="../localization.cpp" line="113"/>
+        <source>&amp;Undo</source>
+        <extracomment>In the menu of a text field. &quot;&amp;&quot; stands before the letter that is the shortcut.</extracomment>
+        <translation>&amp;Болдырмау</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="114"/>
+        <source>&amp;Redo</source>
+        <translation>&amp;Қайталау</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="115"/>
+        <source>Cu&amp;t</source>
+        <translation>Қ&amp;ию</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="116"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Көшіру</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="117"/>
+        <source>&amp;Paste</source>
+        <translation>Кі&amp;рістіру</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="118"/>
+        <source>Delete</source>
+        <translation>Жою</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="119"/>
+        <source>Select All</source>
+        <translation>Барлығын таңдау</translation>
+    </message>
+</context>
+<context>
+    <name>QWidgetTextControl</name>
+    <message>
+        <location filename="../localization.cpp" line="120"/>
+        <source>&amp;Copy</source>
+        <translation>&amp;Көшіру</translation>
+    </message>
+    <message>
+        <location filename="../localization.cpp" line="121"/>
+        <source>Select All</source>
+        <translation>Барлығын таңдау</translation>
+    </message>
+</context>
+<context>
+    <name>SettingsPage</name>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="74"/>
+        <source>Appearance</source>
+        <translation>Сыртқы түрі</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="93"/>
+        <source>Language</source>
+        <translation>Тіл</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <source>Use system setting</source>
+        <translation>Жүйедегідей</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="96"/>
+        <source>Light</source>
+        <extracomment>The light color theme.</extracomment>
+        <translation>Ашық</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="98"/>
+        <source>Dark</source>
+        <extracomment>The dark color theme.</extracomment>
+        <translation>Күңгірт</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="105"/>
+        <source>Theme</source>
+        <translation>Тақырып</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <source>Result in the title bar</source>
+        <translation>Нәтижені терезе тақырыбында көрсету</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <source>Also shows it in the task switcher.</source>
+        <translation>Ол терезелерді ауыстырғышта да көрсетіледі.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
+        <source>Calculation</source>
+        <extracomment>The heading over the settings about how the app calculates.</extracomment>
+        <translation>Есептеу</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="112"/>
+        <source>Automatic</source>
+        <translation>Автоматты</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <source>Decimal places</source>
+        <translation>Үтірден кейінгі таңбалар</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="122"/>
+        <source>Only rounds what is shown.</source>
+        <translation>Тек көрсетілетін мән дөңгелектеледі.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="123"/>
+        <source>Constant keys</source>
+        <translation>Тұрақтылар түймелері</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="124"/>
+        <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
+        <translation>Инженерлік режимде өз сандарыңызға арналған C1–C6 түймелерін көрсетеді.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <source>Keep the history</source>
+        <translation>Журналды сақтау</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="127"/>
+        <source>The history is still there after a restart.</source>
+        <translation>Журнал қайта іске қосқаннан кейін де сақталады.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <source>Updates</source>
+        <translation>Жаңартулар</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="137"/>
+        <source>Check for updates at startup</source>
+        <translation>Іске қосылғанда жаңартуларды тексеру</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="211"/>
+        <source>About</source>
+        <translation>Бағдарлама туралы</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <source>Native</source>
+        <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
+        <translation>Нативті жинақ</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="222"/>
+        <source>Version %1 (%2)</source>
+        <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
+        <translation>%1 нұсқасы (%2)</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="236"/>
+        <source>Source code</source>
+        <translation>Бастапқы код</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="237"/>
+        <source>Report a problem</source>
+        <translation>Мәселе туралы хабарлау</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="239"/>
+        <source>Made with %1, %2, %3 and %4.</source>
+        <translation>%1, %2, %3 және %4 көмегімен жасалған.</translation>
+    </message>
+</context>
+<context>
+    <name>SidePanel</name>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="26"/>
+        <source>History</source>
+        <translation>Журнал</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="27"/>
+        <source>Memory</source>
+        <translation>Жад</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="28"/>
+        <source>There&apos;s no history yet.</source>
+        <translation>Журнал әзірге бос.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="28"/>
+        <source>Delete</source>
+        <translation>Жою</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="29"/>
+        <source>There&apos;s nothing saved in memory.</source>
+        <translation>Жадта ештеңе сақталмаған.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="30"/>
+        <source>Clear memory item</source>
+        <translation>Жад элементін тазалау</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="31"/>
+        <source>Add to memory item</source>
+        <translation>Жад элементіне қосу</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="32"/>
+        <source>Subtract from memory item</source>
+        <translation>Жад элементінен азайту</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <source>Clear all history</source>
+        <translation>Бүкіл журналды тазалау</translation>
+    </message>
+    <message>
+        <location filename="../widgets/sidePanel.cpp" line="137"/>
+        <source>Clear all memory</source>
+        <translation>Бүкіл жадты тазалау</translation>
+    </message>
+</context>
+<context>
+    <name>StatisticsPage</name>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="61"/>
+        <source>Add</source>
+        <extracomment>Puts the numbers typed beside it on the list.</extracomment>
+        <translation>Қосу</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="46"/>
+        <source>The numbers you add are listed here.</source>
+        <translation>Қосқан сандарыңыз осында көрсетіледі.</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="47"/>
+        <source>Remove</source>
+        <translation>Жою</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <source>Clear</source>
+        <translation>Тазалау</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <source>Copy results</source>
+        <translation>Нәтижелерді көшіру</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="56"/>
+        <source>One or more numbers</source>
+        <translation>Бір немесе бірнеше сан</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="57"/>
+        <source>Numbers to add</source>
+        <translation>Қосылатын сандар</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="59"/>
+        <source>Separate several numbers with spaces, or paste a column of a spreadsheet.</source>
+        <translation>Сандарды бос орынмен бөліңіз немесе электрондық кестенің бағанын кірістіріңіз.</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="97"/>
+        <source>Count</source>
+        <translation>Саны</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="98"/>
+        <source>Sum</source>
+        <translation>Қосынды</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="100"/>
+        <source>Mean</source>
+        <extracomment>The arithmetic mean, the average.</extracomment>
+        <translation>Орташа мән</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="101"/>
+        <source>Median</source>
+        <translation>Медиана</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="102"/>
+        <source>Minimum</source>
+        <translation>Минимум</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="103"/>
+        <source>Maximum</source>
+        <translation>Максимум</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="104"/>
+        <source>Standard deviation (sample)</source>
+        <translation>Стандартты ауытқу (таңдама)</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="105"/>
+        <source>Standard deviation (population)</source>
+        <translation>Стандартты ауытқу (бас жиынтық)</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="106"/>
+        <source>Sum of squares</source>
+        <translation>Квадраттар қосындысы</translation>
+    </message>
+    <message>
+        <location filename="../pages/statisticsPage.cpp" line="137"/>
+        <source>“%1” is not a number.</source>
+        <translation>«%1» сан емес.</translation>
+    </message>
+</context>
+<context>
+    <name>Units</name>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="24"/>
+        <source>Milliliters</source>
+        <translation>Миллилитр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="25"/>
+        <source>Cubic centimeters</source>
+        <translation>Текше сантиметр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="26"/>
+        <source>Liters</source>
+        <translation>Литр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="27"/>
+        <source>Cubic meters</source>
+        <translation>Текше метр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="28"/>
+        <source>Teaspoons (US)</source>
+        <translation>Шай қасық (АҚШ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="29"/>
+        <source>Tablespoons (US)</source>
+        <translation>Ас қасық (АҚШ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="30"/>
+        <source>Fluid ounces (US)</source>
+        <translation>Сұйық унция (АҚШ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="31"/>
+        <source>Cups (US)</source>
+        <translation>Кесе (АҚШ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="32"/>
+        <source>Pints (US)</source>
+        <translation>Пинта (АҚШ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="33"/>
+        <source>Quarts (US)</source>
+        <translation>Кварта (АҚШ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="34"/>
+        <source>Gallons (US)</source>
+        <translation>Галлон (АҚШ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="35"/>
+        <source>Cubic inches</source>
+        <translation>Текше дюйм</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="36"/>
+        <source>Cubic feet</source>
+        <translation>Текше фут</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="37"/>
+        <source>Cubic yards</source>
+        <translation>Текше ярд</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="38"/>
+        <source>Teaspoons (UK)</source>
+        <translation>Шай қасық (Ұлыбритания)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="39"/>
+        <source>Tablespoons (UK)</source>
+        <translation>Ас қасық (Ұлыбритания)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="40"/>
+        <source>Fluid ounces (UK)</source>
+        <translation>Сұйық унция (Ұлыбритания)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="41"/>
+        <source>Pints (UK)</source>
+        <translation>Пинта (Ұлыбритания)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="42"/>
+        <source>Quarts (UK)</source>
+        <translation>Кварта (Ұлыбритания)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="43"/>
+        <source>Gallons (UK)</source>
+        <translation>Галлон (Ұлыбритания)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="47"/>
+        <source>Angstroms</source>
+        <translation>Ангстрем</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="48"/>
+        <source>Nanometers</source>
+        <translation>Нанометр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="49"/>
+        <source>Microns</source>
+        <translation>Микрон</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="50"/>
+        <source>Millimeters</source>
+        <translation>Миллиметр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="51"/>
+        <source>Centimeters</source>
+        <translation>Сантиметр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="52"/>
+        <source>Meters</source>
+        <translation>Метр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="53"/>
+        <source>Kilometers</source>
+        <translation>Километр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="54"/>
+        <source>Inches</source>
+        <translation>Дюйм</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="55"/>
+        <source>Feet</source>
+        <translation>Фут</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="56"/>
+        <source>Yards</source>
+        <translation>Ярд</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="57"/>
+        <source>Miles</source>
+        <translation>Миля</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="58"/>
+        <source>Nautical miles</source>
+        <translation>Теңіз милясы</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="59"/>
+        <source>Light-years</source>
+        <translation>Жарық жылы</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="63"/>
+        <source>Carats</source>
+        <translation>Карат</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="64"/>
+        <source>Milligrams</source>
+        <translation>Миллиграмм</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="65"/>
+        <source>Centigrams</source>
+        <translation>Сантиграмм</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="66"/>
+        <source>Decigrams</source>
+        <translation>Дециграмм</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="67"/>
+        <source>Grams</source>
+        <translation>Грамм</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="68"/>
+        <source>Dekagrams</source>
+        <translation>Декаграмм</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="69"/>
+        <source>Hectograms</source>
+        <translation>Гектограмм</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="70"/>
+        <source>Kilograms</source>
+        <translation>Килограмм</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="71"/>
+        <source>Metric tonnes</source>
+        <translation>Метрикалық тонна</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="72"/>
+        <source>Ounces</source>
+        <translation>Унция</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="73"/>
+        <source>Pounds</source>
+        <translation>Фунт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="74"/>
+        <source>Stone</source>
+        <translation>Стоун</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="75"/>
+        <source>Short tons (US)</source>
+        <translation>Қысқа тонна (АҚШ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="76"/>
+        <source>Long tons (UK)</source>
+        <translation>Ұзын тонна (Ұлыбритания)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="80"/>
+        <source>Celsius</source>
+        <translation>Цельсий градусы</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="81"/>
+        <source>Fahrenheit</source>
+        <translation>Фаренгейт градусы</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="82"/>
+        <source>Kelvin</source>
+        <translation>Кельвин</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="88"/>
+        <source>Electronvolts</source>
+        <translation>Электронвольт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="89"/>
+        <source>Joules</source>
+        <translation>Джоуль</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="90"/>
+        <source>Kilojoules</source>
+        <translation>Килоджоуль</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="91"/>
+        <source>Thermal calories</source>
+        <translation>Термохимиялық калория</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="92"/>
+        <source>Food calories</source>
+        <translation>Тағамдық калория</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="93"/>
+        <source>Foot-pounds</source>
+        <translation>Фут-фунт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="94"/>
+        <source>British thermal units</source>
+        <translation>Британдық жылу бірлігі</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="95"/>
+        <source>Watt-hours</source>
+        <translation>Ватт-сағат</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="96"/>
+        <source>Kilowatt-hours</source>
+        <translation>Киловатт-сағат</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="100"/>
+        <source>Square millimeters</source>
+        <translation>Шаршы миллиметр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="101"/>
+        <source>Square centimeters</source>
+        <translation>Шаршы сантиметр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="102"/>
+        <source>Square meters</source>
+        <translation>Шаршы метр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="103"/>
+        <source>Hectares</source>
+        <translation>Гектар</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="104"/>
+        <source>Square kilometers</source>
+        <translation>Шаршы километр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="105"/>
+        <source>Square inches</source>
+        <translation>Шаршы дюйм</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="106"/>
+        <source>Square feet</source>
+        <translation>Шаршы фут</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="107"/>
+        <source>Square yards</source>
+        <translation>Шаршы ярд</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="108"/>
+        <source>Acres</source>
+        <translation>Акр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="109"/>
+        <source>Square miles</source>
+        <translation>Шаршы миля</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="113"/>
+        <source>Centimeters per second</source>
+        <translation>Секундына сантиметр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="114"/>
+        <source>Meters per second</source>
+        <translation>Секундына метр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="115"/>
+        <source>Kilometers per hour</source>
+        <translation>Сағатына километр</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="116"/>
+        <source>Feet per second</source>
+        <translation>Секундына фут</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="117"/>
+        <source>Miles per hour</source>
+        <translation>Сағатына миля</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="118"/>
+        <source>Knots</source>
+        <translation>Түйін</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="120"/>
+        <source>Mach</source>
+        <extracomment>The speed of sound, at sea level and 20 °C.</extracomment>
+        <translation>Мах</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="124"/>
+        <source>Microseconds</source>
+        <translation>Микросекунд</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="125"/>
+        <source>Milliseconds</source>
+        <translation>Миллисекунд</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="126"/>
+        <source>Seconds</source>
+        <translation>Секунд</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="127"/>
+        <source>Minutes</source>
+        <translation>Минут</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="128"/>
+        <source>Hours</source>
+        <translation>Сағат</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="129"/>
+        <source>Days</source>
+        <translation>Күн</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="130"/>
+        <source>Weeks</source>
+        <translation>Апта</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="131"/>
+        <source>Years</source>
+        <translation>Жыл</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="135"/>
+        <source>Watts</source>
+        <translation>Ватт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="136"/>
+        <source>Kilowatts</source>
+        <translation>Киловатт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="137"/>
+        <source>Horsepower (US)</source>
+        <translation>Ат күші (АҚШ)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="138"/>
+        <source>Horsepower (metric)</source>
+        <translation>Ат күші (метрикалық)</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="139"/>
+        <source>Foot-pounds/minute</source>
+        <translation>Минутына фут-фунт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="140"/>
+        <source>BTUs/minute</source>
+        <translation>Минутына БЖБ</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="144"/>
+        <source>Bits</source>
+        <translation>Бит</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="145"/>
+        <source>Nibbles</source>
+        <translation>Жартылай байт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="146"/>
+        <source>Bytes</source>
+        <translation>Байт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="147"/>
+        <source>Kilobits</source>
+        <translation>Килобит</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="148"/>
+        <source>Kibibits</source>
+        <translation>Кибибит</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="149"/>
+        <source>Kilobytes</source>
+        <translation>Килобайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="150"/>
+        <source>Kibibytes</source>
+        <translation>Кибибайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="151"/>
+        <source>Megabits</source>
+        <translation>Мегабит</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="152"/>
+        <source>Mebibits</source>
+        <translation>Мебибит</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="153"/>
+        <source>Megabytes</source>
+        <translation>Мегабайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="154"/>
+        <source>Mebibytes</source>
+        <translation>Мебибайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="155"/>
+        <source>Gigabits</source>
+        <translation>Гигабит</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="156"/>
+        <source>Gibibits</source>
+        <translation>Гибибит</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="157"/>
+        <source>Gigabytes</source>
+        <translation>Гигабайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="158"/>
+        <source>Gibibytes</source>
+        <translation>Гибибайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="159"/>
+        <source>Terabits</source>
+        <translation>Терабит</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="160"/>
+        <source>Tebibits</source>
+        <translation>Тебибит</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="161"/>
+        <source>Terabytes</source>
+        <translation>Терабайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="162"/>
+        <source>Tebibytes</source>
+        <translation>Тебибайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="163"/>
+        <source>Petabytes</source>
+        <translation>Петабайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="164"/>
+        <source>Pebibytes</source>
+        <translation>Пебибайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="165"/>
+        <source>Exabytes</source>
+        <translation>Эксабайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="166"/>
+        <source>Exbibytes</source>
+        <translation>Эксбибайт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="170"/>
+        <source>Atmospheres</source>
+        <translation>Атмосфера</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="171"/>
+        <source>Bars</source>
+        <translation>Бар</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="172"/>
+        <source>Kilopascals</source>
+        <translation>Килопаскаль</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="173"/>
+        <source>Millimeters of mercury</source>
+        <translation>Сынап бағанының миллиметрі</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="174"/>
+        <source>Pascals</source>
+        <translation>Паскаль</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="175"/>
+        <source>Pounds per square inch</source>
+        <translation>Шаршы дюймге фунт</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="179"/>
+        <source>Degrees</source>
+        <translation>Градус</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="180"/>
+        <source>Radians</source>
+        <translation>Радиан</translation>
+    </message>
+    <message>
+        <location filename="../math/unitConversion.cpp" line="181"/>
+        <source>Gradians</source>
+        <translation>Град</translation>
+    </message>
+</context>
+<context>
+    <name>UpdatePanel</name>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="22"/>
+        <source>What&apos;s new</source>
+        <translation>Жаңалықтар</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="89"/>
+        <source>You have version %1.</source>
+        <translation>Сізде %1 нұсқасы орнатылған.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="90"/>
+        <location filename="../widgets/updatePanel.cpp" line="95"/>
+        <location filename="../widgets/updatePanel.cpp" line="100"/>
+        <source>Check for updates</source>
+        <translation>Жаңартуларды тексеру</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="94"/>
+        <source>Checking for updates…</source>
+        <translation>Жаңартулар тексерілуде…</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="99"/>
+        <source>You have the newest version, %1.</source>
+        <translation>Сізде ең жаңа нұсқа орнатылған: %1.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="104"/>
+        <source>Could not check for updates.</source>
+        <translation>Жаңартуларды тексеру мүмкін болмады.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="105"/>
+        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <source>Try again</source>
+        <translation>Әрекетті қайталау</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <source>Version %1 is available. You have version %2.</source>
+        <translation>%1 нұсқасы қолжетімді. Сізде %2 нұсқасы орнатылған.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="111"/>
+        <source>Update</source>
+        <translation>Жаңарту</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="111"/>
+        <location filename="../widgets/updatePanel.cpp" line="130"/>
+        <source>Download page</source>
+        <translation>Жүктеп алу беті</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="117"/>
+        <source>Downloading version %1…</source>
+        <translation>%1 нұсқасы жүктеп алынуда…</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="118"/>
+        <source>Cancel</source>
+        <translation>Бас тарту</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="122"/>
+        <source>Version %1 is installed. Restart the calculator to use it.</source>
+        <translation>%1 нұсқасы орнатылды. Оны пайдалану үшін калькуляторды қайта іске қосыңыз.</translation>
+    </message>
+    <message>
+        <location filename="../widgets/updatePanel.cpp" line="123"/>
+        <source>Restart</source>
+        <translation>Қайта іске қосу</translation>
+    </message>
+</context>
+<context>
+    <name>Updater</name>
+    <message>
+        <location filename="../update/updater.cpp" line="109"/>
+        <source>The folder of the AppImage cannot be written to.</source>
+        <translation>AppImage файлы орналасқан қалтаға жазу мүмкін емес.</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="162"/>
+        <source>The download was interrupted. Check your internet connection.</source>
+        <translation>Жүктеп алу үзілді. Интернет байланысын тексеріңіз.</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="168"/>
+        <source>The download could not be saved. The disk may be full.</source>
+        <translation>Жүктеп алынған файлды сақтау мүмкін болмады. Диск толып қалған болуы мүмкін.</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="182"/>
+        <source>The AppImage cannot be replaced. You may not have the permission to change it.</source>
+        <translation>AppImage файлын ауыстыру мүмкін емес. Сізде оны өзгертуге рұқсат болмауы мүмкін.</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="186"/>
+        <source>The download is damaged and was not installed.</source>
+        <translation>Жүктеп алынған файл зақымдалған, сондықтан орнатылмады.</translation>
+    </message>
+    <message>
+        <location filename="../update/updater.cpp" line="190"/>
+        <source>The new version could not be put in place.</source>
+        <translation>Ескі нұсқаны жаңасымен ауыстыру мүмкін болмады.</translation>
+    </message>
+</context>
+<context>
+    <name>main</name>
+    <message>
+        <location filename="../localization.cpp" line="249"/>
+        <source>Calculator</source>
+        <extracomment>The name of the app.</extracomment>
+        <translation>Калькулятор</translation>
+    </message>
+</context>
+</TS>

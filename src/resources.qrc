@@ -1,0 +1,51 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/assets">
+        <file alias="arrow-counterclockwise.svg">assets/arrow-counterclockwise.svg</file>
+        <file alias="arrow-clockwise.svg">assets/arrow-clockwise.svg</file>
+        <file alias="arrow-up-circle.svg">assets/arrow-up-circle.svg</file>
+        <file alias="arrows-collapse.svg">assets/arrows-collapse.svg</file>
+        <file alias="backspace.svg">assets/backspace.svg</file>
+        <file alias="bar-chart.svg">assets/bar-chart.svg</file>
+        <file alias="bounding-box.svg">assets/bounding-box.svg</file>
+        <file alias="box-seam.svg">assets/box-seam.svg</file>
+        <file alias="calculator.svg">assets/calculator.svg</file>
+        <file alias="calendar3.svg">assets/calendar3.svg</file>
+        <file alias="check-lg.svg">assets/check-lg.svg</file>
+        <file alias="chevron-down-light.svg">assets/chevron-down-light.svg</file>
+        <file alias="chevron-down.svg">assets/chevron-down.svg</file>
+        <file alias="clock-history.svg">assets/clock-history.svg</file>
+        <file alias="code-slash.svg">assets/code-slash.svg</file>
+        <file alias="compass.svg">assets/compass.svg</file>
+        <file alias="cup-straw.svg">assets/cup-straw.svg</file>
+        <file alias="device-hdd.svg">assets/device-hdd.svg</file>
+        <file alias="eye-slash.svg">assets/eye-slash.svg</file>
+        <file alias="eye.svg">assets/eye.svg</file>
+        <file alias="fire.svg">assets/fire.svg</file>
+        <file alias="fullscreen.svg">assets/fullscreen.svg</file>
+        <file alias="gear.svg">assets/gear.svg</file>
+        <file alias="graph-up.svg">assets/graph-up.svg</file>
+        <file alias="grid-3x3-gap.svg">assets/grid-3x3-gap.svg</file>
+        <file alias="input-cursor-text.svg">assets/input-cursor-text.svg</file>
+        <file alias="lightning-charge.svg">assets/lightning-charge.svg</file>
+        <file alias="list.svg">assets/list.svg</file>
+        <file alias="pin-angle-fill.svg">assets/pin-angle-fill.svg</file>
+        <file alias="pin-angle.svg">assets/pin-angle.svg</file>
+        <file alias="plus-lg.svg">assets/plus-lg.svg</file>
+        <file alias="rulers.svg">assets/rulers.svg</file>
+        <file alias="speedometer2.svg">assets/speedometer2.svg</file>
+        <file alias="stopwatch.svg">assets/stopwatch.svg</file>
+        <file alias="superscript.svg">assets/superscript.svg</file>
+        <file alias="thermometer-half.svg">assets/thermometer-half.svg</file>
+        <file alias="toggles.svg">assets/toggles.svg</file>
+        <file alias="trash3.svg">assets/trash3.svg</file>
+        <file alias="x-lg.svg">assets/x-lg.svg</file>
+        <file alias="zoom-in.svg">assets/zoom-in.svg</file>
+        <file alias="zoom-out.svg">assets/zoom-out.svg</file>
+        <file alias="app.svg">../io.github.wheat32.QtCalc.svg</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>version.json</file>
+        <file>style.qss</file>
+    </qresource>
+</RCC>

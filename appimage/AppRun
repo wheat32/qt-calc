@@ -1,0 +1,10 @@
+#!/bin/sh
+# AppRun
+# Starts the app inside the AppImage.
+
+# The system's Qt plugins are made for the system's Qt, not for the bundled one.
+unset QT_PLUGIN_PATH QT_QPA_PLATFORM_PLUGIN_PATH
+
+# The AppImage runtime sets APPDIR to where the AppImage is mounted. Without it,
+# this is an unpacked AppDir.
+exec "${APPDIR:-$(dirname "$(readlink -f "$0")")}/usr/bin/qt-calc" "$@"

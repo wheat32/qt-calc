@@ -1,0 +1,63 @@
+name: Bug Report
+description: Report a wrong result, a bug or unexpected behavior.
+labels: ["bug"]
+body:
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Pre-flight Checklist
+      description: Please confirm all of the following before submitting.
+      options:
+        - label: >
+            **This app is up to date**: I am running the latest [release](../../releases) or have
+            built from the latest `main` branch commit.
+          required: true
+        - label: >
+            I have **searched for duplicate issues** and have not found an existing report for this bug.
+          required: true
+  - type: textarea
+    id: system-specs
+    attributes:
+      label: System Specifications
+      description: The app's version is at the bottom of its Settings.
+      placeholder: |
+        Calculator version:  1.0.0
+        Installed as:        AppImage, Flatpak or built from source
+        Distro:              Fedora 43
+        Desktop:             KDE Plasma 6 on Wayland
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: For a wrong result, the mode and every key you pressed.
+      placeholder: |
+        1. Open the Scientific calculator
+        2. Press ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen, or what is the right result?
+    validations:
+      required: true
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual Behavior
+      description: What happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Screenshots, Logs and Additional Context
+      description: >
+        Start the app from a terminal (`~/.local/bin/qt-calc`) to see its log. Drag-and-drop images
+        directly into this field.
+    validations:
+      required: false
