@@ -815,86 +815,86 @@
 <context>
     <name>DatePage</name>
     <message>
-        <location filename="../pages/datePage.cpp" line="78"/>
+        <location filename="../pages/datePage.cpp" line="85"/>
         <source>Difference between dates</source>
         <translation>Verskil tussen datums</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="79"/>
+        <location filename="../pages/datePage.cpp" line="86"/>
         <source>Add or subtract time</source>
         <translation>Tel tyd by of trek tyd af</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="80"/>
+        <location filename="../pages/datePage.cpp" line="87"/>
         <source>What to calculate</source>
         <translation>Wat om te bereken</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="110"/>
-        <location filename="../pages/datePage.cpp" line="113"/>
-        <location filename="../pages/datePage.cpp" line="135"/>
-        <location filename="../pages/datePage.cpp" line="136"/>
+        <location filename="../pages/datePage.cpp" line="117"/>
+        <location filename="../pages/datePage.cpp" line="120"/>
+        <location filename="../pages/datePage.cpp" line="142"/>
+        <location filename="../pages/datePage.cpp" line="143"/>
         <source>From</source>
         <extracomment>The first of two dates.</extracomment>
         <translation>Van</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="112"/>
-        <location filename="../pages/datePage.cpp" line="114"/>
+        <location filename="../pages/datePage.cpp" line="119"/>
+        <location filename="../pages/datePage.cpp" line="121"/>
         <source>To</source>
         <extracomment>The second of two dates.</extracomment>
         <translation>Tot</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="119"/>
+        <location filename="../pages/datePage.cpp" line="126"/>
         <source>Difference</source>
         <extracomment>The time between two dates.</extracomment>
         <translation>Verskil</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="139"/>
+        <location filename="../pages/datePage.cpp" line="146"/>
         <source>Add</source>
         <extracomment>Adds years, months and days to a date.</extracomment>
         <translation>Tel by</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="141"/>
+        <location filename="../pages/datePage.cpp" line="148"/>
         <source>Subtract</source>
         <extracomment>Takes years, months and days off a date.</extracomment>
         <translation>Trek af</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="142"/>
+        <location filename="../pages/datePage.cpp" line="149"/>
         <source>Add or subtract</source>
         <translation>Tel by of trek af</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="159"/>
+        <location filename="../pages/datePage.cpp" line="166"/>
         <source>Years</source>
         <translation>Jare</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="160"/>
+        <location filename="../pages/datePage.cpp" line="167"/>
         <source>Months</source>
         <translation>Maande</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="161"/>
+        <location filename="../pages/datePage.cpp" line="168"/>
         <source>Days</source>
         <translation>Dae</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="166"/>
+        <location filename="../pages/datePage.cpp" line="173"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="180"/>
+        <location filename="../pages/datePage.cpp" line="187"/>
         <source>1 year</source>
         <translation>1 jaar</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="180"/>
+        <location filename="../pages/datePage.cpp" line="187"/>
         <source>%n years</source>
         <translation>
             <numerusform>%n jaar</numerusform>
@@ -902,12 +902,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="184"/>
+        <location filename="../pages/datePage.cpp" line="191"/>
         <source>1 month</source>
         <translation>1 maand</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="184"/>
+        <location filename="../pages/datePage.cpp" line="191"/>
         <source>%n months</source>
         <translation>
             <numerusform>%n maand</numerusform>
@@ -915,12 +915,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="188"/>
+        <location filename="../pages/datePage.cpp" line="195"/>
         <source>1 week</source>
         <translation>1 week</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="188"/>
+        <location filename="../pages/datePage.cpp" line="195"/>
         <source>%n weeks</source>
         <translation>
             <numerusform>%n week</numerusform>
@@ -928,12 +928,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="192"/>
+        <location filename="../pages/datePage.cpp" line="199"/>
         <source>1 day</source>
         <translation>1 dag</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="192"/>
+        <location filename="../pages/datePage.cpp" line="199"/>
         <source>%n days</source>
         <translation>
             <numerusform>%n dag</numerusform>
@@ -941,23 +941,23 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="195"/>
+        <location filename="../pages/datePage.cpp" line="202"/>
         <source>Same dates</source>
         <translation>Dieselfde datum</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="195"/>
+        <location filename="../pages/datePage.cpp" line="202"/>
         <source>, </source>
         <comment>between the parts of a duration</comment>
         <translation>, </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="198"/>
+        <location filename="../pages/datePage.cpp" line="205"/>
         <source>%L1 days</source>
         <translation>%L1 dae</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="204"/>
+        <location filename="../pages/datePage.cpp" line="211"/>
         <source>This date is out of range</source>
         <translation>Hierdie datum is buite die geldige bereik</translation>
     </message>
@@ -1039,22 +1039,22 @@
 <context>
     <name>GraphView</name>
     <message>
-        <location filename="../widgets/graphView.cpp" line="63"/>
+        <location filename="../widgets/graphView.cpp" line="72"/>
         <source>Zoom in</source>
         <translation>Zoem in</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="64"/>
+        <location filename="../widgets/graphView.cpp" line="73"/>
         <source>Zoom out</source>
         <translation>Zoem uit</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="65"/>
+        <location filename="../widgets/graphView.cpp" line="74"/>
         <source>Reset view</source>
         <translation>Stel aansig terug</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="56"/>
+        <location filename="../widgets/graphView.cpp" line="65"/>
         <source>Graph</source>
         <translation>Grafiek</translation>
     </message>
@@ -1915,138 +1915,149 @@
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="75"/>
+        <location filename="../pages/settingsPage.cpp" line="77"/>
         <source>Appearance</source>
         <translation>Voorkoms</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <location filename="../pages/settingsPage.cpp" line="98"/>
         <source>Language</source>
         <translation>Taal</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="95"/>
+        <location filename="../pages/settingsPage.cpp" line="99"/>
         <source>Use system setting</source>
         <translation>Gebruik stelselinstelling</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="97"/>
+        <location filename="../pages/settingsPage.cpp" line="101"/>
         <source>Light</source>
         <extracomment>The light color theme.</extracomment>
         <translation>Lig</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="99"/>
+        <location filename="../pages/settingsPage.cpp" line="103"/>
         <source>Dark</source>
         <extracomment>The dark color theme.</extracomment>
         <translation>Donker</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="110"/>
         <source>Theme</source>
         <translation>Tema</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="107"/>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
         <source>Result in the title bar</source>
         <translation>Resultaat in die titelbalk</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="107"/>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
         <source>Also shows it in the task switcher.</source>
         <translation>Wys dit ook in die taakwisselaar.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <location filename="../pages/settingsPage.cpp" line="117"/>
         <source>Pin button</source>
         <extracomment>The button at the top of the window that keeps the window above all others.</extracomment>
         <translation>Vasspeldknoppie</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <location filename="../pages/settingsPage.cpp" line="117"/>
         <source>Keeps the window on top of the others.</source>
         <translation>Hou die venster bo-op die ander.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="119"/>
+        <location filename="../pages/settingsPage.cpp" line="123"/>
         <source>Calculation</source>
         <extracomment>The heading over the settings about how the app calculates.</extracomment>
         <translation>Berekening</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="120"/>
+        <location filename="../pages/settingsPage.cpp" line="124"/>
         <source>Automatic</source>
         <translation>Outomaties</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="130"/>
+        <location filename="../pages/settingsPage.cpp" line="134"/>
         <source>Decimal places</source>
         <translation>Desimale plekke</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="130"/>
+        <location filename="../pages/settingsPage.cpp" line="134"/>
         <source>Only rounds what is shown.</source>
         <translation>Rond net af wat gewys word.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="131"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>Constant keys</source>
         <translation>Konstanteknoppies</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="132"/>
+        <location filename="../pages/settingsPage.cpp" line="136"/>
         <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
         <translation>Wys die knoppies C1 tot C6 in die modus Wetenskaplik, vir jou eie getalle.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="139"/>
         <source>Keep the history</source>
         <translation>Behou die geskiedenis</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="139"/>
         <source>The history is still there after a restart.</source>
         <translation>Die geskiedenis is ná &apos;n herbegin steeds daar.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="143"/>
+        <location filename="../pages/settingsPage.cpp" line="149"/>
+        <source>Axis numbers on top</source>
+        <extracomment>The numbers along the axes of a graph, and whether its lines cover them.</extracomment>
+        <translation>Asgetalle bo-op</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <source>Shows the numbers of the axes in front of the graph&apos;s lines.</source>
+        <translation>Wys die getalle van die asse voor die lyne van die grafiek.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="153"/>
         <source>Updates</source>
         <translation>Opdaterings</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="145"/>
+        <location filename="../pages/settingsPage.cpp" line="155"/>
         <source>Check for updates at startup</source>
         <translation>Kyk vir opdaterings wanneer die program begin</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <location filename="../pages/settingsPage.cpp" line="231"/>
         <source>About</source>
         <translation>Aangaande</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="227"/>
+        <location filename="../pages/settingsPage.cpp" line="239"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>Stelseleie</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="230"/>
+        <location filename="../pages/settingsPage.cpp" line="242"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>Weergawe %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="244"/>
+        <location filename="../pages/settingsPage.cpp" line="256"/>
         <source>Source code</source>
         <translation>Bronkode</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="245"/>
+        <location filename="../pages/settingsPage.cpp" line="257"/>
         <source>Report a problem</source>
         <translation>Rapporteer &apos;n probleem</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="247"/>
+        <location filename="../pages/settingsPage.cpp" line="259"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>Gemaak met %1, %2, %3 en %4.</translation>
     </message>
@@ -2107,94 +2118,94 @@
 <context>
     <name>StatisticsPage</name>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="61"/>
+        <location filename="../pages/statisticsPage.cpp" line="63"/>
         <source>Add</source>
         <extracomment>Puts the numbers typed beside it on the list.</extracomment>
         <translation>Voeg by</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="46"/>
+        <location filename="../pages/statisticsPage.cpp" line="49"/>
         <source>The numbers you add are listed here.</source>
         <translation>Die getalle wat jy byvoeg, word hier gelys.</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="47"/>
+        <location filename="../pages/statisticsPage.cpp" line="50"/>
         <source>Remove</source>
         <translation>Verwyder</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <location filename="../pages/statisticsPage.cpp" line="51"/>
         <source>Clear</source>
         <translation>Wis</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <location filename="../pages/statisticsPage.cpp" line="51"/>
         <source>Copy results</source>
         <translation>Kopieer resultate</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="56"/>
+        <location filename="../pages/statisticsPage.cpp" line="58"/>
         <source>One or more numbers</source>
         <translation>Een of meer getalle</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="57"/>
+        <location filename="../pages/statisticsPage.cpp" line="59"/>
         <source>Numbers to add</source>
         <translation>Getalle om by te voeg</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="59"/>
+        <location filename="../pages/statisticsPage.cpp" line="61"/>
         <source>Separate several numbers with spaces, or paste a column of a spreadsheet.</source>
         <translation>Skei verskeie getalle met spasies, of plak &apos;n kolom uit &apos;n sigblad.</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="97"/>
+        <location filename="../pages/statisticsPage.cpp" line="99"/>
         <source>Count</source>
         <translation>Aantal</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="98"/>
+        <location filename="../pages/statisticsPage.cpp" line="100"/>
         <source>Sum</source>
         <translation>Som</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="100"/>
+        <location filename="../pages/statisticsPage.cpp" line="102"/>
         <source>Mean</source>
         <extracomment>The arithmetic mean, the average.</extracomment>
         <translation>Gemiddelde</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="101"/>
+        <location filename="../pages/statisticsPage.cpp" line="103"/>
         <source>Median</source>
         <translation>Mediaan</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="102"/>
+        <location filename="../pages/statisticsPage.cpp" line="104"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="103"/>
+        <location filename="../pages/statisticsPage.cpp" line="105"/>
         <source>Maximum</source>
         <translation>Maksimum</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="104"/>
+        <location filename="../pages/statisticsPage.cpp" line="106"/>
         <source>Standard deviation (sample)</source>
         <translation>Standaardafwyking (steekproef)</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="105"/>
+        <location filename="../pages/statisticsPage.cpp" line="107"/>
         <source>Standard deviation (population)</source>
         <translation>Standaardafwyking (populasie)</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="106"/>
+        <location filename="../pages/statisticsPage.cpp" line="108"/>
         <source>Sum of squares</source>
         <translation>Som van kwadrate</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="137"/>
+        <location filename="../pages/statisticsPage.cpp" line="139"/>
         <source>“%1” is not a number.</source>
         <translation>“%1” is nie &apos;n getal nie.</translation>
     </message>
@@ -2408,7 +2419,7 @@
     </message>
     <message>
         <location filename="../math/unitConversion.cpp" line="71"/>
-        <source>Metric tonnes</source>
+        <source>Metric tons</source>
         <translation>Metrieke ton</translation>
     </message>
     <message>
@@ -2821,71 +2832,71 @@
         <translation>Wat is nuut</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <location filename="../widgets/updatePanel.cpp" line="119"/>
         <source>You have version %1.</source>
         <translation>Jy het weergawe %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="110"/>
-        <location filename="../widgets/updatePanel.cpp" line="115"/>
         <location filename="../widgets/updatePanel.cpp" line="120"/>
+        <location filename="../widgets/updatePanel.cpp" line="125"/>
+        <location filename="../widgets/updatePanel.cpp" line="130"/>
         <source>Check for updates</source>
         <translation>Kyk vir opdaterings</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="114"/>
+        <location filename="../widgets/updatePanel.cpp" line="124"/>
         <source>Checking for updates…</source>
         <translation>Kyk tans vir opdaterings…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="119"/>
+        <location filename="../widgets/updatePanel.cpp" line="129"/>
         <source>You have the newest version, %1.</source>
         <translation>Jy het die nuutste weergawe, %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="124"/>
+        <location filename="../widgets/updatePanel.cpp" line="134"/>
         <source>Could not check for updates.</source>
         <translation>Kon nie vir opdaterings kyk nie.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="125"/>
-        <location filename="../widgets/updatePanel.cpp" line="150"/>
+        <location filename="../widgets/updatePanel.cpp" line="135"/>
+        <location filename="../widgets/updatePanel.cpp" line="160"/>
         <source>Try again</source>
         <translation>Probeer weer</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="129"/>
+        <location filename="../widgets/updatePanel.cpp" line="139"/>
         <source>Version %1 is available. You have version %2.</source>
         <translation>Weergawe %1 is beskikbaar. Jy het weergawe %2.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="131"/>
+        <location filename="../widgets/updatePanel.cpp" line="141"/>
         <source>Update</source>
         <translation>Dateer op</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="131"/>
-        <location filename="../widgets/updatePanel.cpp" line="150"/>
+        <location filename="../widgets/updatePanel.cpp" line="141"/>
+        <location filename="../widgets/updatePanel.cpp" line="160"/>
         <source>Download page</source>
         <translation>Aflaaibladsy</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="137"/>
+        <location filename="../widgets/updatePanel.cpp" line="147"/>
         <source>Downloading version %1…</source>
         <translation>Laai tans weergawe %1 af…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="138"/>
+        <location filename="../widgets/updatePanel.cpp" line="148"/>
         <source>Cancel</source>
         <translation>Kanselleer</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="142"/>
+        <location filename="../widgets/updatePanel.cpp" line="152"/>
         <source>Version %1 is installed. Restart the calculator to use it.</source>
         <translation>Weergawe %1 is geïnstalleer. Herbegin die sakrekenaar om dit te gebruik.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="143"/>
+        <location filename="../widgets/updatePanel.cpp" line="153"/>
         <source>Restart</source>
         <translation>Herbegin</translation>
     </message>

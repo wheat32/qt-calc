@@ -2,8 +2,8 @@
 
 #include <QColor>
 #include <QList>
-#include <QPainterPath>
 #include <QPointer>
+#include <QPolygonF>
 #include <QWidget>
 
 #include <optional>
@@ -39,6 +39,8 @@ public:
 
     void setCurves(const QList<Curve>& curves);
     void setAngleUnit(AngleUnit unit);
+    // Whether the numbers of the axes are in front of the curves.
+    void setNumbersOnTop(bool onTop);
 
     void zoom(double factor, const QPointF& center);
     void zoomIn();
@@ -73,15 +75,17 @@ private:
     [[nodiscard]] QPointF toPixel(const QPointF& point) const;
     [[nodiscard]] QPointF toPoint(const QPointF& pixel) const;
     void paintGrid(QPainter* painter) const;
+    void paintNumbers(QPainter* painter) const;
     void paintTrace(QPainter* painter) const;
-    void updatePaths();
+    void updateLines();
     void viewChanged();
     [[nodiscard]] std::optional<Trace> traceAt(const QPointF& pixel) const;
 
     QList<Curve> m_curves;
-    QList<QPainterPath> m_paths; // of the curves, in pixels
-    bool m_pathsValid = false;
+    QList<QList<QPolygonF>> m_lines; // of each curve, in pixels
+    bool m_linesValid = false;
     AngleUnit m_angleUnit = AngleUnit::Radians;
+    bool m_numbersOnTop = false;
 
     QPointF m_center;    // in the coordinate system
     double m_scale;      // pixels per unit, the same for both axes

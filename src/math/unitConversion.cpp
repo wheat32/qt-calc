@@ -68,7 +68,7 @@ const QList<Unit> WEIGHT = {
     {"dekagram", QT_TRANSLATE_NOOP("Units", "Dekagrams"), "dag", "10"},
     {"hectogram", QT_TRANSLATE_NOOP("Units", "Hectograms"), "hg", "100"},
     {"kilogram", QT_TRANSLATE_NOOP("Units", "Kilograms"), "kg", "1000"},
-    {"tonne", QT_TRANSLATE_NOOP("Units", "Metric tonnes"), "t", "1000000"},
+    {"tonne", QT_TRANSLATE_NOOP("Units", "Metric tons"), "t", "1000000"},
     {"ounce", QT_TRANSLATE_NOOP("Units", "Ounces"), "oz", "28.349523125"},
     {"pound", QT_TRANSLATE_NOOP("Units", "Pounds"), "lb", "453.59237"},
     {"stone", QT_TRANSLATE_NOOP("Units", "Stone"), "st", "6350.29318"},

@@ -3,8 +3,8 @@
 // graphMath.h
 // What a graph is made of, without any drawing: reading an equation, the
 // lines that make up its curve in the visible area, and the grid's spacing.
+// An equation that is not a function of x is followed in contour.h.
 
-#include <QLineF>
 #include <QList>
 #include <QLocale>
 #include <QPointF>
@@ -40,17 +40,12 @@ private:
 };
 
 using Function = std::function<double(double)>;
-using Relation = std::function<double(double, double)>;
 using Polyline = QList<QPointF>;
 
 // The curve of `function` between the left and right of `view`, `columns`
 // points wide. It is split where the function has no value or jumps, so the
 // branches of tan(x) are not joined by a vertical line.
 [[nodiscard]] QList<Polyline> curve(const Function& function, const QRectF& view, int columns);
-
-// The line segments along which `relation` is 0 inside `view`, looked for in
-// a grid of `columns` by `rows` cells (marching squares).
-[[nodiscard]] QList<QLineF> contour(const Relation& relation, const QRectF& view, int columns, int rows);
 
 // The distance between grid lines, 1, 2 or 5 times a power of ten, that puts
 // them at least `minimumPixels` apart when `range` is `pixels` long.

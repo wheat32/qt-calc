@@ -815,86 +815,86 @@
 <context>
     <name>DatePage</name>
     <message>
-        <location filename="../pages/datePage.cpp" line="78"/>
+        <location filename="../pages/datePage.cpp" line="85"/>
         <source>Difference between dates</source>
         <translation>Skillnad mellan datum</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="79"/>
+        <location filename="../pages/datePage.cpp" line="86"/>
         <source>Add or subtract time</source>
         <translation>Addera eller subtrahera tid</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="80"/>
+        <location filename="../pages/datePage.cpp" line="87"/>
         <source>What to calculate</source>
         <translation>Vad som ska beräknas</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="110"/>
-        <location filename="../pages/datePage.cpp" line="113"/>
-        <location filename="../pages/datePage.cpp" line="135"/>
-        <location filename="../pages/datePage.cpp" line="136"/>
+        <location filename="../pages/datePage.cpp" line="117"/>
+        <location filename="../pages/datePage.cpp" line="120"/>
+        <location filename="../pages/datePage.cpp" line="142"/>
+        <location filename="../pages/datePage.cpp" line="143"/>
         <source>From</source>
         <extracomment>The first of two dates.</extracomment>
         <translation>Från</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="112"/>
-        <location filename="../pages/datePage.cpp" line="114"/>
+        <location filename="../pages/datePage.cpp" line="119"/>
+        <location filename="../pages/datePage.cpp" line="121"/>
         <source>To</source>
         <extracomment>The second of two dates.</extracomment>
         <translation>Till</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="119"/>
+        <location filename="../pages/datePage.cpp" line="126"/>
         <source>Difference</source>
         <extracomment>The time between two dates.</extracomment>
         <translation>Skillnad</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="139"/>
+        <location filename="../pages/datePage.cpp" line="146"/>
         <source>Add</source>
         <extracomment>Adds years, months and days to a date.</extracomment>
         <translation>Addera</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="141"/>
+        <location filename="../pages/datePage.cpp" line="148"/>
         <source>Subtract</source>
         <extracomment>Takes years, months and days off a date.</extracomment>
         <translation>Subtrahera</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="142"/>
+        <location filename="../pages/datePage.cpp" line="149"/>
         <source>Add or subtract</source>
         <translation>Addera eller subtrahera</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="159"/>
+        <location filename="../pages/datePage.cpp" line="166"/>
         <source>Years</source>
         <translation>År</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="160"/>
+        <location filename="../pages/datePage.cpp" line="167"/>
         <source>Months</source>
         <translation>Månader</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="161"/>
+        <location filename="../pages/datePage.cpp" line="168"/>
         <source>Days</source>
         <translation>Dagar</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="166"/>
+        <location filename="../pages/datePage.cpp" line="173"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="180"/>
+        <location filename="../pages/datePage.cpp" line="187"/>
         <source>1 year</source>
         <translation>1 år</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="180"/>
+        <location filename="../pages/datePage.cpp" line="187"/>
         <source>%n years</source>
         <translation>
             <numerusform>%n år</numerusform>
@@ -902,12 +902,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="184"/>
+        <location filename="../pages/datePage.cpp" line="191"/>
         <source>1 month</source>
         <translation>1 månad</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="184"/>
+        <location filename="../pages/datePage.cpp" line="191"/>
         <source>%n months</source>
         <translation>
             <numerusform>%n månad</numerusform>
@@ -915,12 +915,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="188"/>
+        <location filename="../pages/datePage.cpp" line="195"/>
         <source>1 week</source>
         <translation>1 vecka</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="188"/>
+        <location filename="../pages/datePage.cpp" line="195"/>
         <source>%n weeks</source>
         <translation>
             <numerusform>%n vecka</numerusform>
@@ -928,12 +928,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="192"/>
+        <location filename="../pages/datePage.cpp" line="199"/>
         <source>1 day</source>
         <translation>1 dag</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="192"/>
+        <location filename="../pages/datePage.cpp" line="199"/>
         <source>%n days</source>
         <translation>
             <numerusform>%n dag</numerusform>
@@ -941,23 +941,23 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="195"/>
+        <location filename="../pages/datePage.cpp" line="202"/>
         <source>Same dates</source>
         <translation>Samma datum</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="195"/>
+        <location filename="../pages/datePage.cpp" line="202"/>
         <source>, </source>
         <comment>between the parts of a duration</comment>
         <translation>, </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="198"/>
+        <location filename="../pages/datePage.cpp" line="205"/>
         <source>%L1 days</source>
         <translation>%L1 dagar</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="204"/>
+        <location filename="../pages/datePage.cpp" line="211"/>
         <source>This date is out of range</source>
         <translation>Datumet ligger utanför det tillåtna intervallet</translation>
     </message>
@@ -1039,22 +1039,22 @@
 <context>
     <name>GraphView</name>
     <message>
-        <location filename="../widgets/graphView.cpp" line="63"/>
+        <location filename="../widgets/graphView.cpp" line="72"/>
         <source>Zoom in</source>
         <translation>Zooma in</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="64"/>
+        <location filename="../widgets/graphView.cpp" line="73"/>
         <source>Zoom out</source>
         <translation>Zooma ut</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="65"/>
+        <location filename="../widgets/graphView.cpp" line="74"/>
         <source>Reset view</source>
         <translation>Återställ vyn</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="56"/>
+        <location filename="../widgets/graphView.cpp" line="65"/>
         <source>Graph</source>
         <translation>Graf</translation>
     </message>
@@ -1915,138 +1915,149 @@
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="75"/>
+        <location filename="../pages/settingsPage.cpp" line="77"/>
         <source>Appearance</source>
         <translation>Utseende</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <location filename="../pages/settingsPage.cpp" line="98"/>
         <source>Language</source>
         <translation>Språk</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="95"/>
+        <location filename="../pages/settingsPage.cpp" line="99"/>
         <source>Use system setting</source>
         <translation>Använd systemets inställning</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="97"/>
+        <location filename="../pages/settingsPage.cpp" line="101"/>
         <source>Light</source>
         <extracomment>The light color theme.</extracomment>
         <translation>Ljust</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="99"/>
+        <location filename="../pages/settingsPage.cpp" line="103"/>
         <source>Dark</source>
         <extracomment>The dark color theme.</extracomment>
         <translation>Mörkt</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="110"/>
         <source>Theme</source>
         <translation>Tema</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="107"/>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
         <source>Result in the title bar</source>
         <translation>Resultat i titelraden</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="107"/>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
         <source>Also shows it in the task switcher.</source>
         <translation>Visar det även i programväxlaren.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <location filename="../pages/settingsPage.cpp" line="117"/>
         <source>Pin button</source>
         <extracomment>The button at the top of the window that keeps the window above all others.</extracomment>
         <translation>Fästknapp</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <location filename="../pages/settingsPage.cpp" line="117"/>
         <source>Keeps the window on top of the others.</source>
         <translation>Håller fönstret ovanför de andra.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="119"/>
+        <location filename="../pages/settingsPage.cpp" line="123"/>
         <source>Calculation</source>
         <extracomment>The heading over the settings about how the app calculates.</extracomment>
         <translation>Beräkning</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="120"/>
+        <location filename="../pages/settingsPage.cpp" line="124"/>
         <source>Automatic</source>
         <translation>Automatiskt</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="130"/>
+        <location filename="../pages/settingsPage.cpp" line="134"/>
         <source>Decimal places</source>
         <translation>Decimaler</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="130"/>
+        <location filename="../pages/settingsPage.cpp" line="134"/>
         <source>Only rounds what is shown.</source>
         <translation>Avrundar bara det som visas.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="131"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>Constant keys</source>
         <translation>Konstantknappar</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="132"/>
+        <location filename="../pages/settingsPage.cpp" line="136"/>
         <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
         <translation>Visar knapparna C1 till C6 i läget Vetenskaplig, för dina egna tal.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="139"/>
         <source>Keep the history</source>
         <translation>Behåll historiken</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="139"/>
         <source>The history is still there after a restart.</source>
         <translation>Historiken finns kvar efter en omstart.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="143"/>
+        <location filename="../pages/settingsPage.cpp" line="149"/>
+        <source>Axis numbers on top</source>
+        <extracomment>The numbers along the axes of a graph, and whether its lines cover them.</extracomment>
+        <translation>Axlarnas tal överst</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <source>Shows the numbers of the axes in front of the graph&apos;s lines.</source>
+        <translation>Visar axlarnas tal framför grafens linjer.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="153"/>
         <source>Updates</source>
         <translation>Uppdateringar</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="145"/>
+        <location filename="../pages/settingsPage.cpp" line="155"/>
         <source>Check for updates at startup</source>
         <translation>Sök efter uppdateringar vid start</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <location filename="../pages/settingsPage.cpp" line="231"/>
         <source>About</source>
         <translation>Om</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="227"/>
+        <location filename="../pages/settingsPage.cpp" line="239"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>Systemspecifik</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="230"/>
+        <location filename="../pages/settingsPage.cpp" line="242"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>Version %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="244"/>
+        <location filename="../pages/settingsPage.cpp" line="256"/>
         <source>Source code</source>
         <translation>Källkod</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="245"/>
+        <location filename="../pages/settingsPage.cpp" line="257"/>
         <source>Report a problem</source>
         <translation>Rapportera ett problem</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="247"/>
+        <location filename="../pages/settingsPage.cpp" line="259"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>Skapad med %1, %2, %3 och %4.</translation>
     </message>
@@ -2107,94 +2118,94 @@
 <context>
     <name>StatisticsPage</name>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="61"/>
+        <location filename="../pages/statisticsPage.cpp" line="63"/>
         <source>Add</source>
         <extracomment>Puts the numbers typed beside it on the list.</extracomment>
         <translation>Lägg till</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="46"/>
+        <location filename="../pages/statisticsPage.cpp" line="49"/>
         <source>The numbers you add are listed here.</source>
         <translation>Talen som du lägger till visas här.</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="47"/>
+        <location filename="../pages/statisticsPage.cpp" line="50"/>
         <source>Remove</source>
         <translation>Ta bort</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <location filename="../pages/statisticsPage.cpp" line="51"/>
         <source>Clear</source>
         <translation>Rensa</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <location filename="../pages/statisticsPage.cpp" line="51"/>
         <source>Copy results</source>
         <translation>Kopiera resultaten</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="56"/>
+        <location filename="../pages/statisticsPage.cpp" line="58"/>
         <source>One or more numbers</source>
         <translation>Ett eller flera tal</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="57"/>
+        <location filename="../pages/statisticsPage.cpp" line="59"/>
         <source>Numbers to add</source>
         <translation>Tal att lägga till</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="59"/>
+        <location filename="../pages/statisticsPage.cpp" line="61"/>
         <source>Separate several numbers with spaces, or paste a column of a spreadsheet.</source>
         <translation>Skilj flera tal åt med mellanslag, eller klistra in en kolumn från ett kalkylark.</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="97"/>
+        <location filename="../pages/statisticsPage.cpp" line="99"/>
         <source>Count</source>
         <translation>Antal</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="98"/>
+        <location filename="../pages/statisticsPage.cpp" line="100"/>
         <source>Sum</source>
         <translation>Summa</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="100"/>
+        <location filename="../pages/statisticsPage.cpp" line="102"/>
         <source>Mean</source>
         <extracomment>The arithmetic mean, the average.</extracomment>
         <translation>Medelvärde</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="101"/>
+        <location filename="../pages/statisticsPage.cpp" line="103"/>
         <source>Median</source>
         <translation>Median</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="102"/>
+        <location filename="../pages/statisticsPage.cpp" line="104"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="103"/>
+        <location filename="../pages/statisticsPage.cpp" line="105"/>
         <source>Maximum</source>
         <translation>Maximum</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="104"/>
+        <location filename="../pages/statisticsPage.cpp" line="106"/>
         <source>Standard deviation (sample)</source>
         <translation>Standardavvikelse (stickprov)</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="105"/>
+        <location filename="../pages/statisticsPage.cpp" line="107"/>
         <source>Standard deviation (population)</source>
         <translation>Standardavvikelse (population)</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="106"/>
+        <location filename="../pages/statisticsPage.cpp" line="108"/>
         <source>Sum of squares</source>
         <translation>Kvadratsumma</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="137"/>
+        <location filename="../pages/statisticsPage.cpp" line="139"/>
         <source>“%1” is not a number.</source>
         <translation>”%1” är inte ett tal.</translation>
     </message>
@@ -2408,7 +2419,7 @@
     </message>
     <message>
         <location filename="../math/unitConversion.cpp" line="71"/>
-        <source>Metric tonnes</source>
+        <source>Metric tons</source>
         <translation>Metriska ton</translation>
     </message>
     <message>
@@ -2821,71 +2832,71 @@
         <translation>Nyheter</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <location filename="../widgets/updatePanel.cpp" line="119"/>
         <source>You have version %1.</source>
         <translation>Du har version %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="110"/>
-        <location filename="../widgets/updatePanel.cpp" line="115"/>
         <location filename="../widgets/updatePanel.cpp" line="120"/>
+        <location filename="../widgets/updatePanel.cpp" line="125"/>
+        <location filename="../widgets/updatePanel.cpp" line="130"/>
         <source>Check for updates</source>
         <translation>Sök efter uppdateringar</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="114"/>
+        <location filename="../widgets/updatePanel.cpp" line="124"/>
         <source>Checking for updates…</source>
         <translation>Söker efter uppdateringar…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="119"/>
+        <location filename="../widgets/updatePanel.cpp" line="129"/>
         <source>You have the newest version, %1.</source>
         <translation>Du har den senaste versionen, %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="124"/>
+        <location filename="../widgets/updatePanel.cpp" line="134"/>
         <source>Could not check for updates.</source>
         <translation>Det gick inte att söka efter uppdateringar.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="125"/>
-        <location filename="../widgets/updatePanel.cpp" line="150"/>
+        <location filename="../widgets/updatePanel.cpp" line="135"/>
+        <location filename="../widgets/updatePanel.cpp" line="160"/>
         <source>Try again</source>
         <translation>Försök igen</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="129"/>
+        <location filename="../widgets/updatePanel.cpp" line="139"/>
         <source>Version %1 is available. You have version %2.</source>
         <translation>Version %1 är tillgänglig. Du har version %2.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="131"/>
+        <location filename="../widgets/updatePanel.cpp" line="141"/>
         <source>Update</source>
         <translation>Uppdatera</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="131"/>
-        <location filename="../widgets/updatePanel.cpp" line="150"/>
+        <location filename="../widgets/updatePanel.cpp" line="141"/>
+        <location filename="../widgets/updatePanel.cpp" line="160"/>
         <source>Download page</source>
         <translation>Nedladdningssida</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="137"/>
+        <location filename="../widgets/updatePanel.cpp" line="147"/>
         <source>Downloading version %1…</source>
         <translation>Laddar ner version %1…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="138"/>
+        <location filename="../widgets/updatePanel.cpp" line="148"/>
         <source>Cancel</source>
         <translation>Avbryt</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="142"/>
+        <location filename="../widgets/updatePanel.cpp" line="152"/>
         <source>Version %1 is installed. Restart the calculator to use it.</source>
         <translation>Version %1 är installerad. Starta om kalkylatorn för att använda den.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="143"/>
+        <location filename="../widgets/updatePanel.cpp" line="153"/>
         <source>Restart</source>
         <translation>Starta om</translation>
     </message>

@@ -815,86 +815,86 @@
 <context>
     <name>DatePage</name>
     <message>
-        <location filename="../pages/datePage.cpp" line="78"/>
+        <location filename="../pages/datePage.cpp" line="85"/>
         <source>Difference between dates</source>
         <translation>දින අතර වෙනස</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="79"/>
+        <location filename="../pages/datePage.cpp" line="86"/>
         <source>Add or subtract time</source>
         <translation>කාලය එකතු කරන්න හෝ අඩු කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="80"/>
+        <location filename="../pages/datePage.cpp" line="87"/>
         <source>What to calculate</source>
         <translation>ගණනය කළ යුතු දේ</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="110"/>
-        <location filename="../pages/datePage.cpp" line="113"/>
-        <location filename="../pages/datePage.cpp" line="135"/>
-        <location filename="../pages/datePage.cpp" line="136"/>
+        <location filename="../pages/datePage.cpp" line="117"/>
+        <location filename="../pages/datePage.cpp" line="120"/>
+        <location filename="../pages/datePage.cpp" line="142"/>
+        <location filename="../pages/datePage.cpp" line="143"/>
         <source>From</source>
         <extracomment>The first of two dates.</extracomment>
         <translation>ආරම්භක දිනය</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="112"/>
-        <location filename="../pages/datePage.cpp" line="114"/>
+        <location filename="../pages/datePage.cpp" line="119"/>
+        <location filename="../pages/datePage.cpp" line="121"/>
         <source>To</source>
         <extracomment>The second of two dates.</extracomment>
         <translation>අවසන් දිනය</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="119"/>
+        <location filename="../pages/datePage.cpp" line="126"/>
         <source>Difference</source>
         <extracomment>The time between two dates.</extracomment>
         <translation>වෙනස</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="139"/>
+        <location filename="../pages/datePage.cpp" line="146"/>
         <source>Add</source>
         <extracomment>Adds years, months and days to a date.</extracomment>
         <translation>එකතු කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="141"/>
+        <location filename="../pages/datePage.cpp" line="148"/>
         <source>Subtract</source>
         <extracomment>Takes years, months and days off a date.</extracomment>
         <translation>අඩු කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="142"/>
+        <location filename="../pages/datePage.cpp" line="149"/>
         <source>Add or subtract</source>
         <translation>එකතු කරන්න හෝ අඩු කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="159"/>
+        <location filename="../pages/datePage.cpp" line="166"/>
         <source>Years</source>
         <translation>වසර</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="160"/>
+        <location filename="../pages/datePage.cpp" line="167"/>
         <source>Months</source>
         <translation>මාස</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="161"/>
+        <location filename="../pages/datePage.cpp" line="168"/>
         <source>Days</source>
         <translation>දින</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="166"/>
+        <location filename="../pages/datePage.cpp" line="173"/>
         <source>Date</source>
         <translation>දිනය</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="180"/>
+        <location filename="../pages/datePage.cpp" line="187"/>
         <source>1 year</source>
         <translation>වසර 1</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="180"/>
+        <location filename="../pages/datePage.cpp" line="187"/>
         <source>%n years</source>
         <translation>
             <numerusform>වසර %n</numerusform>
@@ -902,12 +902,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="184"/>
+        <location filename="../pages/datePage.cpp" line="191"/>
         <source>1 month</source>
         <translation>මාස 1</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="184"/>
+        <location filename="../pages/datePage.cpp" line="191"/>
         <source>%n months</source>
         <translation>
             <numerusform>මාස %n</numerusform>
@@ -915,12 +915,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="188"/>
+        <location filename="../pages/datePage.cpp" line="195"/>
         <source>1 week</source>
         <translation>සති 1</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="188"/>
+        <location filename="../pages/datePage.cpp" line="195"/>
         <source>%n weeks</source>
         <translation>
             <numerusform>සති %n</numerusform>
@@ -928,12 +928,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="192"/>
+        <location filename="../pages/datePage.cpp" line="199"/>
         <source>1 day</source>
         <translation>දින 1</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="192"/>
+        <location filename="../pages/datePage.cpp" line="199"/>
         <source>%n days</source>
         <translation>
             <numerusform>දින %n</numerusform>
@@ -941,23 +941,23 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="195"/>
+        <location filename="../pages/datePage.cpp" line="202"/>
         <source>Same dates</source>
         <translation>එකම දිනය</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="195"/>
+        <location filename="../pages/datePage.cpp" line="202"/>
         <source>, </source>
         <comment>between the parts of a duration</comment>
         <translation>, </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="198"/>
+        <location filename="../pages/datePage.cpp" line="205"/>
         <source>%L1 days</source>
         <translation>දින %L1</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="204"/>
+        <location filename="../pages/datePage.cpp" line="211"/>
         <source>This date is out of range</source>
         <translation>මෙම දිනය පරාසයෙන් පිටත ය</translation>
     </message>
@@ -1039,22 +1039,22 @@
 <context>
     <name>GraphView</name>
     <message>
-        <location filename="../widgets/graphView.cpp" line="63"/>
+        <location filename="../widgets/graphView.cpp" line="72"/>
         <source>Zoom in</source>
         <translation>විශාල කරන්න</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="64"/>
+        <location filename="../widgets/graphView.cpp" line="73"/>
         <source>Zoom out</source>
         <translation>කුඩා කරන්න</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="65"/>
+        <location filename="../widgets/graphView.cpp" line="74"/>
         <source>Reset view</source>
         <translation>දසුන යළි සකසන්න</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="56"/>
+        <location filename="../widgets/graphView.cpp" line="65"/>
         <source>Graph</source>
         <translation>ප්‍රස්තාරය</translation>
     </message>
@@ -1915,138 +1915,149 @@
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="75"/>
+        <location filename="../pages/settingsPage.cpp" line="77"/>
         <source>Appearance</source>
         <translation>පෙනුම</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <location filename="../pages/settingsPage.cpp" line="98"/>
         <source>Language</source>
         <translation>භාෂාව</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="95"/>
+        <location filename="../pages/settingsPage.cpp" line="99"/>
         <source>Use system setting</source>
         <translation>පද්ධති සැකසුම භාවිත කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="97"/>
+        <location filename="../pages/settingsPage.cpp" line="101"/>
         <source>Light</source>
         <extracomment>The light color theme.</extracomment>
         <translation>ආලෝකමත්</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="99"/>
+        <location filename="../pages/settingsPage.cpp" line="103"/>
         <source>Dark</source>
         <extracomment>The dark color theme.</extracomment>
         <translation>අඳුරු</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="110"/>
         <source>Theme</source>
         <translation>තේමාව</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="107"/>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
         <source>Result in the title bar</source>
         <translation>මාතෘකා තීරුවේ ප්‍රතිඵලය</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="107"/>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
         <source>Also shows it in the task switcher.</source>
         <translation>කාර්ය මාරුකාරකයේ ද ප්‍රතිඵලය පෙන්වයි.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <location filename="../pages/settingsPage.cpp" line="117"/>
         <source>Pin button</source>
         <extracomment>The button at the top of the window that keeps the window above all others.</extracomment>
         <translation>ඇමිණුම් බොත්තම</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <location filename="../pages/settingsPage.cpp" line="117"/>
         <source>Keeps the window on top of the others.</source>
         <translation>කවුළුව අනෙක් ඒවාට ඉහළින් තබයි.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="119"/>
+        <location filename="../pages/settingsPage.cpp" line="123"/>
         <source>Calculation</source>
         <extracomment>The heading over the settings about how the app calculates.</extracomment>
         <translation>ගණනය</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="120"/>
+        <location filename="../pages/settingsPage.cpp" line="124"/>
         <source>Automatic</source>
         <translation>ස්වයංක්‍රීය</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="130"/>
+        <location filename="../pages/settingsPage.cpp" line="134"/>
         <source>Decimal places</source>
         <translation>දශම ස්ථාන</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="130"/>
+        <location filename="../pages/settingsPage.cpp" line="134"/>
         <source>Only rounds what is shown.</source>
         <translation>පෙන්වන අගය පමණක් වටයයි.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="131"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>Constant keys</source>
         <translation>නියත යතුරු</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="132"/>
+        <location filename="../pages/settingsPage.cpp" line="136"/>
         <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
         <translation>ඔබේම සංඛ්‍යා සඳහා විද්‍යාත්මක ප්‍රකාරයේ C1 සිට C6 දක්වා යතුරු පෙන්වයි.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="139"/>
         <source>Keep the history</source>
         <translation>ඉතිහාසය තබා ගන්න</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="139"/>
         <source>The history is still there after a restart.</source>
         <translation>යළි ඇරඹීමෙන් පසුව ද ඉතිහාසය පවතී.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="143"/>
+        <location filename="../pages/settingsPage.cpp" line="149"/>
+        <source>Axis numbers on top</source>
+        <extracomment>The numbers along the axes of a graph, and whether its lines cover them.</extracomment>
+        <translation>අක්ෂවල සංඛ්‍යා ඉදිරියෙන්</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <source>Shows the numbers of the axes in front of the graph&apos;s lines.</source>
+        <translation>අක්ෂවල සංඛ්‍යා ප්‍රස්තාරයේ රේඛාවලට ඉදිරියෙන් පෙන්වයි.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="153"/>
         <source>Updates</source>
         <translation>යාවත්කාලීන</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="145"/>
+        <location filename="../pages/settingsPage.cpp" line="155"/>
         <source>Check for updates at startup</source>
         <translation>ආරම්භයේ දී යාවත්කාලීන පරීක්ෂා කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <location filename="../pages/settingsPage.cpp" line="231"/>
         <source>About</source>
         <translation>පිළිබඳව</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="227"/>
+        <location filename="../pages/settingsPage.cpp" line="239"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>ස්වදේශීය</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="230"/>
+        <location filename="../pages/settingsPage.cpp" line="242"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>අනුවාදය %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="244"/>
+        <location filename="../pages/settingsPage.cpp" line="256"/>
         <source>Source code</source>
         <translation>මූලාශ්‍ර කේතය</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="245"/>
+        <location filename="../pages/settingsPage.cpp" line="257"/>
         <source>Report a problem</source>
         <translation>ගැටලුවක් වාර්තා කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="247"/>
+        <location filename="../pages/settingsPage.cpp" line="259"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>%1, %2, %3 සහ %4 සමඟ සාදන ලදි.</translation>
     </message>
@@ -2107,94 +2118,94 @@
 <context>
     <name>StatisticsPage</name>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="61"/>
+        <location filename="../pages/statisticsPage.cpp" line="63"/>
         <source>Add</source>
         <extracomment>Puts the numbers typed beside it on the list.</extracomment>
         <translation>එක් කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="46"/>
+        <location filename="../pages/statisticsPage.cpp" line="49"/>
         <source>The numbers you add are listed here.</source>
         <translation>ඔබ එක් කරන සංඛ්‍යා මෙහි ලැයිස්තුගත වේ.</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="47"/>
+        <location filename="../pages/statisticsPage.cpp" line="50"/>
         <source>Remove</source>
         <translation>ඉවත් කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <location filename="../pages/statisticsPage.cpp" line="51"/>
         <source>Clear</source>
         <translation>හිස් කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <location filename="../pages/statisticsPage.cpp" line="51"/>
         <source>Copy results</source>
         <translation>ප්‍රතිඵල පිටපත් කරන්න</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="56"/>
+        <location filename="../pages/statisticsPage.cpp" line="58"/>
         <source>One or more numbers</source>
         <translation>සංඛ්‍යා එකක් හෝ වැඩි ගණනක්</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="57"/>
+        <location filename="../pages/statisticsPage.cpp" line="59"/>
         <source>Numbers to add</source>
         <translation>එක් කළ යුතු සංඛ්‍යා</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="59"/>
+        <location filename="../pages/statisticsPage.cpp" line="61"/>
         <source>Separate several numbers with spaces, or paste a column of a spreadsheet.</source>
         <translation>සංඛ්‍යා කිහිපයක් හිස්තැන්වලින් වෙන් කරන්න, නැතහොත් පැතුරුම්පතක තීරුවක් අලවන්න.</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="97"/>
+        <location filename="../pages/statisticsPage.cpp" line="99"/>
         <source>Count</source>
         <translation>සංඛ්‍යා ගණන</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="98"/>
+        <location filename="../pages/statisticsPage.cpp" line="100"/>
         <source>Sum</source>
         <translation>එකතුව</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="100"/>
+        <location filename="../pages/statisticsPage.cpp" line="102"/>
         <source>Mean</source>
         <extracomment>The arithmetic mean, the average.</extracomment>
         <translation>මධ්‍යන්‍යය</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="101"/>
+        <location filename="../pages/statisticsPage.cpp" line="103"/>
         <source>Median</source>
         <translation>මධ්‍යස්ථය</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="102"/>
+        <location filename="../pages/statisticsPage.cpp" line="104"/>
         <source>Minimum</source>
         <translation>අවමය</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="103"/>
+        <location filename="../pages/statisticsPage.cpp" line="105"/>
         <source>Maximum</source>
         <translation>උපරිමය</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="104"/>
+        <location filename="../pages/statisticsPage.cpp" line="106"/>
         <source>Standard deviation (sample)</source>
         <translation>සම්මත අපගමනය (නියැදිය)</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="105"/>
+        <location filename="../pages/statisticsPage.cpp" line="107"/>
         <source>Standard deviation (population)</source>
         <translation>සම්මත අපගමනය (සංගහනය)</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="106"/>
+        <location filename="../pages/statisticsPage.cpp" line="108"/>
         <source>Sum of squares</source>
         <translation>වර්ගවල එකතුව</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="137"/>
+        <location filename="../pages/statisticsPage.cpp" line="139"/>
         <source>“%1” is not a number.</source>
         <translation>“%1” සංඛ්‍යාවක් නොවේ.</translation>
     </message>
@@ -2408,7 +2419,7 @@
     </message>
     <message>
         <location filename="../math/unitConversion.cpp" line="71"/>
-        <source>Metric tonnes</source>
+        <source>Metric tons</source>
         <translation>මෙට්‍රික් ටොන්</translation>
     </message>
     <message>
@@ -2821,71 +2832,71 @@
         <translation>අලුත් දේ</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <location filename="../widgets/updatePanel.cpp" line="119"/>
         <source>You have version %1.</source>
         <translation>ඔබ සතුව ඇත්තේ %1 අනුවාදයයි.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="110"/>
-        <location filename="../widgets/updatePanel.cpp" line="115"/>
         <location filename="../widgets/updatePanel.cpp" line="120"/>
+        <location filename="../widgets/updatePanel.cpp" line="125"/>
+        <location filename="../widgets/updatePanel.cpp" line="130"/>
         <source>Check for updates</source>
         <translation>යාවත්කාලීන පරීක්ෂා කරන්න</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="114"/>
+        <location filename="../widgets/updatePanel.cpp" line="124"/>
         <source>Checking for updates…</source>
         <translation>යාවත්කාලීන පරීක්ෂා කරමින්…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="119"/>
+        <location filename="../widgets/updatePanel.cpp" line="129"/>
         <source>You have the newest version, %1.</source>
         <translation>ඔබ සතුව නවතම අනුවාදය වන %1 ඇත.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="124"/>
+        <location filename="../widgets/updatePanel.cpp" line="134"/>
         <source>Could not check for updates.</source>
         <translation>යාවත්කාලීන පරීක්ෂා කළ නොහැකි විය.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="125"/>
-        <location filename="../widgets/updatePanel.cpp" line="150"/>
+        <location filename="../widgets/updatePanel.cpp" line="135"/>
+        <location filename="../widgets/updatePanel.cpp" line="160"/>
         <source>Try again</source>
         <translation>යළි උත්සාහ කරන්න</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="129"/>
+        <location filename="../widgets/updatePanel.cpp" line="139"/>
         <source>Version %1 is available. You have version %2.</source>
         <translation>%1 අනුවාදය ලබා ගත හැක. ඔබ සතුව ඇත්තේ %2 අනුවාදයයි.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="131"/>
+        <location filename="../widgets/updatePanel.cpp" line="141"/>
         <source>Update</source>
         <translation>යාවත්කාලීන කරන්න</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="131"/>
-        <location filename="../widgets/updatePanel.cpp" line="150"/>
+        <location filename="../widgets/updatePanel.cpp" line="141"/>
+        <location filename="../widgets/updatePanel.cpp" line="160"/>
         <source>Download page</source>
         <translation>බාගැනීම් පිටුව</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="137"/>
+        <location filename="../widgets/updatePanel.cpp" line="147"/>
         <source>Downloading version %1…</source>
         <translation>%1 අනුවාදය බාගනිමින්…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="138"/>
+        <location filename="../widgets/updatePanel.cpp" line="148"/>
         <source>Cancel</source>
         <translation>අවලංගු කරන්න</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="142"/>
+        <location filename="../widgets/updatePanel.cpp" line="152"/>
         <source>Version %1 is installed. Restart the calculator to use it.</source>
         <translation>%1 අනුවාදය ස්ථාපනය කර ඇත. එය භාවිත කිරීමට ගණක යන්ත්‍රය යළි අරඹන්න.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="143"/>
+        <location filename="../widgets/updatePanel.cpp" line="153"/>
         <source>Restart</source>
         <translation>යළි අරඹන්න</translation>
     </message>

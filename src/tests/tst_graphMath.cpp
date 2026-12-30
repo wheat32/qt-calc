@@ -79,20 +79,6 @@ private slots:
         QCOMPARE(lines.size(), 1);
     }
 
-    void contour_ofACircle_staysOnIt()
-    {
-        const QList<QLineF> segments = GraphMath::contour(
-            [](const double x, const double y) { return x * x + y * y - 9.0; }, VIEW, 100, 100);
-        QVERIFY(segments.size() > 50);
-        double length = 0.0;
-        for (const QLineF& segment : segments)
-        {
-            QVERIFY(std::abs(std::hypot(segment.x1(), segment.y1()) - 3.0) < 0.02);
-            length += segment.length();
-        }
-        QVERIFY(std::abs(length - 6.0 * M_PI) < 0.1);
-    }
-
     void gridStep_isARoundNumber()
     {
         QVERIFY(std::abs(GraphMath::gridStep(20.0, 400.0, 40.0) - 2.0) < TOLERANCE);

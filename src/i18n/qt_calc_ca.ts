@@ -815,86 +815,86 @@
 <context>
     <name>DatePage</name>
     <message>
-        <location filename="../pages/datePage.cpp" line="78"/>
+        <location filename="../pages/datePage.cpp" line="85"/>
         <source>Difference between dates</source>
         <translation>Diferència entre dates</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="79"/>
+        <location filename="../pages/datePage.cpp" line="86"/>
         <source>Add or subtract time</source>
         <translation>Suma o resta temps</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="80"/>
+        <location filename="../pages/datePage.cpp" line="87"/>
         <source>What to calculate</source>
         <translation>Què cal calcular</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="110"/>
-        <location filename="../pages/datePage.cpp" line="113"/>
-        <location filename="../pages/datePage.cpp" line="135"/>
-        <location filename="../pages/datePage.cpp" line="136"/>
+        <location filename="../pages/datePage.cpp" line="117"/>
+        <location filename="../pages/datePage.cpp" line="120"/>
+        <location filename="../pages/datePage.cpp" line="142"/>
+        <location filename="../pages/datePage.cpp" line="143"/>
         <source>From</source>
         <extracomment>The first of two dates.</extracomment>
         <translation>Des de</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="112"/>
-        <location filename="../pages/datePage.cpp" line="114"/>
+        <location filename="../pages/datePage.cpp" line="119"/>
+        <location filename="../pages/datePage.cpp" line="121"/>
         <source>To</source>
         <extracomment>The second of two dates.</extracomment>
         <translation>Fins a</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="119"/>
+        <location filename="../pages/datePage.cpp" line="126"/>
         <source>Difference</source>
         <extracomment>The time between two dates.</extracomment>
         <translation>Diferència</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="139"/>
+        <location filename="../pages/datePage.cpp" line="146"/>
         <source>Add</source>
         <extracomment>Adds years, months and days to a date.</extracomment>
         <translation>Suma</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="141"/>
+        <location filename="../pages/datePage.cpp" line="148"/>
         <source>Subtract</source>
         <extracomment>Takes years, months and days off a date.</extracomment>
         <translation>Resta</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="142"/>
+        <location filename="../pages/datePage.cpp" line="149"/>
         <source>Add or subtract</source>
         <translation>Suma o resta</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="159"/>
+        <location filename="../pages/datePage.cpp" line="166"/>
         <source>Years</source>
         <translation>Anys</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="160"/>
+        <location filename="../pages/datePage.cpp" line="167"/>
         <source>Months</source>
         <translation>Mesos</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="161"/>
+        <location filename="../pages/datePage.cpp" line="168"/>
         <source>Days</source>
         <translation>Dies</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="166"/>
+        <location filename="../pages/datePage.cpp" line="173"/>
         <source>Date</source>
         <translation>Data</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="180"/>
+        <location filename="../pages/datePage.cpp" line="187"/>
         <source>1 year</source>
         <translation>1 any</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="180"/>
+        <location filename="../pages/datePage.cpp" line="187"/>
         <source>%n years</source>
         <translation>
             <numerusform>%n any</numerusform>
@@ -902,12 +902,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="184"/>
+        <location filename="../pages/datePage.cpp" line="191"/>
         <source>1 month</source>
         <translation>1 mes</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="184"/>
+        <location filename="../pages/datePage.cpp" line="191"/>
         <source>%n months</source>
         <translation>
             <numerusform>%n mes</numerusform>
@@ -915,12 +915,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="188"/>
+        <location filename="../pages/datePage.cpp" line="195"/>
         <source>1 week</source>
         <translation>1 setmana</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="188"/>
+        <location filename="../pages/datePage.cpp" line="195"/>
         <source>%n weeks</source>
         <translation>
             <numerusform>%n setmana</numerusform>
@@ -928,12 +928,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="192"/>
+        <location filename="../pages/datePage.cpp" line="199"/>
         <source>1 day</source>
         <translation>1 dia</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="192"/>
+        <location filename="../pages/datePage.cpp" line="199"/>
         <source>%n days</source>
         <translation>
             <numerusform>%n dia</numerusform>
@@ -941,23 +941,23 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="195"/>
+        <location filename="../pages/datePage.cpp" line="202"/>
         <source>Same dates</source>
         <translation>Dates iguals</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="195"/>
+        <location filename="../pages/datePage.cpp" line="202"/>
         <source>, </source>
         <comment>between the parts of a duration</comment>
         <translation>, </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="198"/>
+        <location filename="../pages/datePage.cpp" line="205"/>
         <source>%L1 days</source>
         <translation>%L1 dies</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="204"/>
+        <location filename="../pages/datePage.cpp" line="211"/>
         <source>This date is out of range</source>
         <translation>Aquesta data és fora de l’interval permès</translation>
     </message>
@@ -1039,22 +1039,22 @@
 <context>
     <name>GraphView</name>
     <message>
-        <location filename="../widgets/graphView.cpp" line="63"/>
+        <location filename="../widgets/graphView.cpp" line="72"/>
         <source>Zoom in</source>
         <translation>Amplia</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="64"/>
+        <location filename="../widgets/graphView.cpp" line="73"/>
         <source>Zoom out</source>
         <translation>Redueix</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="65"/>
+        <location filename="../widgets/graphView.cpp" line="74"/>
         <source>Reset view</source>
         <translation>Restableix la vista</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="56"/>
+        <location filename="../widgets/graphView.cpp" line="65"/>
         <source>Graph</source>
         <translation>Gràfic</translation>
     </message>
@@ -1915,138 +1915,149 @@
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="75"/>
+        <location filename="../pages/settingsPage.cpp" line="77"/>
         <source>Appearance</source>
         <translation>Aparença</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <location filename="../pages/settingsPage.cpp" line="98"/>
         <source>Language</source>
         <translation>Llengua</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="95"/>
+        <location filename="../pages/settingsPage.cpp" line="99"/>
         <source>Use system setting</source>
         <translation>Usa la configuració del sistema</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="97"/>
+        <location filename="../pages/settingsPage.cpp" line="101"/>
         <source>Light</source>
         <extracomment>The light color theme.</extracomment>
         <translation>Clar</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="99"/>
+        <location filename="../pages/settingsPage.cpp" line="103"/>
         <source>Dark</source>
         <extracomment>The dark color theme.</extracomment>
         <translation>Fosc</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="110"/>
         <source>Theme</source>
         <translation>Tema</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="107"/>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
         <source>Result in the title bar</source>
         <translation>Resultat a la barra de títol</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="107"/>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
         <source>Also shows it in the task switcher.</source>
         <translation>També el mostra al commutador de tasques.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <location filename="../pages/settingsPage.cpp" line="117"/>
         <source>Pin button</source>
         <extracomment>The button at the top of the window that keeps the window above all others.</extracomment>
         <translation>Botó de fixar</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <location filename="../pages/settingsPage.cpp" line="117"/>
         <source>Keeps the window on top of the others.</source>
         <translation>Manté la finestra per sobre de les altres.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="119"/>
+        <location filename="../pages/settingsPage.cpp" line="123"/>
         <source>Calculation</source>
         <extracomment>The heading over the settings about how the app calculates.</extracomment>
         <translation>Càlcul</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="120"/>
+        <location filename="../pages/settingsPage.cpp" line="124"/>
         <source>Automatic</source>
         <translation>Automàtic</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="130"/>
+        <location filename="../pages/settingsPage.cpp" line="134"/>
         <source>Decimal places</source>
         <translation>Decimals</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="130"/>
+        <location filename="../pages/settingsPage.cpp" line="134"/>
         <source>Only rounds what is shown.</source>
         <translation>Només arrodoneix el que es mostra.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="131"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>Constant keys</source>
         <translation>Tecles de constants</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="132"/>
+        <location filename="../pages/settingsPage.cpp" line="136"/>
         <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
         <translation>Mostra les tecles C1 a C6 en el mode Científica, per als vostres propis nombres.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="139"/>
         <source>Keep the history</source>
         <translation>Conserva l’historial</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="139"/>
         <source>The history is still there after a restart.</source>
         <translation>L’historial continua disponible després de reiniciar.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="143"/>
+        <location filename="../pages/settingsPage.cpp" line="149"/>
+        <source>Axis numbers on top</source>
+        <extracomment>The numbers along the axes of a graph, and whether its lines cover them.</extracomment>
+        <translation>Nombres dels eixos al davant</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <source>Shows the numbers of the axes in front of the graph&apos;s lines.</source>
+        <translation>Mostra els nombres dels eixos davant de les línies del gràfic.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="153"/>
         <source>Updates</source>
         <translation>Actualitzacions</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="145"/>
+        <location filename="../pages/settingsPage.cpp" line="155"/>
         <source>Check for updates at startup</source>
         <translation>Cerca actualitzacions en iniciar</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <location filename="../pages/settingsPage.cpp" line="231"/>
         <source>About</source>
         <translation>Quant a</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="227"/>
+        <location filename="../pages/settingsPage.cpp" line="239"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>Nativa</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="230"/>
+        <location filename="../pages/settingsPage.cpp" line="242"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>Versió %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="244"/>
+        <location filename="../pages/settingsPage.cpp" line="256"/>
         <source>Source code</source>
         <translation>Codi font</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="245"/>
+        <location filename="../pages/settingsPage.cpp" line="257"/>
         <source>Report a problem</source>
         <translation>Informa d’un problema</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="247"/>
+        <location filename="../pages/settingsPage.cpp" line="259"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>Feta amb %1, %2, %3 i %4.</translation>
     </message>
@@ -2107,94 +2118,94 @@
 <context>
     <name>StatisticsPage</name>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="61"/>
+        <location filename="../pages/statisticsPage.cpp" line="63"/>
         <source>Add</source>
         <extracomment>Puts the numbers typed beside it on the list.</extracomment>
         <translation>Afegeix</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="46"/>
+        <location filename="../pages/statisticsPage.cpp" line="49"/>
         <source>The numbers you add are listed here.</source>
         <translation>Els nombres que afegiu apareixeran aquí.</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="47"/>
+        <location filename="../pages/statisticsPage.cpp" line="50"/>
         <source>Remove</source>
         <translation>Suprimeix</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <location filename="../pages/statisticsPage.cpp" line="51"/>
         <source>Clear</source>
         <translation>Esborra</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <location filename="../pages/statisticsPage.cpp" line="51"/>
         <source>Copy results</source>
         <translation>Copia els resultats</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="56"/>
+        <location filename="../pages/statisticsPage.cpp" line="58"/>
         <source>One or more numbers</source>
         <translation>Un o més nombres</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="57"/>
+        <location filename="../pages/statisticsPage.cpp" line="59"/>
         <source>Numbers to add</source>
         <translation>Nombres per afegir</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="59"/>
+        <location filename="../pages/statisticsPage.cpp" line="61"/>
         <source>Separate several numbers with spaces, or paste a column of a spreadsheet.</source>
         <translation>Separeu els nombres amb espais o enganxeu una columna d’un full de càlcul.</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="97"/>
+        <location filename="../pages/statisticsPage.cpp" line="99"/>
         <source>Count</source>
         <translation>Recompte</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="98"/>
+        <location filename="../pages/statisticsPage.cpp" line="100"/>
         <source>Sum</source>
         <translation>Suma</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="100"/>
+        <location filename="../pages/statisticsPage.cpp" line="102"/>
         <source>Mean</source>
         <extracomment>The arithmetic mean, the average.</extracomment>
         <translation>Mitjana</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="101"/>
+        <location filename="../pages/statisticsPage.cpp" line="103"/>
         <source>Median</source>
         <translation>Mediana</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="102"/>
+        <location filename="../pages/statisticsPage.cpp" line="104"/>
         <source>Minimum</source>
         <translation>Mínim</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="103"/>
+        <location filename="../pages/statisticsPage.cpp" line="105"/>
         <source>Maximum</source>
         <translation>Màxim</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="104"/>
+        <location filename="../pages/statisticsPage.cpp" line="106"/>
         <source>Standard deviation (sample)</source>
         <translation>Desviació estàndard (mostra)</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="105"/>
+        <location filename="../pages/statisticsPage.cpp" line="107"/>
         <source>Standard deviation (population)</source>
         <translation>Desviació estàndard (població)</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="106"/>
+        <location filename="../pages/statisticsPage.cpp" line="108"/>
         <source>Sum of squares</source>
         <translation>Suma de quadrats</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="137"/>
+        <location filename="../pages/statisticsPage.cpp" line="139"/>
         <source>“%1” is not a number.</source>
         <translation>«%1» no és un nombre.</translation>
     </message>
@@ -2408,7 +2419,7 @@
     </message>
     <message>
         <location filename="../math/unitConversion.cpp" line="71"/>
-        <source>Metric tonnes</source>
+        <source>Metric tons</source>
         <translation>Tones mètriques</translation>
     </message>
     <message>
@@ -2821,71 +2832,71 @@
         <translation>Novetats</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <location filename="../widgets/updatePanel.cpp" line="119"/>
         <source>You have version %1.</source>
         <translation>Teniu la versió %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="110"/>
-        <location filename="../widgets/updatePanel.cpp" line="115"/>
         <location filename="../widgets/updatePanel.cpp" line="120"/>
+        <location filename="../widgets/updatePanel.cpp" line="125"/>
+        <location filename="../widgets/updatePanel.cpp" line="130"/>
         <source>Check for updates</source>
         <translation>Cerca actualitzacions</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="114"/>
+        <location filename="../widgets/updatePanel.cpp" line="124"/>
         <source>Checking for updates…</source>
         <translation>S’estan cercant actualitzacions…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="119"/>
+        <location filename="../widgets/updatePanel.cpp" line="129"/>
         <source>You have the newest version, %1.</source>
         <translation>Teniu la versió més recent, %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="124"/>
+        <location filename="../widgets/updatePanel.cpp" line="134"/>
         <source>Could not check for updates.</source>
         <translation>No s’han pogut cercar actualitzacions.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="125"/>
-        <location filename="../widgets/updatePanel.cpp" line="150"/>
+        <location filename="../widgets/updatePanel.cpp" line="135"/>
+        <location filename="../widgets/updatePanel.cpp" line="160"/>
         <source>Try again</source>
         <translation>Torna-ho a provar</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="129"/>
+        <location filename="../widgets/updatePanel.cpp" line="139"/>
         <source>Version %1 is available. You have version %2.</source>
         <translation>La versió %1 està disponible. Teniu la versió %2.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="131"/>
+        <location filename="../widgets/updatePanel.cpp" line="141"/>
         <source>Update</source>
         <translation>Actualitza</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="131"/>
-        <location filename="../widgets/updatePanel.cpp" line="150"/>
+        <location filename="../widgets/updatePanel.cpp" line="141"/>
+        <location filename="../widgets/updatePanel.cpp" line="160"/>
         <source>Download page</source>
         <translation>Pàgina de baixada</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="137"/>
+        <location filename="../widgets/updatePanel.cpp" line="147"/>
         <source>Downloading version %1…</source>
         <translation>S’està baixant la versió %1…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="138"/>
+        <location filename="../widgets/updatePanel.cpp" line="148"/>
         <source>Cancel</source>
         <translation>Cancel·la</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="142"/>
+        <location filename="../widgets/updatePanel.cpp" line="152"/>
         <source>Version %1 is installed. Restart the calculator to use it.</source>
         <translation>La versió %1 està instal·lada. Reinicieu la calculadora per utilitzar-la.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="143"/>
+        <location filename="../widgets/updatePanel.cpp" line="153"/>
         <source>Restart</source>
         <translation>Reinicia</translation>
     </message>

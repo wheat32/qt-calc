@@ -51,6 +51,8 @@ public:
     [[nodiscard]] AngleUnit angleUnit() const { return m_angleUnit; }
     // The angle unit of the Graphing mode, which starts out with radians.
     [[nodiscard]] AngleUnit graphAngleUnit() const { return m_graphAngleUnit; }
+    // Whether the numbers of a graph's axes are in front of its lines.
+    [[nodiscard]] bool graphNumbersOnTop() const { return m_graphNumbersOnTop; }
     // Decimal places results are rounded to when shown.
     [[nodiscard]] int decimals() const { return m_decimals; }
     [[nodiscard]] bool showConstantKeys() const { return m_showConstantKeys; }
@@ -76,6 +78,7 @@ public:
     void setMode(const QString& value);
     void setAngleUnit(AngleUnit value);
     void setGraphAngleUnit(AngleUnit value);
+    void setGraphNumbersOnTop(bool value);
     // Anything outside 0 to DECIMALS_MAX is DECIMALS_AUTO.
     void setDecimals(int value);
     void setShowConstantKeys(bool value);
@@ -109,6 +112,7 @@ private:
     QString m_mode;
     AngleUnit m_angleUnit = AngleUnit::Degrees;
     AngleUnit m_graphAngleUnit = AngleUnit::Radians;
+    bool m_graphNumbersOnTop = false;
     int m_decimals = DECIMALS_AUTO;
     bool m_showConstantKeys = false;
     QList<ConstantKey> m_constantKeys;

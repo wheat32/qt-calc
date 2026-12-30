@@ -95,6 +95,7 @@ private slots:
         QCOMPARE(config.theme(), AppConfig::Theme::System);
         QCOMPARE(config.angleUnit(), AngleUnit::Degrees);
         QCOMPARE(config.graphAngleUnit(), AngleUnit::Radians);
+        QVERIFY(config.graphNumbersOnTop() == false);
         QCOMPARE(config.decimals(), AppConfig::DECIMALS_AUTO);
         QVERIFY(config.keepHistory());
         QVERIFY(config.checkForUpdates());
@@ -109,6 +110,7 @@ private slots:
         config.setTheme(AppConfig::Theme::Light);
         config.setLanguage(QStringLiteral("pt_BR"));
         config.setAngleUnit(AngleUnit::Gradians);
+        config.setGraphNumbersOnTop(true);
         config.setDecimals(2);
         config.setResultInTitle(true);
         config.setShowPinButton(false);
@@ -119,6 +121,7 @@ private slots:
         QCOMPARE(config.theme(), AppConfig::Theme::Light);
         QCOMPARE(config.language(), QStringLiteral("pt_BR"));
         QCOMPARE(config.angleUnit(), AngleUnit::Gradians);
+        QVERIFY(config.graphNumbersOnTop());
         QCOMPARE(config.decimals(), 2);
         QVERIFY(config.resultInTitle());
         QVERIFY(config.showPinButton() == false);

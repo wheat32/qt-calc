@@ -160,11 +160,11 @@ GraphingPage::GraphingPage(QWidget* parent)
     m_side->setMinimumHeight(MIN_LIST_HEIGHT);
 
     connect(m_angleButton, &QAbstractButton::clicked, this, &GraphingPage::cycleAngleUnit);
-    connect(&AppConfig::instance(), &AppConfig::changed, this, &GraphingPage::refreshAngleUnit);
+    connect(&AppConfig::instance(), &AppConfig::changed, this, &GraphingPage::refreshSettings);
     connect(&ThemeManager::instance(), &ThemeManager::changed, this, &GraphingPage::refresh);
     refresh(); // makes the first line
     setFocusProxy(m_rows.constFirst()->edit());
-    refreshAngleUnit();
+    refreshSettings();
 }
 
 bool GraphingPage::handleKey(const QKeyEvent* event)
@@ -321,7 +321,7 @@ void GraphingPage::cycleAngleUnit()
     }
 }
 
-void GraphingPage::refreshAngleUnit()
+void GraphingPage::refreshSettings()
 {
     const AngleUnit unit = AppConfig::instance().graphAngleUnit();
     switch (unit)
@@ -342,6 +342,7 @@ void GraphingPage::refreshAngleUnit()
             break;
     }
     m_view->setAngleUnit(unit);
+    m_view->setNumbersOnTop(AppConfig::instance().graphNumbersOnTop());
 }
 
 void GraphingPage::resizeEvent(QResizeEvent* event)

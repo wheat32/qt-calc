@@ -815,86 +815,86 @@
 <context>
     <name>DatePage</name>
     <message>
-        <location filename="../pages/datePage.cpp" line="78"/>
+        <location filename="../pages/datePage.cpp" line="85"/>
         <source>Difference between dates</source>
         <translation>Razlika med datumoma</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="79"/>
+        <location filename="../pages/datePage.cpp" line="86"/>
         <source>Add or subtract time</source>
         <translation>Prištevanje ali odštevanje časa</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="80"/>
+        <location filename="../pages/datePage.cpp" line="87"/>
         <source>What to calculate</source>
         <translation>Kaj izračunati</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="110"/>
-        <location filename="../pages/datePage.cpp" line="113"/>
-        <location filename="../pages/datePage.cpp" line="135"/>
-        <location filename="../pages/datePage.cpp" line="136"/>
+        <location filename="../pages/datePage.cpp" line="117"/>
+        <location filename="../pages/datePage.cpp" line="120"/>
+        <location filename="../pages/datePage.cpp" line="142"/>
+        <location filename="../pages/datePage.cpp" line="143"/>
         <source>From</source>
         <extracomment>The first of two dates.</extracomment>
         <translation>Od</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="112"/>
-        <location filename="../pages/datePage.cpp" line="114"/>
+        <location filename="../pages/datePage.cpp" line="119"/>
+        <location filename="../pages/datePage.cpp" line="121"/>
         <source>To</source>
         <extracomment>The second of two dates.</extracomment>
         <translation>Do</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="119"/>
+        <location filename="../pages/datePage.cpp" line="126"/>
         <source>Difference</source>
         <extracomment>The time between two dates.</extracomment>
         <translation>Razlika</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="139"/>
+        <location filename="../pages/datePage.cpp" line="146"/>
         <source>Add</source>
         <extracomment>Adds years, months and days to a date.</extracomment>
         <translation>Prištej</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="141"/>
+        <location filename="../pages/datePage.cpp" line="148"/>
         <source>Subtract</source>
         <extracomment>Takes years, months and days off a date.</extracomment>
         <translation>Odštej</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="142"/>
+        <location filename="../pages/datePage.cpp" line="149"/>
         <source>Add or subtract</source>
         <translation>Prištej ali odštej</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="159"/>
+        <location filename="../pages/datePage.cpp" line="166"/>
         <source>Years</source>
         <translation>Leta</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="160"/>
+        <location filename="../pages/datePage.cpp" line="167"/>
         <source>Months</source>
         <translation>Meseci</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="161"/>
+        <location filename="../pages/datePage.cpp" line="168"/>
         <source>Days</source>
         <translation>Dnevi</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="166"/>
+        <location filename="../pages/datePage.cpp" line="173"/>
         <source>Date</source>
         <translation>Datum</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="180"/>
+        <location filename="../pages/datePage.cpp" line="187"/>
         <source>1 year</source>
         <translation>1 leto</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="180"/>
+        <location filename="../pages/datePage.cpp" line="187"/>
         <source>%n years</source>
         <translation>
             <numerusform>%n leto</numerusform>
@@ -904,12 +904,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="184"/>
+        <location filename="../pages/datePage.cpp" line="191"/>
         <source>1 month</source>
         <translation>1 mesec</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="184"/>
+        <location filename="../pages/datePage.cpp" line="191"/>
         <source>%n months</source>
         <translation>
             <numerusform>%n mesec</numerusform>
@@ -919,12 +919,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="188"/>
+        <location filename="../pages/datePage.cpp" line="195"/>
         <source>1 week</source>
         <translation>1 teden</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="188"/>
+        <location filename="../pages/datePage.cpp" line="195"/>
         <source>%n weeks</source>
         <translation>
             <numerusform>%n teden</numerusform>
@@ -934,12 +934,12 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="192"/>
+        <location filename="../pages/datePage.cpp" line="199"/>
         <source>1 day</source>
         <translation>1 dan</translation>
     </message>
     <message numerus="yes">
-        <location filename="../pages/datePage.cpp" line="192"/>
+        <location filename="../pages/datePage.cpp" line="199"/>
         <source>%n days</source>
         <translation>
             <numerusform>%n dan</numerusform>
@@ -949,23 +949,23 @@
         </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="195"/>
+        <location filename="../pages/datePage.cpp" line="202"/>
         <source>Same dates</source>
         <translation>Enaka datuma</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="195"/>
+        <location filename="../pages/datePage.cpp" line="202"/>
         <source>, </source>
         <comment>between the parts of a duration</comment>
         <translation>, </translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="198"/>
+        <location filename="../pages/datePage.cpp" line="205"/>
         <source>%L1 days</source>
         <translation>Število dni: %L1</translation>
     </message>
     <message>
-        <location filename="../pages/datePage.cpp" line="204"/>
+        <location filename="../pages/datePage.cpp" line="211"/>
         <source>This date is out of range</source>
         <translation>Ta datum je zunaj obsega</translation>
     </message>
@@ -1047,22 +1047,22 @@
 <context>
     <name>GraphView</name>
     <message>
-        <location filename="../widgets/graphView.cpp" line="63"/>
+        <location filename="../widgets/graphView.cpp" line="72"/>
         <source>Zoom in</source>
         <translation>Povečaj</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="64"/>
+        <location filename="../widgets/graphView.cpp" line="73"/>
         <source>Zoom out</source>
         <translation>Pomanjšaj</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="65"/>
+        <location filename="../widgets/graphView.cpp" line="74"/>
         <source>Reset view</source>
         <translation>Ponastavi pogled</translation>
     </message>
     <message>
-        <location filename="../widgets/graphView.cpp" line="56"/>
+        <location filename="../widgets/graphView.cpp" line="65"/>
         <source>Graph</source>
         <translation>Graf</translation>
     </message>
@@ -1923,138 +1923,149 @@
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="75"/>
+        <location filename="../pages/settingsPage.cpp" line="77"/>
         <source>Appearance</source>
         <translation>Videz</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="94"/>
+        <location filename="../pages/settingsPage.cpp" line="98"/>
         <source>Language</source>
         <translation>Jezik</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="95"/>
+        <location filename="../pages/settingsPage.cpp" line="99"/>
         <source>Use system setting</source>
         <translation>Uporabi sistemsko nastavitev</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="97"/>
+        <location filename="../pages/settingsPage.cpp" line="101"/>
         <source>Light</source>
         <extracomment>The light color theme.</extracomment>
         <translation>Svetla</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="99"/>
+        <location filename="../pages/settingsPage.cpp" line="103"/>
         <source>Dark</source>
         <extracomment>The dark color theme.</extracomment>
         <translation>Temna</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="106"/>
+        <location filename="../pages/settingsPage.cpp" line="110"/>
         <source>Theme</source>
         <translation>Tema</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="107"/>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
         <source>Result in the title bar</source>
         <translation>Rezultat v naslovni vrstici</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="107"/>
+        <location filename="../pages/settingsPage.cpp" line="111"/>
         <source>Also shows it in the task switcher.</source>
         <translation>Prikazan je tudi v preklopniku opravil.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <location filename="../pages/settingsPage.cpp" line="117"/>
         <source>Pin button</source>
         <extracomment>The button at the top of the window that keeps the window above all others.</extracomment>
         <translation>Gumb za pripenjanje</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="113"/>
+        <location filename="../pages/settingsPage.cpp" line="117"/>
         <source>Keeps the window on top of the others.</source>
         <translation>Ohranja okno nad drugimi.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="119"/>
+        <location filename="../pages/settingsPage.cpp" line="123"/>
         <source>Calculation</source>
         <extracomment>The heading over the settings about how the app calculates.</extracomment>
         <translation>Izračun</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="120"/>
+        <location filename="../pages/settingsPage.cpp" line="124"/>
         <source>Automatic</source>
         <translation>Samodejno</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="130"/>
+        <location filename="../pages/settingsPage.cpp" line="134"/>
         <source>Decimal places</source>
         <translation>Decimalna mesta</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="130"/>
+        <location filename="../pages/settingsPage.cpp" line="134"/>
         <source>Only rounds what is shown.</source>
         <translation>Zaokrožen je samo prikaz.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="131"/>
+        <location filename="../pages/settingsPage.cpp" line="135"/>
         <source>Constant keys</source>
         <translation>Tipke za konstante</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="132"/>
+        <location filename="../pages/settingsPage.cpp" line="136"/>
         <source>Shows the keys C1 to C6 in the Scientific mode, for numbers of your own.</source>
         <translation>V znanstvenem načinu prikaže tipke od C1 do C6 za vaša lastna števila.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="139"/>
         <source>Keep the history</source>
         <translation>Ohrani zgodovino</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="135"/>
+        <location filename="../pages/settingsPage.cpp" line="139"/>
         <source>The history is still there after a restart.</source>
         <translation>Zgodovina je na voljo tudi po ponovnem zagonu.</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="143"/>
+        <location filename="../pages/settingsPage.cpp" line="149"/>
+        <source>Axis numbers on top</source>
+        <extracomment>The numbers along the axes of a graph, and whether its lines cover them.</extracomment>
+        <translation>Števila osi v ospredju</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="150"/>
+        <source>Shows the numbers of the axes in front of the graph&apos;s lines.</source>
+        <translation>Prikazuje števila osi pred črtami grafa.</translation>
+    </message>
+    <message>
+        <location filename="../pages/settingsPage.cpp" line="153"/>
         <source>Updates</source>
         <translation>Posodobitve</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="145"/>
+        <location filename="../pages/settingsPage.cpp" line="155"/>
         <source>Check for updates at startup</source>
         <translation>Poišči posodobitve ob zagonu</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="219"/>
+        <location filename="../pages/settingsPage.cpp" line="231"/>
         <source>About</source>
         <translation>O programu</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="227"/>
+        <location filename="../pages/settingsPage.cpp" line="239"/>
         <source>Native</source>
         <extracomment>How the app is packaged: for this system alone, so neither as an AppImage nor as a Flatpak.</extracomment>
         <translation>Domorodna</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="230"/>
+        <location filename="../pages/settingsPage.cpp" line="242"/>
         <source>Version %1 (%2)</source>
         <extracomment>%1 is the version, %2 how the app is packaged: AppImage, Flatpak or Native.</extracomment>
         <translation>Različica %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="244"/>
+        <location filename="../pages/settingsPage.cpp" line="256"/>
         <source>Source code</source>
         <translation>Izvorna koda</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="245"/>
+        <location filename="../pages/settingsPage.cpp" line="257"/>
         <source>Report a problem</source>
         <translation>Prijavi težavo</translation>
     </message>
     <message>
-        <location filename="../pages/settingsPage.cpp" line="247"/>
+        <location filename="../pages/settingsPage.cpp" line="259"/>
         <source>Made with %1, %2, %3 and %4.</source>
         <translation>Izdelano z uporabo %1, %2, %3 in %4.</translation>
     </message>
@@ -2115,94 +2126,94 @@
 <context>
     <name>StatisticsPage</name>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="61"/>
+        <location filename="../pages/statisticsPage.cpp" line="63"/>
         <source>Add</source>
         <extracomment>Puts the numbers typed beside it on the list.</extracomment>
         <translation>Dodaj</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="46"/>
+        <location filename="../pages/statisticsPage.cpp" line="49"/>
         <source>The numbers you add are listed here.</source>
         <translation>Tukaj bodo navedena dodana števila.</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="47"/>
+        <location filename="../pages/statisticsPage.cpp" line="50"/>
         <source>Remove</source>
         <translation>Odstrani</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <location filename="../pages/statisticsPage.cpp" line="51"/>
         <source>Clear</source>
         <translation>Počisti</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="48"/>
+        <location filename="../pages/statisticsPage.cpp" line="51"/>
         <source>Copy results</source>
         <translation>Kopiraj rezultate</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="56"/>
+        <location filename="../pages/statisticsPage.cpp" line="58"/>
         <source>One or more numbers</source>
         <translation>Eno ali več števil</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="57"/>
+        <location filename="../pages/statisticsPage.cpp" line="59"/>
         <source>Numbers to add</source>
         <translation>Števila za dodajanje</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="59"/>
+        <location filename="../pages/statisticsPage.cpp" line="61"/>
         <source>Separate several numbers with spaces, or paste a column of a spreadsheet.</source>
         <translation>Več števil ločite s presledki ali prilepite stolpec iz preglednice.</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="97"/>
+        <location filename="../pages/statisticsPage.cpp" line="99"/>
         <source>Count</source>
         <translation>Število vrednosti</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="98"/>
+        <location filename="../pages/statisticsPage.cpp" line="100"/>
         <source>Sum</source>
         <translation>Vsota</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="100"/>
+        <location filename="../pages/statisticsPage.cpp" line="102"/>
         <source>Mean</source>
         <extracomment>The arithmetic mean, the average.</extracomment>
         <translation>Povprečje</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="101"/>
+        <location filename="../pages/statisticsPage.cpp" line="103"/>
         <source>Median</source>
         <translation>Mediana</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="102"/>
+        <location filename="../pages/statisticsPage.cpp" line="104"/>
         <source>Minimum</source>
         <translation>Minimum</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="103"/>
+        <location filename="../pages/statisticsPage.cpp" line="105"/>
         <source>Maximum</source>
         <translation>Maksimum</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="104"/>
+        <location filename="../pages/statisticsPage.cpp" line="106"/>
         <source>Standard deviation (sample)</source>
         <translation>Standardni odklon (vzorec)</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="105"/>
+        <location filename="../pages/statisticsPage.cpp" line="107"/>
         <source>Standard deviation (population)</source>
         <translation>Standardni odklon (populacija)</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="106"/>
+        <location filename="../pages/statisticsPage.cpp" line="108"/>
         <source>Sum of squares</source>
         <translation>Vsota kvadratov</translation>
     </message>
     <message>
-        <location filename="../pages/statisticsPage.cpp" line="137"/>
+        <location filename="../pages/statisticsPage.cpp" line="139"/>
         <source>“%1” is not a number.</source>
         <translation>»%1« ni število.</translation>
     </message>
@@ -2416,7 +2427,7 @@
     </message>
     <message>
         <location filename="../math/unitConversion.cpp" line="71"/>
-        <source>Metric tonnes</source>
+        <source>Metric tons</source>
         <translation>Tone</translation>
     </message>
     <message>
@@ -2829,71 +2840,71 @@
         <translation>Novosti</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="109"/>
+        <location filename="../widgets/updatePanel.cpp" line="119"/>
         <source>You have version %1.</source>
         <translation>Imate različico %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="110"/>
-        <location filename="../widgets/updatePanel.cpp" line="115"/>
         <location filename="../widgets/updatePanel.cpp" line="120"/>
+        <location filename="../widgets/updatePanel.cpp" line="125"/>
+        <location filename="../widgets/updatePanel.cpp" line="130"/>
         <source>Check for updates</source>
         <translation>Poišči posodobitve</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="114"/>
+        <location filename="../widgets/updatePanel.cpp" line="124"/>
         <source>Checking for updates…</source>
         <translation>Iskanje posodobitev…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="119"/>
+        <location filename="../widgets/updatePanel.cpp" line="129"/>
         <source>You have the newest version, %1.</source>
         <translation>Imate najnovejšo različico, %1.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="124"/>
+        <location filename="../widgets/updatePanel.cpp" line="134"/>
         <source>Could not check for updates.</source>
         <translation>Iskanje posodobitev ni uspelo.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="125"/>
-        <location filename="../widgets/updatePanel.cpp" line="150"/>
+        <location filename="../widgets/updatePanel.cpp" line="135"/>
+        <location filename="../widgets/updatePanel.cpp" line="160"/>
         <source>Try again</source>
         <translation>Poskusi znova</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="129"/>
+        <location filename="../widgets/updatePanel.cpp" line="139"/>
         <source>Version %1 is available. You have version %2.</source>
         <translation>Na voljo je različica %1. Imate različico %2.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="131"/>
+        <location filename="../widgets/updatePanel.cpp" line="141"/>
         <source>Update</source>
         <translation>Posodobi</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="131"/>
-        <location filename="../widgets/updatePanel.cpp" line="150"/>
+        <location filename="../widgets/updatePanel.cpp" line="141"/>
+        <location filename="../widgets/updatePanel.cpp" line="160"/>
         <source>Download page</source>
         <translation>Stran za prenos</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="137"/>
+        <location filename="../widgets/updatePanel.cpp" line="147"/>
         <source>Downloading version %1…</source>
         <translation>Prenašanje različice %1…</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="138"/>
+        <location filename="../widgets/updatePanel.cpp" line="148"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="142"/>
+        <location filename="../widgets/updatePanel.cpp" line="152"/>
         <source>Version %1 is installed. Restart the calculator to use it.</source>
         <translation>Različica %1 je nameščena. Če jo želite uporabljati, znova zaženite kalkulator.</translation>
     </message>
     <message>
-        <location filename="../widgets/updatePanel.cpp" line="143"/>
+        <location filename="../widgets/updatePanel.cpp" line="153"/>
         <source>Restart</source>
         <translation>Znova zaženi</translation>
     </message>

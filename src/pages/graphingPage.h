@@ -40,7 +40,7 @@ private:
     EquationRow* addRow();
     void removeRow(EquationRow* row);
     void cycleAngleUnit();
-    void refreshAngleUnit();
+    void refreshSettings();
     void refresh();
 
     GraphView* m_view;

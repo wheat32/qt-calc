@@ -27,6 +27,6 @@ enum class Error
 [[nodiscard]] bool canReplace(const QString& appImagePath);
 
 // Checks the file at downloadPath() and puts it in the AppImage's place. The
-// downloaded file is gone afterwards either way. Nothing when all went well.
+// downloaded file is gone afterward either way. Nothing when all went well.
 [[nodiscard]] std::optional<Error> replace(const QString& appImagePath, const QString& expectedSha256);
 } // namespace AppImageReplacer

@@ -10,9 +10,6 @@ const QStringList VARIABLES = {QStringLiteral("x"), QStringLiteral("y")};
 constexpr int X = 0;
 constexpr int Y = 1;
 
-// Of a cell in the grid that a relation is drawn with.
-constexpr int CORNERS = 4;
-
 constexpr double DECIMAL = 10.0;
 
 // Two neighboring points further apart than this part of the view's height
@@ -47,13 +44,6 @@ bool jumpsBetween(const GraphMath::Function& function, QPointF left, QPointF rig
         }
     }
     return std::abs(right.y() - left.y()) > step * JUMP_REMAINS;
-}
-
-// Where the value changes sign between two corners of a cell.
-QPointF crossing(const QPointF& a, const double valueA, const QPointF& b, const double valueB)
-{
-    const double share = valueA / (valueA - valueB);
-    return a + (b - a) * share;
 }
 } // namespace
 
@@ -166,56 +156,6 @@ QList<Polyline> curve(const Function& function, const QRectF& view, const int co
     }
     endLine();
     return lines;
-}
-
-QList<QLineF> contour(const Relation& relation, const QRectF& view, const int columns, const int rows)
-{
-    const auto corner = [&view, columns, rows](const int column, const int row)
-    {
-        return QPointF(view.left() + view.width() * column / columns, view.top() + view.height() * row / rows);
-    };
-    QList<double> values((columns + 1) * (rows + 1));
-    for (int row = 0; row <= rows; ++row)
-    {
-        for (int column = 0; column <= columns; ++column)
-        {
-            const QPointF point = corner(column, row);
-            values[row * (columns + 1) + column] = relation(point.x(), point.y());
-        }
-    }
-
-    QList<QLineF> segments;
-    for (int row = 0; row < rows; ++row)
-    {
-        for (int column = 0; column < columns; ++column)
-        {
-            // Around the cell, so neighbors in the list share an edge.
-            const QPointF points[CORNERS] = {corner(column, row), corner(column + 1, row),
-                                             corner(column + 1, row + 1), corner(column, row + 1)};
-            const int first = row * (columns + 1) + column;
-            const int below = first + columns + 1;
-            const double at[CORNERS] = {values.at(first), values.at(first + 1), values.at(below + 1), values.at(below)};
-            QList<QPointF> crossings;
-            for (int i = 0; i < CORNERS; ++i)
-            {
-                const int next = (i + 1) % CORNERS;
-                if (std::isfinite(at[i]) == false || std::isfinite(at[next]) == false)
-                {
-                    crossings.clear();
-                    break;
-                }
-                if ((at[i] < 0.0) != (at[next] < 0.0))
-                {
-                    crossings.append(crossing(points[i], at[i], points[next], at[next]));
-                }
-            }
-            for (qsizetype i = 0; i + 1 < crossings.size(); i += 2)
-            {
-                segments.append(QLineF(crossings.at(i), crossings.at(i + 1)));
-            }
-        }
-    }
-    return segments;
 }
 
 double gridStep(const double range, const double pixels, const double minimumPixels)

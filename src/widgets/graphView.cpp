@@ -5,10 +5,12 @@
 #include <QLocale>
 #include <QMouseEvent>
 #include <QPainter>
+#include <QPainterPath>
 #include <QWheelEvent>
 
 #include <cmath>
 
+#include "../math/contour.h"
 #include "../themeManager.h"
 #include "calcButton.h"
 
@@ -28,6 +30,7 @@ constexpr int GRID_LABEL_SIZE     = 11;
 constexpr int GRID_LABEL_MARGIN   = 4;
 constexpr int GRID_LABEL_DIGITS   = 6;
 constexpr double GRID_EPSILON     = 1e-9;
+constexpr double NUMBER_OUTLINE_WIDTH = 4.0;
 
 constexpr double CURVE_WIDTH = 2.2;
 constexpr int CONTOUR_CELL_PIXELS = 4;
@@ -42,6 +45,12 @@ constexpr int BUTTON_MARGIN = 6;
 constexpr qreal AREA_RADIUS = 6.0;
 constexpr QSize MINIMUM_SIZE(200, 140);
 constexpr QSize PREFERRED_SIZE(320, 280);
+
+QColor backgroundColor()
+{
+    const ThemeColors& colors = ThemeManager::instance().colors();
+    return colors.dark == true ? colors.function.pressed : colors.number.normal;
+}
 } // namespace
 
 GraphView::GraphView(QWidget* parent)
@@ -91,6 +100,12 @@ void GraphView::setAngleUnit(const AngleUnit unit)
     viewChanged();
 }
 
+void GraphView::setNumbersOnTop(const bool onTop)
+{
+    m_numbersOnTop = onTop;
+    update();
+}
+
 QRectF GraphView::visibleArea() const
 {
     const QPointF topLeft = toPoint(QPointF(0, 0));
@@ -136,41 +151,24 @@ void GraphView::setSection(const Section& section)
 
 void GraphView::viewChanged()
 {
-    m_pathsValid = false;
+    m_linesValid = false;
     m_trace.reset();
     update();
 }
 
-void GraphView::updatePaths()
+void GraphView::updateLines()
 {
-    if (m_pathsValid == true) return;
-    m_pathsValid = true;
-    m_paths.clear();
+    if (m_linesValid == true) return;
+    m_linesValid = true;
+    m_lines.clear();
     const QRectF area = visibleArea();
     for (const Curve& curve : std::as_const(m_curves))
     {
-        QPainterPath path;
+        QList<GraphMath::Polyline> found;
         if (curve.equation.isFunction() == true)
         {
             const auto function = [this, &curve](const double x) { return curve.equation.at(x, m_angleUnit); };
-            for (const GraphMath::Polyline& line : GraphMath::curve(function, area, width()))
-            {
-                bool first = true;
-                for (const QPointF& point : line)
-                {
-                    QPointF pixel = toPixel(point);
-                    pixel.setY(qBound(-PIXEL_LIMIT, pixel.y(), PIXEL_LIMIT));
-                    if (first == true)
-                    {
-                        path.moveTo(pixel);
-                    }
-                    else
-                    {
-                        path.lineTo(pixel);
-                    }
-                    first = false;
-                }
-            }
+            found = GraphMath::curve(function, area, width());
         }
         else
         {
@@ -178,14 +176,23 @@ void GraphView::updatePaths()
             {
                 return curve.equation.value(x, y, m_angleUnit);
             };
-            for (const QLineF& line : GraphMath::contour(relation, area, qMax(1, width() / CONTOUR_CELL_PIXELS),
-                                                         qMax(1, height() / CONTOUR_CELL_PIXELS)))
-            {
-                path.moveTo(toPixel(line.p1()));
-                path.lineTo(toPixel(line.p2()));
-            }
+            found = GraphMath::contour(relation, area, qMax(1, width() / CONTOUR_CELL_PIXELS),
+                                       qMax(1, height() / CONTOUR_CELL_PIXELS));
         }
-        m_paths.append(path);
+        QList<QPolygonF> lines;
+        lines.reserve(found.size());
+        for (const GraphMath::Polyline& line : std::as_const(found))
+        {
+            QPolygonF pixels;
+            pixels.reserve(line.size());
+            for (const QPointF& point : line)
+            {
+                const QPointF pixel = toPixel(point);
+                pixels.append(QPointF(pixel.x(), qBound(-PIXEL_LIMIT, pixel.y(), PIXEL_LIMIT)));
+            }
+            lines.append(pixels);
+        }
+        m_lines.append(lines);
     }
 }
 
@@ -220,6 +227,14 @@ void GraphView::paintGrid(QPainter* painter) const
     painter->setPen(colors.textSecondary);
     painter->drawLine(0, qRound(origin.y()), width(), qRound(origin.y()));
     painter->drawLine(qRound(origin.x()), 0, qRound(origin.x()), height());
+}
+
+void GraphView::paintNumbers(QPainter* painter) const
+{
+    const ThemeColors& colors = ThemeManager::instance().colors();
+    const QRectF area = visibleArea();
+    const double major = GraphMath::gridStep(area.width(), width(), MIN_GRID_PIXELS);
+    const QPointF origin = toPixel(QPointF(0, 0));
 
     // The numbers stay in sight when their axis is not.
     QFont labelFont = font();
@@ -233,13 +248,27 @@ void GraphView::paintGrid(QPainter* painter) const
         const double clean = std::abs(value) < major * GRID_EPSILON ? 0.0 : value;
         return QLocale().toString(clean, 'g', GRID_LABEL_DIGITS);
     };
+    const auto drawNumber = [this, painter, &colors, &labelFont, &metrics](const QPointF& topLeft, const QString& text)
+    {
+        const QPointF baseline = topLeft + QPointF(0, metrics.ascent());
+        if (m_numbersOnTop == true)
+        {
+            // An outline in the color of the background, to be readable on a curve.
+            QPainterPath outline;
+            outline.addText(baseline, labelFont, text);
+            painter->strokePath(outline, QPen(backgroundColor(), NUMBER_OUTLINE_WIDTH, Qt::SolidLine, Qt::RoundCap,
+                                              Qt::RoundJoin));
+        }
+        painter->setPen(colors.textSecondary);
+        painter->drawText(baseline, text);
+    };
     for (double index = std::ceil(area.left() / major); index * major <= area.right(); ++index)
     {
         if (index == 0.0) continue;
         const QString text = textOf(index * major);
         const double textWidth = metrics.horizontalAdvance(text);
         const double x = toPixel(QPointF(index * major, 0)).x() - textWidth / 2.0;
-        painter->drawText(QRectF(x, labelY, textWidth + 1, metrics.height()), Qt::AlignLeft | Qt::AlignTop, text);
+        drawNumber(QPointF(x, labelY), text);
     }
     for (double index = std::ceil(area.top() / major); index * major <= area.bottom(); ++index)
     {
@@ -249,7 +278,7 @@ void GraphView::paintGrid(QPainter* painter) const
         const double x = qBound(static_cast<double>(GRID_LABEL_MARGIN), origin.x() - textWidth - GRID_LABEL_MARGIN,
                                 width() - textWidth - GRID_LABEL_MARGIN);
         const double y = toPixel(QPointF(0, index * major)).y() - metrics.height() / 2.0;
-        painter->drawText(QRectF(x, y, textWidth + 1, metrics.height()), Qt::AlignLeft | Qt::AlignTop, text);
+        drawNumber(QPointF(x, y), text);
     }
 }
 
@@ -287,8 +316,7 @@ void GraphView::paintTrace(QPainter* painter) const
 
 void GraphView::paintEvent(QPaintEvent*)
 {
-    updatePaths();
-    const ThemeColors& colors = ThemeManager::instance().colors();
+    updateLines();
     QPainter painter(this);
     // Not the app's direction, which a painter takes by itself.
     painter.setLayoutDirection(layoutDirection());
@@ -296,15 +324,27 @@ void GraphView::paintEvent(QPaintEvent*)
     QPainterPath clip;
     clip.addRoundedRect(QRectF(rect()), AREA_RADIUS, AREA_RADIUS);
     painter.setClipPath(clip);
-    painter.fillRect(rect(), colors.dark == true ? colors.function.pressed : colors.number.normal);
+    painter.fillRect(rect(), backgroundColor());
     paintGrid(&painter);
+    if (m_numbersOnTop == false)
+    {
+        paintNumbers(&painter);
+    }
     painter.setRenderHint(QPainter::Antialiasing);
     painter.setBrush(Qt::NoBrush);
-    for (int i = 0; i < m_paths.size(); ++i)
+    for (int i = 0; i < m_lines.size(); ++i)
     {
         painter.setPen(QPen(m_curves.at(i).color, CURVE_WIDTH, Qt::SolidLine, Qt::RoundCap, Qt::RoundJoin));
         painter.setBrush(Qt::NoBrush);
-        painter.drawPath(m_paths.at(i));
+        // Each on its own: a pattern of many lines is slow to draw as one path.
+        for (const QPolygonF& line : m_lines.at(i))
+        {
+            painter.drawPolyline(line);
+        }
+    }
+    if (m_numbersOnTop == true)
+    {
+        paintNumbers(&painter);
     }
     paintTrace(&painter);
 }

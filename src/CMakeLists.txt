@@ -67,6 +67,8 @@ set(LOGIC_SOURCES
         engine/sharedMemory.h
         math/constants.h
         math/constants.cpp
+        math/contour.h
+        math/contour.cpp
         math/dateDifference.h
         math/dateDifference.cpp
         math/expression.h

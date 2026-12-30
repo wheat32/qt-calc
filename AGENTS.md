@@ -45,7 +45,8 @@ cd cmake-build-debug && ctest --output-on-failure
 | `historyStore.h/cpp` | History → `$XDG_DATA_HOME/QtCalc/history.json` |
 | `math/number.h`, `math/numberFormat.h` | The number type, and how numbers are shown and read |
 | `math/expression.h` | Parser and evaluator for typed calculations (Expression, Graphing) |
-| `engine/infixEngine.h` | Operators with precedence, brackets, repeated `=` and undo; shared by the calculator and programmer engines |
+| `math/graphMath.h`, `math/contour.h` | What a graph is made of: `graphMath` samples functions of x, `contour` follows every other equation through a grid |
+| `engine/infixEngine.h` | Operators with precedence, parentheses, repeated `=` and undo; shared by the calculator and programmer engines |
 | `pages/calcPage.h` | What the window needs to know about a page (keys, history, memory, undo, and its `state()`) |
 | `keyboardInput.h` | What a pressed key means, whatever the keyboard layout. Pages compare `KeyboardInput::key(event)` and never `event->key()` for what types a character |
 | `widgets/numpadPoint.h` | Every text field for numbers needs one: the numpad's decimal key then types the user's decimal point, whatever the keyboard layout says |

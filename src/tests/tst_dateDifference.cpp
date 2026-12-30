@@ -16,7 +16,7 @@ private slots:
         QTest::newRow("same") << QDate(2026, 5, 1) << QDate(2026, 5, 1) << QList<int>{0, 0, 0, 0} << 0;
         QTest::newRow("days") << QDate(2026, 5, 1) << QDate(2026, 5, 11) << QList<int>{0, 0, 1, 3} << 10;
         QTest::newRow("mixed") << QDate(2024, 1, 15) << QDate(2026, 3, 20) << QList<int>{2, 2, 0, 5} << 795;
-        QTest::newRow("backwards") << QDate(2026, 3, 20) << QDate(2024, 1, 15) << QList<int>{2, 2, 0, 5} << 795;
+        QTest::newRow("backward") << QDate(2026, 3, 20) << QDate(2024, 1, 15) << QList<int>{2, 2, 0, 5} << 795;
         QTest::newRow("month end") << QDate(2026, 1, 31) << QDate(2026, 2, 28) << QList<int>{0, 1, 0, 0} << 28;
         QTest::newRow("leap day") << QDate(2024, 2, 29) << QDate(2025, 2, 28) << QList<int>{1, 0, 0, 0} << 365;
     }

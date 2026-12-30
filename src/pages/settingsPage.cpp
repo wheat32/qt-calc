@@ -16,8 +16,10 @@
 #include "../browser.h"
 #include "../historyStore.h"
 #include "../localization.h"
+#include "../modeInfo.h"
 #include "../platform/keepOnTop.h"
 #include "../platform/packageUtils.h"
+#include "../themeManager.h"
 #include "../widgets/toggleSwitch.h"
 #include "../widgets/updatePanel.h"
 
@@ -142,6 +144,12 @@ SettingsPage::SettingsPage(QWidget* parent)
         HistoryStore::instance().setPersistent(on);
     });
 
+    QVBoxLayout* graphing = addCard(page, ModeInfo::title(AppMode{AppMode::Kind::Graphing, {}}));
+    //: The numbers along the axes of a graph, and whether its lines cover them.
+    connect(addToggle(graphing, tr("Axis numbers on top"),
+                      tr("Shows the numbers of the axes in front of the graph's lines."), config.graphNumbersOnTop()),
+            &ToggleSwitch::toggled, &config, &AppConfig::setGraphNumbersOnTop);
+
     QVBoxLayout* updates = addCard(page, tr("Updates"));
     updates->addWidget(new UpdatePanel);
     connect(addToggle(updates, tr("Check for updates at startup"), QString(), config.checkForUpdates()),
@@ -259,5 +267,12 @@ void SettingsPage::addAbout(QVBoxLayout* page)
         label->setWordWrap(true);
         connect(label, &QLabel::linkActivated, this, [this](const QString& url) { Browser::open(url, this); });
         about->addWidget(label);
+        // A link keeps the color it was made with, until the text is set again.
+        connect(&ThemeManager::instance(), &ThemeManager::changed, label, [label]()
+        {
+            const QString content = label->text();
+            label->clear();
+            label->setText(content);
+        });
     }
 }
