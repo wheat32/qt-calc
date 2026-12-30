@@ -51,6 +51,8 @@ private:
     void setData(const QList<Number>& data);
     void copySummary() const;
     void refresh();
+    // Places the numbers and the results, as the width of the page allows.
+    void arrange();
 
     QList<Number> m_data;
     QList<QList<Number>> m_undo;

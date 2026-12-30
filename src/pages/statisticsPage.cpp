@@ -10,6 +10,8 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 
+#include <algorithm>
+
 #include "../appConfig.h"
 #include "../math/numberFormat.h"
 #include "../math/statistics.h"
@@ -24,12 +26,13 @@ constexpr int RESULT_SPACING  = 5;
 constexpr int DATA_TEXT_SIZE  = 15;
 constexpr int MIN_LIST_HEIGHT = 90;
 constexpr int MAX_UNDO_STEPS  = 100;
-// From this width on the results are beside the numbers, a third of the page.
+// From this width on the results are beside the numbers.
 constexpr int WIDE_WIDTH        = 560;
-constexpr int RESULTS_SHARE     = 3;
+constexpr double RESULTS_SHARE  = 0.42;
 constexpr int RESULTS_MIN_WIDTH = 270;
-constexpr int RESULTS_MAX_WIDTH = 420;
 constexpr int COLUMN_SPACING    = 24;
+// In a wider window the page is in the middle.
+constexpr int MAX_WIDTH         = 1000;
 // More rows than this would make the list slow, and nobody reads them.
 constexpr int MAX_ROWS_SHOWN  = 500;
 
@@ -47,7 +50,6 @@ StatisticsPage::StatisticsPage(QWidget* parent)
                             {{QStringLiteral("@trash3"), tr("Remove")}}, this)),
       m_clear(new QPushButton(tr("Clear"), this)), m_copy(new QPushButton(tr("Copy results"), this))
 {
-    m_layout->setContentsMargins(PAGE_MARGIN, 0, PAGE_MARGIN, PAGE_MARGIN);
     QVBoxLayout* layout = new QVBoxLayout;
     layout->setSpacing(PAGE_SPACING);
     m_layout->addLayout(layout, 1);
@@ -223,6 +225,7 @@ void StatisticsPage::refresh()
         {
             result->setText(errorText(summary.error()));
         }
+        arrange();
         emit changed();
         return;
     }
@@ -235,6 +238,7 @@ void StatisticsPage::refresh()
     m_results[SampleDeviation]->setText(shown(summary->sampleDeviation, this));
     m_results[PopulationDeviation]->setText(shown(summary->populationDeviation, this));
     m_results[SumOfSquares]->setText(formatted(summary->sumOfSquares));
+    arrange();
     emit changed();
 }
 
@@ -280,12 +284,22 @@ bool StatisticsPage::handleKey(const QKeyEvent* event)
     return true;
 }
 
-void StatisticsPage::resizeEvent(QResizeEvent* event)
+void StatisticsPage::arrange()
 {
     const bool wide = width() >= WIDE_WIDTH;
+    const int contentWidth = qMin(width() - 2 * PAGE_MARGIN, MAX_WIDTH);
+    const int margin = (width() - contentWidth) / 2;
+    m_layout->setContentsMargins(margin, 0, margin, PAGE_MARGIN);
     m_layout->setDirection(wide == true ? QBoxLayout::LeftToRight : QBoxLayout::TopToBottom);
     m_layout->setSpacing(wide == true ? COLUMN_SPACING : PAGE_SPACING);
-    m_side->setFixedWidth(wide == true ? qBound(RESULTS_MIN_WIDTH, width() / RESULTS_SHARE, RESULTS_MAX_WIDTH)
-                                       : width() - 2 * PAGE_MARGIN);
+    // Long words and numbers get more room than the results' share of the page.
+    const int resultsWidth =
+        std::max({RESULTS_MIN_WIDTH, qRound(contentWidth * RESULTS_SHARE), m_side->layout()->minimumSize().width()});
+    m_side->setFixedWidth(wide == true ? resultsWidth : contentWidth);
+}
+
+void StatisticsPage::resizeEvent(QResizeEvent* event)
+{
+    arrange();
     CalcPage::resizeEvent(event);
 }

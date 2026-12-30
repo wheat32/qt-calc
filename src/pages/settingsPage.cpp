@@ -83,6 +83,8 @@ SettingsPage::SettingsPage(QWidget* parent)
     // The names of some variants are long; the list is as wide as they need.
     m_language->setSizeAdjustPolicy(QComboBox::AdjustToMinimumContentsLengthWithIcon);
     m_language->setMinimumContentsLength(LANGUAGE_LENGTH);
+    // In the narrowest window it gets smaller, so that the page still fits.
+    m_language->setMinimumWidth(MIN_BOX_WIDTH);
     m_language->setObjectName(QStringLiteral("longList"));
     m_language->setMaxVisibleItems(LANGUAGE_ROWS);
     m_language->view()->setVerticalScrollBarPolicy(Qt::ScrollBarAsNeeded);
@@ -154,6 +156,8 @@ SettingsPage::SettingsPage(QWidget* parent)
     m_scroll->setFocusPolicy(Qt::NoFocus);
     m_scroll->viewport()->setAutoFillBackground(false);
     m_scroll->setWidget(content);
+    // In the middle of a window that is wider than the settings get.
+    m_scroll->setAlignment(Qt::AlignHCenter | Qt::AlignTop);
     QVBoxLayout* layout = new QVBoxLayout(this);
     layout->setContentsMargins(0, 0, 0, 0);
     layout->addWidget(m_scroll);

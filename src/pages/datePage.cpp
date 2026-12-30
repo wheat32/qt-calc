@@ -20,6 +20,8 @@ constexpr int LABEL_SPACING    = 4;
 constexpr int RESULT_TEXT_SIZE = 20;
 constexpr int MAX_AMOUNT       = 999;
 constexpr int MIN_FIELD_WIDTH  = 190;
+// In a wider window the page is in the middle.
+constexpr int MAX_WIDTH        = 480;
 
 QLabel* createLabel(const QString& text)
 {
@@ -65,20 +67,25 @@ void addField(QVBoxLayout* layout, const QString& text, QWidget* field)
     QVBoxLayout* group = new QVBoxLayout;
     group->setSpacing(LABEL_SPACING);
     group->addWidget(createLabel(text));
-    group->addWidget(field, 0, Qt::AlignLeft);
+    group->addWidget(field);
     layout->addLayout(group);
 }
 } // namespace
 
-DatePage::DatePage(QWidget* parent) : CalcPage(parent), m_task(new QComboBox(this)), m_stack(new QStackedWidget(this))
+DatePage::DatePage(QWidget* parent) : CalcPage(parent), m_task(new QComboBox), m_stack(new QStackedWidget)
 {
-    QVBoxLayout* layout = new QVBoxLayout(this);
-    layout->setContentsMargins(PAGE_MARGIN, 0, PAGE_MARGIN, PAGE_MARGIN);
+    QHBoxLayout* page = new QHBoxLayout(this);
+    page->setContentsMargins(PAGE_MARGIN, 0, PAGE_MARGIN, PAGE_MARGIN);
+    QWidget* content = new QWidget;
+    content->setMaximumWidth(MAX_WIDTH);
+    page->addWidget(content);
+    QVBoxLayout* layout = new QVBoxLayout(content);
+    layout->setContentsMargins(0, 0, 0, 0);
     layout->setSpacing(SECTION_SPACING);
     m_task->addItem(tr("Difference between dates"));
     m_task->addItem(tr("Add or subtract time"));
     m_task->setAccessibleName(tr("What to calculate"));
-    layout->addWidget(m_task, 0, Qt::AlignLeft);
+    layout->addWidget(m_task);
     m_stack->addWidget(createDifference());
     m_stack->addWidget(createMove());
     layout->addWidget(m_stack, 1);
@@ -140,7 +147,7 @@ QWidget* DatePage::createMove()
     //: Takes years, months and days off a date.
     m_direction->addItem(tr("Subtract"));
     m_direction->setAccessibleName(tr("Add or subtract"));
-    layout->addWidget(m_direction, 0, Qt::AlignLeft);
+    layout->addWidget(m_direction);
 
     QHBoxLayout* amounts = new QHBoxLayout;
     const auto addAmount = [amounts](const QString& name)
